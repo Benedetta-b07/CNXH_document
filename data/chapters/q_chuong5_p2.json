@@ -1,0 +1,392 @@
+[
+  {
+    "id": "c5_41",
+    "chapter": 5,
+    "question": "Đâu KHÔNG phải là một trong các loại hình cơ cấu xã hội phổ biến được liệt kê trong giáo trình?",
+    "options": {
+      "A": "Cơ cấu xã hội - địa chất khoáng sản.",
+      "B": "Cơ cấu xã hội - dân cư và cơ cấu xã hội - nghề nghiệp.",
+      "C": "Cơ cấu xã hội - giai cấp.",
+      "D": "Cơ cấu xã hội - dân tộc và cơ cấu xã hội - tôn giáo."
+    },
+    "answer": "A",
+    "explanation": "Giáo trình liệt kê các loại cơ cấu xã hội như: cơ cấu xã hội - dân cư, nghề nghiệp, giai cấp, dân tộc, tôn giáo... (không có cơ cấu xã hội - địa chất khoáng sản)."
+  },
+  {
+    "id": "c5_42",
+    "chapter": 5,
+    "question": "Định nghĩa 'cơ cấu xã hội - giai cấp' nhấn mạnh hệ thống các giai cấp, tầng lớp tồn tại khách quan thông qua những mối quan hệ cơ bản nào?",
+    "options": {
+      "A": "Quan hệ về sở thích cá nhân, thói quen sinh hoạt và địa điểm du lịch.",
+      "B": "Quan hệ về sở hữu tư liệu sản xuất, tổ chức quản lý quá trình sản xuất và địa vị chính trị - xã hội.",
+      "C": "Quan hệ về huyết thống dòng họ và tín ngưỡng thờ cúng trong gia đình.",
+      "D": "Quan hệ về độ tuổi sinh học, giới tính và chiều cao trung bình của dân cư."
+    },
+    "answer": "B",
+    "explanation": "Cơ cấu xã hội - giai cấp là hệ thống các giai cấp, tầng lớp xã hội tồn tại khách quan thông qua những mối quan hệ về sở hữu TLSX, tổ chức quản lý sản xuất và địa vị chính trị - xã hội."
+  },
+  {
+    "id": "c5_43",
+    "chapter": 5,
+    "question": "Đâu KHÔNG phải là lý do khiến cơ cấu xã hội - giai cấp giữ vị trí quan trọng hàng đầu và chi phối các loại hình cơ cấu xã hội khác?",
+    "options": {
+      "A": "Liên quan trực tiếp đến đảng phái chính trị, nhà nước, quyền sở hữu TLSX, quản lý lao động và phân phối thu nhập.",
+      "B": "Sự biến đổi của nó tất yếu ảnh hưởng đến sự biến đổi của các cơ cấu xã hội khác và toàn bộ cơ cấu xã hội.",
+      "C": "Vì nó có thể thay thế hoàn toàn các cơ cấu khác nên cần xóa bỏ ngay các giai cấp theo ý muốn chủ quan.",
+      "D": "Là căn cứ cơ bản để xây dựng chính sách phát triển kinh tế, văn hóa, xã hội trong từng giai đoạn lịch sử."
+    },
+    "answer": "C",
+    "explanation": "Giáo trình cảnh báo ngược lại: không được tuyệt đối hóa cơ cấu XH-GC hay xem nhẹ các cơ cấu khác dẫn đến tùy tiện muốn xóa bỏ nhanh các giai cấp theo ý muốn chủ quan."
+  },
+  {
+    "id": "c5_44",
+    "chapter": 5,
+    "question": "Trong quy luật biến đổi thứ nhất, cơ cấu xã hội - giai cấp chịu tác động trực tiếp từ những thay đổi kinh tế nào sau đây?",
+    "options": {
+      "A": "Chỉ chịu tác động duy nhất từ tỷ lệ tăng trưởng dân số tự nhiên hàng năm.",
+      "B": "Chỉ chịu tác động từ biến đổi khí hậu và vị trí địa lý tự nhiên của đất nước.",
+      "C": "Không chịu tác động của cơ chế kinh tế mà chỉ phụ thuộc vào phong tục truyền thống.",
+      "D": "Những thay đổi về phương thức sản xuất, cơ cấu ngành nghề, thành phần kinh tế, cơ cấu kinh tế và cơ chế kinh tế."
+    },
+    "answer": "D",
+    "explanation": "Cơ cấu XH-GC biến đổi gắn liền và bị quy định bởi cơ cấu kinh tế, đặc biệt là thay đổi về phương thức sản xuất, cơ cấu ngành nghề, thành phần kinh tế, cơ cấu kinh tế và cơ chế kinh tế."
+  },
+  {
+    "id": "c5_45",
+    "chapter": 5,
+    "question": "Trong quy luật biến đổi thứ hai của cơ cấu xã hội - giai cấp thời kỳ quá độ lên CNXH, ngoài công nhân, nông dân, trí thức, tư sản, đã xuất hiện thêm những tầng lớp xã hội mới nào?",
+    "options": {
+      "A": "Tầng lớp doanh nhân, tiểu chủ, tầng lớp những người giàu có và trung lưu trong xã hội.",
+      "B": "Tầng lớp chủ nô, tăng lữ cổ đại và tầng lớp nô lệ sản xuất.",
+      "C": "Tầng lớp lãnh chúa phong kiến và nông nô lệ thuộc ruộng đất.",
+      "D": "Không xuất hiện bất kỳ tầng lớp xã hội mới nào trong suốt thời kỳ quá độ."
+    },
+    "answer": "A",
+    "explanation": "Do kết cấu kinh tế nhiều thành phần, ngoài công nhân, nông dân, trí thức, tư sản còn xuất hiện các tầng lớp xã hội mới như doanh nhân, tiểu chủ, những người giàu có và trung lưu."
+  },
+  {
+    "id": "c5_46",
+    "chapter": 5,
+    "question": "Theo quy luật biến đổi thứ ba, mức độ liên minh và xích lại gần nhau giữa các giai cấp, tầng lớp trong thời kỳ quá độ phụ thuộc vào yếu tố nào?",
+    "options": {
+      "A": "Phụ thuộc hoàn toàn vào mệnh lệnh hành chính áp đặt từ cấp trên.",
+      "B": "Tùy thuộc vào các điều kiện kinh tế - xã hội của đất nước trong từng giai đoạn của thời kỳ quá độ.",
+      "C": "Phụ thuộc duy nhất vào tốc độ gia tăng số lượng tầng lớp tiểu chủ.",
+      "D": "Không phụ thuộc vào bất kỳ điều kiện kinh tế - xã hội nào mà diễn ra đồng loạt như nhau."
+    },
+    "answer": "B",
+    "explanation": "Mức độ liên minh, xích lại gần nhau giữa các giai cấp, tầng lớp (đặc biệt là công nhân - nông dân - trí thức) tùy thuộc vào các điều kiện kinh tế - xã hội của đất nước trong từng giai đoạn."
+  },
+  {
+    "id": "c5_47",
+    "chapter": 5,
+    "question": "Xét dưới góc độ chính trị, lý luận về liên minh giai cấp khẳng định điều gì về vai trò của liên minh trong các xã hội có giai cấp?",
+    "options": {
+      "A": "Chỉ là hiện tượng ngẫu nhiên xuất hiện ở một vài nước phương Tây thế kỷ XIX.",
+      "B": "Chỉ cần thiết trong giai đoạn giành chính quyền, không cần trong giai đoạn xây dựng chế độ mới.",
+      "C": "Là quy luật mang tính phổ biến và là động lực lớn cho sự phát triển của các xã hội có giai cấp.",
+      "D": "Là sự thỏa hiệp tạm thời làm suy yếu lập trường chính trị của giai cấp đứng ở vị trí trung tâm."
+    },
+    "answer": "C",
+    "explanation": "Dưới góc độ chính trị, mỗi giai cấp đứng ở vị trí trung tâm phải liên minh với các giai cấp, tầng lớp có lợi ích phù hợp — đó là quy luật phổ biến và động lực lớn cho sự phát triển xã hội có giai cấp."
+  },
+  {
+    "id": "c5_48",
+    "chapter": 5,
+    "question": "Ai là tác giả của nhận định: 'Nếu không liên minh với nông dân thì không thể có được chính quyền của giai cấp vô sản, không thể nghĩ được đến việc duy trì chính quyền đó'?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "Ph.Ăngghen.",
+      "C": "Hồ Chí Minh.",
+      "D": "V.I.Lênin."
+    },
+    "answer": "D",
+    "explanation": "V.I.Lênin khẳng định liên minh công - nông là vấn đề mang tính nguyên tắc: nếu không liên minh với nông dân thì không thể có được chính quyền của giai cấp vô sản và không thể duy trì chính quyền đó."
+  },
+  {
+    "id": "c5_49",
+    "chapter": 5,
+    "question": "Cơ cấu xã hội - giai cấp ở Việt Nam trong thời kỳ TRƯỚC Đổi mới (trước Đại hội VI năm 1986) có đặc điểm cơ bản nào được nêu trong giáo trình?",
+    "options": {
+      "A": "Là cơ cấu xã hội đơn giản gồm giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức.",
+      "B": "Đã có đội ngũ doanh nhân tư nhân quy mô lớn và tầng lớp trung lưu rất phát triển.",
+      "C": "Chỉ tồn tại duy nhất giai cấp công nhân làm việc trong các khu công nghiệp hiện đại.",
+      "D": "Không tồn tại giai cấp nông dân do đã hoàn thành đô thị hóa 100% dân số."
+    },
+    "answer": "A",
+    "explanation": "Từ Đại hội VI (1986), chuyển sang KTTT nhiều thành phần định hướng XHCN đã hình thành cơ cấu XH-GC đa dạng thay thế cho cơ cấu xã hội đơn giản gồm công nhân, nông dân, trí thức trước đổi mới."
+  },
+  {
+    "id": "c5_50",
+    "chapter": 5,
+    "question": "So sánh cơ cấu xã hội - giai cấp Việt Nam trước đổi mới (1986) và hiện nay, sự biến đổi diễn ra ở phạm vi nào?",
+    "options": {
+      "A": "Chỉ thay đổi tên gọi hành chính mà không biến đổi trong nội bộ từng giai cấp.",
+      "B": "Diễn ra trong nội bộ từng giai cấp, tầng lớp, có sự chuyển hóa lẫn nhau giữa các giai cấp, tầng lớp và xuất hiện tầng lớp xã hội mới.",
+      "C": "Các giai cấp, tầng lớp hoàn toàn khép kín, không có sự chuyển hóa qua lại với nhau.",
+      "D": "Làm giảm vai trò lãnh đạo của giai cấp công nhân và vai trò sáng tạo của đội ngũ trí thức."
+    },
+    "answer": "B",
+    "explanation": "Sự biến đổi phức tạp, đa dạng diễn ra trong nội bộ từng giai cấp, tầng lớp cơ bản; thậm chí có sự chuyển hóa lẫn nhau giữa các giai cấp, tầng lớp và xuất hiện những tầng lớp xã hội mới."
+  },
+  {
+    "id": "c5_51",
+    "chapter": 5,
+    "question": "Đâu KHÔNG phải là một trong các giai cấp, tầng lớp, lực lượng cơ bản trong cơ cấu xã hội - giai cấp Việt Nam thời kỳ quá độ được phân tích chi tiết ở mục 3.1?",
+    "options": {
+      "A": "Giai cấp công nhân và giai cấp nông dân.",
+      "B": "Đội ngũ trí thức và đội ngũ doanh nhân.",
+      "C": "Tầng lớp quý tộc phong kiến và địa chủ đại điền trang.",
+      "D": "Phụ nữ và đội ngũ thanh niên."
+    },
+    "answer": "C",
+    "explanation": "Mục 3.1 phân tích 6 lực lượng cơ bản trong cơ cấu XH-GC Việt Nam: giai cấp công nhân, giai cấp nông dân, đội ngũ trí thức, đội ngũ doanh nhân, phụ nữ và đội ngũ thanh niên."
+  },
+  {
+    "id": "c5_52",
+    "chapter": 5,
+    "question": "Trong mục 3.1, lực lượng nào được đánh giá là 'lực lượng quan trọng và đông đảo trong đội ngũ những người lao động tạo dựng nên xã hội, thể hiện vai trò trong mọi lĩnh vực xã hội và trong gia đình'?",
+    "options": {
+      "A": "Đội ngũ doanh nhân vừa và nhỏ.",
+      "B": "Tầng lớp tiểu chủ ở nông thôn.",
+      "C": "Tầng lớp trung lưu ở đô thị.",
+      "D": "Phụ nữ."
+    },
+    "answer": "D",
+    "explanation": "Giáo trình nêu rõ: Phụ nữ là một lực lượng quan trọng và đông đảo trong đội ngũ những người lao động tạo dựng nên xã hội, thể hiện vai trò quan trọng trong mọi lĩnh vực đời sống xã hội và trong gia đình."
+  },
+  {
+    "id": "c5_53",
+    "chapter": 5,
+    "question": "Trong nội dung kinh tế của liên minh giai cấp, tầng lớp ở Việt Nam, việc chuyển giao và ứng dụng khoa học - kỹ thuật, công nghệ cao được nhấn mạnh vào những lĩnh vực nào?",
+    "options": {
+      "A": "Vào quá trình sản xuất kinh doanh nông nghiệp, công nghiệp và dịch vụ nhằm gắn kết chặt chẽ các lĩnh vực kinh tế cơ bản.",
+      "B": "Chỉ áp dụng duy nhất vào lĩnh vực nghiên cứu lý thuyết tại các trường đại học.",
+      "C": "Chỉ áp dụng cho các doanh nghiệp nhà nước lớn, không chuyển giao cho nông nghiệp.",
+      "D": "Hạn chế ứng dụng công nghệ cao trong nông nghiệp để duy trì lao động thủ công."
+    },
+    "answer": "A",
+    "explanation": "Nội dung kinh tế nhấn mạnh chuyển giao và ứng dụng KH-KT, công nghệ hiện đại (nhất là công nghệ cao) vào sản xuất kinh doanh nông nghiệp, công nghiệp, dịch vụ để gắn kết các lĩnh vực kinh tế cơ bản."
+  },
+  {
+    "id": "c5_54",
+    "chapter": 5,
+    "question": "Đâu KHÔNG phải là nội dung chính trị của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH ở Việt Nam?",
+    "options": {
+      "A": "Giữ vững lập trường chính trị - tư tưởng của GCCN và vai trò lãnh đạo của Đảng Cộng sản Việt Nam.",
+      "B": "Thực hiện đa đảng đối lập để mỗi giai cấp thành lập một đảng cầm quyền riêng biệt.",
+      "C": "Phát huy dân chủ XHCN, quyền làm chủ nhân dân, củng cố đại đoàn kết và xây dựng Đảng trong sạch vững mạnh.",
+      "D": "Xây dựng Nhà nước pháp quyền XHCN và kiên quyết đấu tranh chống âm mưu 'diễn biến hòa bình'."
+    },
+    "answer": "B",
+    "explanation": "Nội dung chính trị của liên minh ở Việt Nam khẳng định giữ vững vai trò lãnh đạo của Đảng Cộng sản Việt Nam, không thực hiện đa đảng đối lập."
+  },
+  {
+    "id": "c5_55",
+    "chapter": 5,
+    "question": "Đâu KHÔNG phải là nội dung văn hóa - xã hội của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH ở Việt Nam?",
+    "options": {
+      "A": "Gắn tăng trưởng kinh tế với phát triển văn hóa, xây dựng con người và thực hiện tiến bộ, công bằng xã hội.",
+      "B": "Nâng cao chất lượng nguồn nhân lực, xóa đói giảm nghèo, chăm sóc sức khỏe và thực hiện tốt an sinh xã hội.",
+      "C": "Cắt giảm đầu tư cho giáo dục và y tế cơ sở để tập trung toàn bộ vốn cho công nghiệp nặng.",
+      "D": "Xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, đồng thời tiếp thu tinh hoa nhân loại."
+    },
+    "answer": "C",
+    "explanation": "Nội dung văn hóa - xã hội nhấn mạnh nâng cao dân trí, chất lượng nguồn nhân lực, chăm sóc sức khỏe, xóa đói giảm nghèo và bảo đảm an sinh xã hội (không cắt giảm giáo dục, y tế)."
+  },
+  {
+    "id": "c5_56",
+    "chapter": 5,
+    "question": "Phương hướng thứ nhất trong 5 phương hướng xây dựng cơ cấu XH-GC và tăng cường liên minh ở Việt Nam là gì?",
+    "options": {
+      "A": "Xóa bỏ mọi thành phần kinh tế ngoài nhà nước để thu hẹp cơ cấu giai cấp.",
+      "B": "Tạm dừng công nghiệp hóa để giữ ổn định tuyệt đối cơ cấu nông dân hiện tại.",
+      "C": "Chỉ tập trung đổi mới hoạt động của Mặt trận Tổ quốc mà chưa cần phát triển kinh tế.",
+      "D": "Đẩy mạnh CNH, HĐH; giải quyết tốt mối quan hệ giữa tăng trưởng kinh tế với đảm bảo tiến bộ, công bằng xã hội."
+    },
+    "answer": "D",
+    "explanation": "Phương hướng thứ nhất: đẩy mạnh CNH, HĐH; giải quyết tốt mối quan hệ giữa tăng trưởng kinh tế với bảo đảm tiến bộ, công bằng xã hội nhằm tạo môi trường thúc đẩy biến đổi cơ cấu XH-GC tích cực."
+  },
+  {
+    "id": "c5_57",
+    "chapter": 5,
+    "question": "Trong chính sách đối với giai cấp nông dân (phương hướng thứ hai), các dịch vụ cơ bản nào cần được mở rộng và nâng cao chất lượng cung ứng ở nông thôn?",
+    "options": {
+      "A": "Điện, nước sạch, y tế, giáo dục, thông tin... nhằm cải thiện chất lượng cuộc sống dân cư nông thôn.",
+      "B": "Chỉ cung ứng điện sản xuất mà không cần quan tâm nước sạch hay thông tin.",
+      "C": "Chỉ xây dựng các khu trung tâm thương mại xa xỉ phục vụ khách du lịch nước ngoài.",
+      "D": "Thu hẹp mạng lưới y tế và giáo dục cơ sở để tập trung hoàn toàn về các thành phố lớn."
+    },
+    "answer": "A",
+    "explanation": "Chính sách với nông dân nêu rõ: mở rộng và nâng cao chất lượng cung ứng các dịch vụ cơ bản về điện, nước sạch, y tế, giáo dục, thông tin... cải thiện chất lượng sống dân cư nông thôn."
+  },
+  {
+    "id": "c5_58",
+    "chapter": 5,
+    "question": "Trong chính sách đối với thế hệ trẻ (phương hướng thứ hai), giáo trình nhấn mạnh hai tổ chức thanh niên nào cần chủ động hướng dẫn phong trào thi đua yêu nước ở phương hướng thứ năm?",
+    "options": {
+      "A": "Tổng Liên đoàn Lao động Việt Nam và Hội Nông dân Việt Nam.",
+      "B": "Đoàn Thanh niên Cộng sản Hồ Chí Minh và Hội Liên hiệp Thanh niên Việt Nam.",
+      "C": "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam và Phòng Thương mại.",
+      "D": "Hội Liên hiệp Phụ nữ Việt Nam và Hội Cựu chiến binh Việt Nam."
+    },
+    "answer": "B",
+    "explanation": "Phương hướng thứ năm nêu rõ: Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam cần chủ động hướng dẫn các phong trào thi đua yêu nước, phát huy tài năng sáng tạo của tuổi trẻ."
+  },
+  {
+    "id": "c5_59",
+    "chapter": 5,
+    "question": "So sánh góc độ chính trị và góc độ kinh tế của liên minh giai cấp, tầng lớp trong TKQĐ lên CNXH, cặp nội dung nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Chính trị: chuyển dịch cơ cấu kinh tế; Kinh tế: duy trì chính quyền chuyên chính vô sản.",
+      "B": "Chính trị: chuyển giao công nghệ cao; Kinh tế: chống âm mưu diễn biến hòa bình.",
+      "C": "Chính trị: tập hợp lực lượng giành và giữ chính quyền, xây dựng chế độ mới; Kinh tế: yêu cầu CNH-HĐH, chuyển dịch cơ cấu và nhu cầu lợi ích kinh tế.",
+      "D": "Chính trị và kinh tế hoàn toàn tách rời, không có mối liên hệ trong việc hình thành khối liên minh."
+    },
+    "answer": "C",
+    "explanation": "Góc độ chính trị xuất phát từ nhu cầu tập hợp lực lượng giành, giữ chính quyền và xây dựng chế độ mới; góc độ kinh tế xuất phát từ yêu cầu CNH-HĐH, chuyển dịch cơ cấu kinh tế và lợi ích kinh tế chung."
+  },
+  {
+    "id": "c5_60",
+    "chapter": 5,
+    "question": "Đâu KHÔNG phải là biểu hiện biến đổi của giai cấp nông dân Việt Nam trong thời kỳ quá độ lên CNXH được nêu ở mục 3.1?",
+    "options": {
+      "A": "Có xu hướng giảm dần về số lượng và tỷ lệ trong cơ cấu xã hội - giai cấp.",
+      "B": "Một bộ phận chuyển sang lao động trong các khu công nghiệp, dịch vụ và trở thành công nhân.",
+      "C": "Xuất hiện những chủ trang trại lớn, đồng thời vẫn còn nông dân mất đất, làm thuê và phân hóa giàu nghèo.",
+      "D": "Tăng vọt tỷ lệ lên trên 90% dân số và hoàn toàn xóa sạch chênh lệch thu nhập trong nông thôn."
+    },
+    "answer": "D",
+    "explanation": "Giai cấp nông dân có xu hướng giảm dần về số lượng và tỷ lệ (không tăng lên 90%), đồng thời sự phân hóa giàu nghèo trong nội bộ nông dân ngày càng rõ."
+  },
+  {
+    "id": "c5_61",
+    "chapter": 5,
+    "question": "Trong đội ngũ doanh nhân Việt Nam hiện nay, cơ cấu gồm những bộ phận nào được mô tả trong giáo trình?",
+    "options": {
+      "A": "Gồm cả doanh nhân có tiềm lực kinh tế lớn lẫn doanh nhân vừa và nhỏ thuộc các thành phần kinh tế khác nhau.",
+      "B": "Chỉ gồm các giám đốc doanh nghiệp nhà nước độc quyền ở cấp trung ương.",
+      "C": "Chỉ gồm các nhà đầu tư nước ngoài đến từ các nước châu Âu và Bắc Mỹ.",
+      "D": "Chỉ gồm các chủ hộ kinh doanh nông nghiệp tự cung tự cấp ở miền núi."
+    },
+    "answer": "A",
+    "explanation": "Trong đội ngũ doanh nhân Việt Nam có các doanh nhân tiềm lực kinh tế lớn và doanh nhân vừa, nhỏ thuộc các thành phần kinh tế khác nhau, cùng đóng góp tích cực vào phát triển KT-XH và an sinh xã hội."
+  },
+  {
+    "id": "c5_62",
+    "chapter": 5,
+    "question": "Chăm lo, phát triển đội ngũ thanh niên ở Việt Nam được giáo trình khẳng định có vị trí hai mặt nào đối với sự ổn định và phát triển vững bền của đất nước?",
+    "options": {
+      "A": "Chỉ là một hoạt động phong trào mang tính thời vụ ngắn hạn.",
+      "B": "Vừa là mục tiêu, vừa là động lực bảo đảm cho sự ổn định và phát triển vững bền của đất nước.",
+      "C": "Chỉ là trách nhiệm riêng của gia đình, không thuộc mục tiêu chiến lược của xã hội.",
+      "D": "Chỉ là công cụ kinh tế tạm thời trong giai đoạn dân số vàng."
+    },
+    "answer": "B",
+    "explanation": "Giáo trình khẳng định: Chăm lo, phát triển thanh niên vừa là mục tiêu, vừa là động lực bảo đảm cho sự ổn định và phát triển vững bền của đất nước."
+  },
+  {
+    "id": "c5_63",
+    "chapter": 5,
+    "question": "Trong phương hướng thứ hai (hệ thống chính sách xã hội tổng thể), các chính sách liên quan đến cơ cấu xã hội - giai cấp phải chú ý giải quyết đồng thời hai loại quan hệ nào?",
+    "options": {
+      "A": "Chỉ giải quyết quan hệ đối ngoại với các nước láng giềng mà không cần chú ý quan hệ nội bộ.",
+      "B": "Chỉ tập trung vào mối quan hệ giữa các doanh nghiệp lớn với ngân hàng thương mại.",
+      "C": "Mối quan hệ trong nội bộ từng giai cấp, tầng lớp và mối quan hệ giữa các giai cấp, tầng lớp với nhau.",
+      "D": "Chỉ giải quyết quan hệ giữa trung ương với địa phương về phân bổ ngân sách."
+    },
+    "answer": "C",
+    "explanation": "Các chính sách về cơ cấu XH-GC không chỉ liên quan từng giai cấp, tầng lớp mà còn phải giải quyết tốt quan hệ trong nội bộ từng giai cấp, tầng lớp và quan hệ giữa các giai cấp, tầng lớp với nhau."
+  },
+  {
+    "id": "c5_64",
+    "chapter": 5,
+    "question": "Đâu KHÔNG phải là biện pháp cụ thể trong chính sách xã hội đối với đội ngũ trí thức được nêu ở phương hướng thứ hai?",
+    "options": {
+      "A": "Tôn trọng và phát huy tự do tư tưởng trong hoạt động nghiên cứu, sáng tạo.",
+      "B": "Trọng dụng trí thức trên cơ sở đánh giá đúng phẩm chất, năng lực và kết quả cống hiến.",
+      "C": "Bảo vệ quyền sở hữu trí tuệ, đãi ngộ xứng đáng và có cơ chế đặc biệt thu hút nhân tài.",
+      "D": "Áp đặt cơ chế hành chính cứng nhắc hạn chế tự do sáng tạo khoa học của trí thức."
+    },
+    "answer": "D",
+    "explanation": "Chính sách đối với trí thức đề cao tôn trọng và phát huy tự do tư tưởng trong nghiên cứu, sáng tạo — trái ngược hoàn toàn với áp đặt hành chính cứng nhắc."
+  },
+  {
+    "id": "c5_65",
+    "chapter": 5,
+    "question": "Đâu KHÔNG phải là nội dung của chính sách xã hội đối với phụ nữ được trình bày ở phương hướng thứ hai?",
+    "options": {
+      "A": "Hạn chế phụ nữ tham gia vào cấp ủy Đảng và bộ máy quản lý các cấp.",
+      "B": "Nâng cao trình độ mọi mặt, đời sống vật chất tinh thần và thực hiện tốt bình đẳng giới.",
+      "C": "Nghiên cứu bổ sung, hoàn thiện luật pháp và chính sách đối với lao động nữ.",
+      "D": "Kiên quyết chống tệ nạn xã hội và xử lý nghiêm minh hành vi bạo lực, buôn bán, xâm hại nhân phẩm phụ nữ."
+    },
+    "answer": "A",
+    "explanation": "Chính sách đối với phụ nữ nhấn mạnh tăng tỷ lệ phụ nữ tham gia vào cấp ủy và bộ máy quản lý các cấp (không phải hạn chế)."
+  },
+  {
+    "id": "c5_66",
+    "chapter": 5,
+    "question": "Trong quy luật biến đổi thứ ba, ngoài sự liên minh và xích lại gần nhau, tính đa dạng và tính độc lập tương đối của các giai cấp, tầng lớp còn dẫn đến hiện tượng nào?",
+    "options": {
+      "A": "Sự đóng băng vĩnh viễn ranh giới cứng nhắc giữa mọi tầng lớp trong xã hội.",
+      "B": "Diễn ra việc hòa nhập, chuyển đổi bộ phận giữa các nhóm xã hội (trong đó GCCN giữ vai trò chủ đạo, tiên phong).",
+      "C": "Sự biến mất hoàn toàn của giai cấp công nhân ngay đầu thời kỳ quá độ.",
+      "D": "Sự xung đột vũ trang liên miên không thể điều hòa giữa công nhân và trí thức."
+    },
+    "answer": "B",
+    "explanation": "Tính đa dạng và độc lập tương đối của các giai cấp, tầng lớp làm diễn ra việc hòa nhập, chuyển đổi bộ phận giữa các nhóm xã hội; trong đó GCCN giữ vai trò chủ đạo, tiên phong."
+  },
+  {
+    "id": "c5_67",
+    "chapter": 5,
+    "question": "Trong nội dung kinh tế của liên minh giai cấp, tầng lớp ở Việt Nam, việc tổ chức giao lưu, hợp tác, liên kết kinh tế được thực hiện ở những phạm vi nào?",
+    "options": {
+      "A": "Chỉ giới hạn trong nội bộ các doanh nghiệp nhà nước thuộc cùng một tỉnh.",
+      "B": "Chỉ thực hiện liên kết giữa nông nghiệp với nông nghiệp, không liên kết với dịch vụ.",
+      "C": "Giữa công nghiệp - nông nghiệp - KHCN - dịch vụ; giữa các ngành, các thành phần kinh tế, các vùng kinh tế trong nước và quốc tế.",
+      "D": "Chỉ thực hiện giao lưu kinh tế trong phạm vi hộ gia đình tự cung tự cấp."
+    },
+    "answer": "C",
+    "explanation": "Nội dung kinh tế yêu cầu tổ chức giao lưu, hợp tác, liên kết giữa công nghiệp - nông nghiệp - KHCN - dịch vụ; giữa các ngành, các thành phần kinh tế, các vùng kinh tế trong nước và quốc tế."
+  },
+  {
+    "id": "c5_68",
+    "chapter": 5,
+    "question": "Trong phương hướng thứ năm, mọi chính sách, pháp luật của Nhà nước phục vụ, kiến tạo phát triển phải hướng tới mục tiêu nào?",
+    "options": {
+      "A": "Chỉ bảo vệ lợi ích của một nhóm doanh nghiệp lớn có tiềm lực tài chính mạnh.",
+      "B": "Tạo ra đặc quyền hành chính riêng cho đội ngũ cán bộ quản lý cấp cao.",
+      "C": "Thu hẹp quyền tự do phát triển hợp pháp của các tầng lớp xã hội mới xuất hiện.",
+      "D": "Tạo môi trường để mọi thành viên xã hội phát triển công bằng trước pháp luật, phục vụ và bảo vệ lợi ích căn bản chính đáng của các giai cấp, tầng lớp."
+    },
+    "answer": "D",
+    "explanation": "Xây dựng Nhà nước phục vụ, kiến tạo phát triển nhằm tạo môi trường công bằng trước pháp luật; mọi chính sách, pháp luật phải phục vụ, bảo vệ và vì lợi ích căn bản chính đáng của các giai cấp, tầng lớp."
+  },
+  {
+    "id": "c5_69",
+    "chapter": 5,
+    "question": "Đâu KHÔNG phải là một trong 3 quy luật biến đổi của cơ cấu xã hội - giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": {
+      "A": "Cơ cấu xã hội - giai cấp tự động đồng nhất hoàn toàn thành một giai cấp duy nhất ngay khi giành chính quyền.",
+      "B": "Cơ cấu xã hội - giai cấp biến đổi gắn liền và bị quy định bởi cơ cấu kinh tế.",
+      "C": "Cơ cấu xã hội - giai cấp biến đổi phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới.",
+      "D": "Cơ cấu xã hội - giai cấp biến đổi trong mối quan hệ vừa đấu tranh, vừa liên minh, dẫn đến xích lại gần nhau."
+    },
+    "answer": "A",
+    "explanation": "Trong TKQĐ, cơ cấu XH-GC không thể tự động đồng nhất ngay thành một giai cấp duy nhất mà biến đổi phức tạp, đa dạng gắn với cơ cấu kinh tế nhiều thành phần."
+  },
+  {
+    "id": "c5_70",
+    "chapter": 5,
+    "question": "Mục tiêu chung của việc các giai cấp, tầng lớp và nhóm xã hội trong cơ cấu xã hội - giai cấp thời kỳ quá độ hợp lực với nhau là gì?",
+    "options": {
+      "A": "Duy trì nguyên trạng sự bất bình đẳng và phân hóa giàu nghèo của xã hội cũ.",
+      "B": "Tạo sức mạnh tổng hợp để thực hiện những mục tiêu, nội dung, nhiệm vụ của thời kỳ quá độ lên CNXH.",
+      "C": "Xóa bỏ vai trò lãnh đạo của Đảng Cộng sản đối với hệ thống chính trị.",
+      "D": "Tách rời lợi ích của các tầng lớp xã hội khỏi sự phát triển chung của đất nước."
+    },
+    "answer": "B",
+    "explanation": "Mỗi giai cấp, tầng lớp và nhóm xã hội có vị trí, vai trò xác định song cùng hợp lực tạo sức mạnh tổng hợp thực hiện mục tiêu, nội dung, nhiệm vụ của thời kỳ quá độ lên CNXH."
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "c7_41",
+    "chapter": 7,
+    "question": "Trong trích dẫn của C.Mác và Ph.Ăngghen ở mục 1.1, gia đình được gọi là 'quan hệ thứ ba tham dự ngay từ đầu vào quá trình phát triển lịch sử' bởi hoạt động cơ bản nào?",
+    "options": {
+      "A": "Hàng ngày tái tạo ra đời sống bản thân mình và tạo ra những người khác, sinh sôi, nảy nở (quan hệ vợ chồng, cha mẹ - con cái).",
+      "B": "Hoạt động trao đổi hàng hóa quốc tế giữa các quốc gia dân tộc hiện đại.",
+      "C": "Hoạt động tổ chức bầu cử nghị viện và ban hành hệ thống pháp luật thành văn.",
+      "D": "Hoạt động khai thác tài nguyên khoáng sản bằng dây chuyền đại công nghiệp."
+    },
+    "answer": "A",
+    "explanation": "C.Mác và Ph.Ăngghen chỉ rõ: 'Quan hệ thứ ba tham dự ngay từ đầu vào quá trình phát triển lịch sử: hàng ngày tái tạo ra đời sống của bản thân mình, con người bắt đầu tạo ra những người khác, sinh sôi, nảy nở — đó là gia đình'."
+  },
+  {
+    "id": "c7_42",
+    "chapter": 7,
+    "question": "Mức độ tác động của gia đình đối với xã hội phụ thuộc vào những yếu tố nào được nêu trong mục 1.2?",
+    "options": {
+      "A": "Chỉ phụ thuộc duy nhất vào số lượng con cái sinh ra trong mỗi hộ gia đình.",
+      "B": "Phụ thuộc bản chất từng chế độ xã hội, đường lối chính sách giai cấp cầm quyền và mô hình, kết cấu, đặc điểm mỗi hình thức gia đình.",
+      "C": "Hoàn toàn không phụ thuộc vào bản chất chế độ xã hội hay chính sách của Nhà nước.",
+      "D": "Chỉ phụ thuộc vào vị trí địa lý nông thôn hay thành thị của gia đình đó."
+    },
+    "answer": "B",
+    "explanation": "Giáo trình nêu rõ: mức độ tác động của gia đình đối với xã hội phụ thuộc vào bản chất từng chế độ xã hội, đường lối chính sách của giai cấp cầm quyền và mô hình, kết cấu, đặc điểm của mỗi hình thức gia đình trong lịch sử."
+  },
+  {
+    "id": "c7_43",
+    "chapter": 7,
+    "question": "Đâu KHÔNG phải là một trong 4 chức năng cơ bản của gia đình được phân tích chi tiết ở mục 1.3?",
+    "options": {
+      "A": "Chức năng tái sản xuất ra con người và chức năng nuôi dưỡng, giáo dục.",
+      "B": "Chức năng kinh tế và tổ chức tiêu dùng.",
+      "C": "Chức năng xét xử hình sự và thi hành án phạt tù đối với công dân.",
+      "D": "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình."
+    },
+    "answer": "C",
+    "explanation": "4 chức năng cơ bản của gia đình gồm: tái sản xuất ra con người; nuôi dưỡng, giáo dục; kinh tế và tổ chức tiêu dùng; thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình (ngoài ra còn có chức năng văn hóa, chính trị)."
+  },
+  {
+    "id": "c7_44",
+    "chapter": 7,
+    "question": "Để thực hiện tốt chức năng nuôi dưỡng, giáo dục con cái, giáo trình nhấn mạnh mỗi người làm cha, làm mẹ cần phải có điều kiện cơ bản nào?",
+    "options": {
+      "A": "Chỉ cần bảo đảm cung cấp đầy đủ tiền bạc và đồ chơi cho con cái.",
+      "B": "Giao khoán hoàn toàn việc rèn luyện đạo đức của con cho nhà trường và xã hội.",
+      "C": "Áp dụng biện pháp răn đe kỷ luật hà khắc theo kiểu gia trưởng truyền thống.",
+      "D": "Phải có kiến thức cơ bản, tương đối toàn diện về mọi mặt, văn hóa, học vấn và đặc biệt là phương pháp giáo dục."
+    },
+    "answer": "D",
+    "explanation": "Giáo trình nêu rõ: Thực hiện tốt chức năng nuôi dưỡng, giáo dục đòi hỏi mỗi người làm cha, làm mẹ phải có kiến thức cơ bản, tương đối toàn diện về mọi mặt, văn hóa, học vấn, đặc biệt là phương pháp giáo dục."
+  },
+  {
+    "id": "c7_45",
+    "chapter": 7,
+    "question": "Trong chức năng tổ chức tiêu dùng của gia đình, bên cạnh việc sử dụng hợp lý các khoản thu nhập, gia đình còn sử dụng yếu tố nào để tạo môi trường văn hóa lành mạnh?",
+    "options": {
+      "A": "Sử dụng hợp lý quỹ thời gian nhàn rỗi để nâng cao sức khỏe và duy trì sở thích, sắc thái riêng của mỗi người.",
+      "B": "Tăng tối đa thời gian làm thêm ngoài giờ và cắt bỏ mọi hoạt động nghỉ ngơi chung.",
+      "C": "Chỉ chi tiêu cho ăn uống hàng ngày mà không dành ngân sách cho văn hóa, tinh thần.",
+      "D": "Tách biệt hoàn toàn chi tiêu của từng thành viên mà không có kế hoạch gia đình chung."
+    },
+    "answer": "A",
+    "explanation": "Tổ chức tiêu dùng của gia đình là sử dụng hợp lý các khoản thu nhập cùng với sử dụng quỹ thời gian nhàn rỗi để tạo môi trường văn hóa lành mạnh, nâng cao sức khỏe và duy trì sở thích riêng."
+  },
+  {
+    "id": "c7_46",
+    "chapter": 7,
+    "question": "Với chức năng văn hóa, gia đình thực hiện đồng thời ba vai trò nào đối với các giá trị văn hóa của dân tộc và xã hội?",
+    "options": {
+      "A": "Chỉ tiêu thụ các sản phẩm giải trí nhập khẩu từ bên ngoài.",
+      "B": "Vừa là nơi lưu giữ truyền thống văn hóa, vừa là nơi sáng tạo và thụ hưởng những giá trị văn hóa của xã hội.",
+      "C": "Chỉ đóng vai trò lưu giữ thụ động mà không sáng tạo hay thụ hưởng giá trị văn hóa.",
+      "D": "Thay thế hoàn toàn vai trò của các thiết chế văn hóa công cộng của Nhà nước."
+    },
+    "answer": "B",
+    "explanation": "Với chức năng văn hóa, gia đình lưu giữ truyền thống văn hóa dân tộc và tộc người; không chỉ là nơi lưu giữ mà còn là nơi sáng tạo và thụ hưởng những giá trị văn hóa của xã hội."
+  },
+  {
+    "id": "c7_47",
+    "chapter": 7,
+    "question": "Ai là tác giả của luận điểm: 'Bước thứ hai và là bước chủ yếu là thủ tiêu chế độ tư hữu về ruộng đất, công xưởng và nhà máy. Chính như thế và chỉ có như thế mới mở được con đường giải phóng hoàn toàn và thật sự cho phụ nữ, mới thủ tiêu được chế độ nô lệ gia đình'?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "Hồ Chí Minh.",
+      "C": "V.I.Lênin.",
+      "D": "Xanh Ximông."
+    },
+    "answer": "C",
+    "explanation": "Đây là câu viết nổi tiếng của V.I.Lênin được trích dẫn trong mục 2.1 (Cơ sở kinh tế - xã hội xây dựng gia đình trong TKQĐ lên CNXH)."
+  },
+  {
+    "id": "c7_48",
+    "chapter": 7,
+    "question": "Trong mục 2.1, Ph.Ăngghen đã dự báo điều gì sẽ xảy ra khi tư liệu sản xuất chuyển thành tài sản chung của xã hội?",
+    "options": {
+      "A": "Gia đình cá thể sẽ mở rộng quy mô thành các tập đoàn kinh tế tư nhân lớn.",
+      "B": "Người phụ nữ sẽ hoàn toàn rút khỏi lao động xã hội để quay về nội trợ.",
+      "C": "Quan hệ hôn nhân sẽ phụ thuộc hoàn toàn vào địa vị kinh tế và tài sản thừa kế.",
+      "D": "Gia đình cá thể không còn là đơn vị kinh tế của xã hội; nền kinh tế tư nhân biến thành ngành lao động xã hội và việc nuôi dạy con trở thành công việc xã hội."
+    },
+    "answer": "D",
+    "explanation": "Ph.Ăngghen nhấn mạnh: 'Tư liệu sản xuất chuyển thành tài sản chung, thì gia đình cá thể sẽ không còn là đơn vị kinh tế của xã hội nữa. Nền kinh tế tư nhân biến thành một ngành lao động xã hội. Việc nuôi dạy con cái trở thành công việc của xã hội'."
+  },
+  {
+    "id": "c7_49",
+    "chapter": 7,
+    "question": "Đâu KHÔNG phải là một trong 4 cơ sở xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội được trình bày ở mục 2?",
+    "options": {
+      "A": "Cơ sở thần quyền tôn giáo và luật lệ gia trưởng cổ truyền.",
+      "B": "Cơ sở kinh tế - xã hội và cơ sở chính trị - xã hội.",
+      "C": "Cơ sở văn hóa.",
+      "D": "Chế độ hôn nhân tiến bộ."
+    },
+    "answer": "A",
+    "explanation": "4 cơ sở xây dựng gia đình trong TKQĐ lên CNXH gồm: cơ sở kinh tế - xã hội, cơ sở chính trị - xã hội, cơ sở văn hóa và chế độ hôn nhân tiến bộ."
+  },
+  {
+    "id": "c7_50",
+    "chapter": 7,
+    "question": "Theo mục 2.4, vì sao hôn nhân một vợ một chồng là kết quả tất yếu của hôn nhân xuất phát từ tình yêu?",
+    "options": {
+      "A": "Vì pháp luật cổ đại đã bắt buộc mọi chế độ xã hội chỉ được lấy một vợ một chồng.",
+      "B": "Vì bản chất của tình yêu là không thể chia sẻ được, phù hợp quy luật tự nhiên, tâm lý, tình cảm và đạo đức con người.",
+      "C": "Vì hôn nhân một vợ một chồng giúp tập trung tài sản vào tay người đàn ông trong gia đình.",
+      "D": "Vì nó chỉ nhằm mục đích giảm quy mô dân số trong thời kỳ công nghiệp hóa."
+    },
+    "answer": "B",
+    "explanation": "Giáo trình nêu rõ: Bản chất của tình yêu là không thể chia sẻ được, nên hôn nhân một vợ một chồng là kết quả tất yếu của hôn nhân xuất phát từ tình yêu, phù hợp quy luật tự nhiên, tâm lý, tình cảm, đạo đức."
+  },
+  {
+    "id": "c7_51",
+    "chapter": 7,
+    "question": "Trong chế độ hôn nhân tiến bộ, việc thực hiện thủ tục pháp lý trong hôn nhân có tác động như thế nào đến quyền tự do kết hôn và tự do ly hôn chính đáng?",
+    "options": {
+      "A": "Ngăn cản và triệt tiêu hoàn toàn quyền tự do kết hôn của nam nữ thanh niên.",
+      "B": "Chỉ bảo vệ quyền lợi của người chồng khi phát sinh tranh chấp tài sản gia đình.",
+      "C": "Không ngăn cản quyền tự do kết hôn và tự do ly hôn chính đáng, mà ngược lại là cơ sở để thực hiện những quyền đó đầy đủ nhất.",
+      "D": "Là thủ tục tùy chọn không có ý nghĩa bảo vệ hạnh phúc cá nhân hay ngăn chặn lợi dụng hôn nhân."
+    },
+    "answer": "C",
+    "explanation": "Thực hiện thủ tục pháp lý trong hôn nhân không ngăn cản quyền tự do kết hôn và tự do ly hôn chính đáng, mà ngược lại là cơ sở để thực hiện những quyền đó một cách đầy đủ nhất và ngăn chặn hành vi vụ lợi."
+  },
+  {
+    "id": "c7_52",
+    "chapter": 7,
+    "question": "Trong mục 3.1.1, gia đình Việt Nam ngày nay được gọi là 'gia đình quá độ' trong bước chuyển biến lịch sử nào?",
+    "options": {
+      "A": "Từ xã hội cộng sản nguyên thủy sang xã hội chiếm hữu nô lệ.",
+      "B": "Từ xã hội công nghiệp hiện đại quay về xã hội nông nghiệp cổ truyền.",
+      "C": "Từ xã hội phong kiến phân tán sang xã hội tư bản độc quyền nhà nước.",
+      "D": "Từ xã hội nông nghiệp cổ truyền sang xã hội công nghiệp hiện đại."
+    },
+    "answer": "D",
+    "explanation": "Gia đình Việt Nam ngày nay được coi là 'gia đình quá độ' trong bước chuyển biến từ xã hội nông nghiệp cổ truyền sang xã hội công nghiệp hiện đại."
+  },
+  {
+    "id": "c7_53",
+    "chapter": 7,
+    "question": "So sánh gia đình Việt Nam truyền thống với gia đình Việt Nam hiện đại về số thế hệ cùng chung sống, sự thay đổi phổ biến nhất là gì?",
+    "options": {
+      "A": "Từ gia đình truyền thống 3 - 4 thế hệ thu nhỏ phổ biến thành gia đình hạt nhân 2 thế hệ (cha mẹ - con cái).",
+      "B": "Từ gia đình hạt nhân 2 thế hệ mở rộng thành gia đình 5 - 6 thế hệ cùng sống chung.",
+      "C": "Từ gia đình đơn thân phổ biến chuyển sang gia đình tứ đại đồng đường.",
+      "D": "Hoàn toàn không có sự thu nhỏ số thành viên hay thay đổi số thế hệ trong gia đình."
+    },
+    "answer": "A",
+    "explanation": "Gia đình truyền thống xưa có thể tồn tại 3 - 4 thế hệ dưới một mái nhà, còn gia đình Việt Nam hiện đại phổ biến nhất là gia đình hạt nhân quy mô nhỏ chỉ có 2 thế hệ (cha mẹ - con cái)."
+  },
+  {
+    "id": "c7_54",
+    "chapter": 7,
+    "question": "Trong gia đình Việt Nam truyền thống, nhu cầu về con cái thể hiện trên ba phương diện nào?",
+    "options": {
+      "A": "Chỉ sinh tối đa một con, không phân biệt trai gái và không cần nối dõi.",
+      "B": "Phải có con, càng đông con càng tốt và nhất thiết phải có con trai nối dõi.",
+      "C": "Ưu tiên sinh con gái, hạn chế sinh nhiều con và chú trọng chất lượng học vấn.",
+      "D": "Hoàn toàn phụ thuộc vào quyết định của chính quyền địa phương và nhà trường."
+    },
+    "answer": "B",
+    "explanation": "Trong gia đình Việt Nam truyền thống, do ảnh hưởng phong tục và sản xuất nông nghiệp, nhu cầu về con cái gồm 3 phương diện: phải có con, càng đông con càng tốt và nhất thiết phải có con trai nối dõi."
+  },
+  {
+    "id": "c7_55",
+    "chapter": 7,
+    "question": "So sánh mối quan hệ giữa 'giáo dục gia đình' và 'giáo dục xã hội' ở Việt Nam truyền thống so với ngày nay, điểm biến đổi cơ bản là gì?",
+    "options": {
+      "A": "Trước đây giáo dục xã hội bao trùm giáo dục gia đình; ngày nay giáo dục gia đình bao trùm giáo dục xã hội.",
+      "B": "Ở cả hai thời kỳ, giáo dục gia đình chỉ tập trung vào kiến thức khoa học công nghệ hiện đại.",
+      "C": "Trước đây giáo dục gia đình là cơ sở của giáo dục xã hội; ngày nay giáo dục xã hội bao trùm lên giáo dục gia đình và đặt ra mục tiêu, yêu cầu cho giáo dục gia đình.",
+      "D": "Ngày nay đầu tư tài chính của gia đình cho giáo dục con cái giảm mạnh so với trước đây."
+    },
+    "answer": "C",
+    "explanation": "Trong xã hội truyền thống, giáo dục gia đình là cơ sở của giáo dục xã hội; ngày nay giáo dục xã hội bao trùm lên giáo dục gia đình và đưa ra mục tiêu, yêu cầu cho giáo dục gia đình, đồng thời đầu tư tài chính cho học tập tăng lên."
+  },
+  {
+    "id": "c7_56",
+    "chapter": 7,
+    "question": "Nội dung giáo dục gia đình ở Việt Nam hiện nay có xu hướng mở rộng như thế nào so với trước kia?",
+    "options": {
+      "A": "Chỉ dạy các lễ nghi giao tiếp trong dòng họ và làng xã cổ truyền.",
+      "B": "Loại bỏ hoàn toàn nội dung giáo dục đạo đức và cách ứng xử trong gia đình.",
+      "C": "Chỉ tập trung rèn luyện kỹ năng lao động thủ công truyền thống của cha ông.",
+      "D": "Không chỉ nặng về đạo đức, ứng xử gia đình, làng xã mà còn hướng đến giáo dục kiến thức khoa học hiện đại, trang bị công cụ hòa nhập thế giới."
+    },
+    "answer": "D",
+    "explanation": "Nội dung giáo dục gia đình hiện nay không chỉ nặng về đạo đức, ứng xử trong gia đình, dòng họ, làng xã mà hướng đến giáo dục kiến thức khoa học hiện đại, trang bị công cụ để con cái hòa nhập thế giới."
+  },
+  {
+    "id": "c7_57",
+    "chapter": 7,
+    "question": "Đâu KHÔNG phải là mặt trái, thách thức mà hôn nhân và gia đình Việt Nam đang phải đối mặt dưới tác động của cơ chế thị trường, KH-CN và toàn cầu hóa (mục 3.1.3)?",
+    "options": {
+      "A": "Sự bình đẳng nam nữ và quyền tự do lựa chọn nghề nghiệp của phụ nữ được nâng cao.",
+      "B": "Quan hệ vợ chồng lỏng lẻo, gia tăng tỷ lệ ly hôn, ly thân, ngoại tình, chung sống không kết hôn.",
+      "C": "Xuất hiện nhiều bi kịch gia đình, người già cô đơn, trẻ em ích kỷ, bạo hành gia đình, xâm hại tình dục.",
+      "D": "Sức ép công việc căng thẳng, không ổn định, di chuyển nhiều khiến hôn nhân trở nên khó khăn hơn."
+    },
+    "answer": "A",
+    "explanation": "Bình đẳng nam nữ và quyền tự do nghề nghiệp của phụ nữ được nâng cao là mặt TÍCH CỰC, tiến bộ của gia đình hiện đại, không phải mặt trái hay thách thức tiêu cực."
+  },
+  {
+    "id": "c7_58",
+    "chapter": 7,
+    "question": "Trong gia đình Việt Nam truyền thống, quyền lực trong gia đình tập trung ở ai và bao gồm cả những quyền đặc trưng nào?",
+    "options": {
+      "A": "Cả vợ và chồng cùng chia sẻ ngang nhau mọi quyền quyết định tài sản và công việc.",
+      "B": "Mọi quyền lực thuộc về người đàn ông (người chồng): chủ sở hữu tài sản, quyết định việc quan trọng, kể cả quyền dạy vợ, đánh con.",
+      "C": "Người phụ nữ nắm toàn quyền sở hữu tài sản và quyết định mọi công việc đối ngoại.",
+      "D": "Quyền lực gia đình được bầu chọn dân chủ giữa tất cả các thành viên mỗi năm một lần."
+    },
+    "answer": "B",
+    "explanation": "Trong gia đình truyền thống, người chồng là trụ cột, nắm mọi quyền lực, chủ sở hữu tài sản, quyết định việc quan trọng, kể cả quyền dạy vợ, đánh con."
+  },
+  {
+    "id": "c7_59",
+    "chapter": 7,
+    "question": "Trong phương hướng thứ hai (đẩy mạnh phát triển kinh tế hộ gia đình), Nhà nước hỗ trợ các hộ gia đình vay vốn ngắn hạn và dài hạn nhằm mục tiêu nào sau đây?",
+    "options": {
+      "A": "Chỉ để phục vụ mục đích chi tiêu mua sắm hàng tiêu dùng xa xỉ.",
+      "B": "Để duy trì phương thức sản xuất tự cấp tự túc khép kín không giao thương.",
+      "C": "Xóa đói giảm nghèo, chuyển dịch cơ cấu sản xuất, mở rộng phát triển kinh tế, đẩy mạnh kinh tế trang trại và làm giàu chính đáng.",
+      "D": "Thay thế hoàn toàn vai trò của các doanh nghiệp công nghiệp trong nền kinh tế."
+    },
+    "answer": "C",
+    "explanation": "Phương hướng thứ hai: tạo điều kiện hộ gia đình vay vốn ngắn hạn, dài hạn nhằm xóa đói giảm nghèo, chuyển dịch cơ cấu sản xuất, mở rộng kinh tế, đẩy mạnh kinh tế trang trại, vươn lên làm giàu chính đáng."
+  },
+  {
+    "id": "c7_60",
+    "chapter": 7,
+    "question": "Đâu KHÔNG phải là một trong các tiêu chí của 'gia đình văn hóa' được liệt kê ở phương hướng thứ tư?",
+    "options": {
+      "A": "Gia đình ấm no, hòa thuận, tiến bộ, khỏe mạnh và hạnh phúc.",
+      "B": "Thực hiện tốt nghĩa vụ công dân và thực hiện kế hoạch hóa gia đình.",
+      "C": "Đoàn kết tương trợ trong cộng đồng dân cư.",
+      "D": "Bắt buộc phải có từ ba thế hệ trở lên cùng chung sống và có ít nhất một con trai."
+    },
+    "answer": "D",
+    "explanation": "Tiêu chí gia đình văn hóa không yêu cầu phải nhiều thế hệ hay phải có con trai; nó nhấn mạnh ấm no, hòa thuận, tiến bộ, khỏe mạnh, hạnh phúc, nghĩa vụ công dân, kế hoạch hóa gia đình và đoàn kết cộng đồng."
+  },
+  {
+    "id": "c7_61",
+    "chapter": 7,
+    "question": "Theo mục 1.1, sự tồn tại và biến đổi của các mối quan hệ trong gia đình (hôn nhân, huyết thống, nuôi dưỡng) phụ thuộc trực tiếp vào yếu tố nào?",
+    "options": {
+      "A": "Phụ thuộc vào trình độ phát triển kinh tế và thể chế chính trị - xã hội.",
+      "B": "Chỉ phụ thuộc vào cảm xúc nhất thời của từng cá nhân mà không chịu tác động kinh tế.",
+      "C": "Hoàn toàn bất biến từ thời kỳ cộng sản nguyên thủy cho đến xã hội hiện đại.",
+      "D": "Chỉ phụ thuộc vào điều kiện khí hậu tự nhiên của từng vùng miền địa lý."
+    },
+    "answer": "A",
+    "explanation": "Giáo trình nêu rõ: các quan hệ gia đình có mối liên hệ chặt chẽ với nhau và biến đổi, phát triển phụ thuộc vào trình độ phát triển kinh tế và thể chế chính trị - xã hội."
+  },
+  {
+    "id": "c7_62",
+    "chapter": 7,
+    "question": "Trong chế độ hôn nhân một vợ một chồng, vợ chồng bình đẳng (mục 2.4), vợ và chồng có quyền tự do lựa chọn những vấn đề riêng chính đáng nào?",
+    "options": {
+      "A": "Chỉ người chồng mới có quyền tự do lựa chọn nghề nghiệp và công tác xã hội.",
+      "B": "Nghề nghiệp, công tác xã hội, học tập và một số nhu cầu chính đáng khác, đồng thời thống nhất giải quyết việc chung gia đình.",
+      "C": "Tự ý quyết định mọi việc chung của gia đình mà không cần bàn bạc, thống nhất với nhau.",
+      "D": "Từ bỏ hoàn toàn trách nhiệm nuôi dạy con cái để theo đuổi sở thích cá nhân."
+    },
+    "answer": "B",
+    "explanation": "Trong hôn nhân bình đẳng, vợ chồng có quyền lợi, nghĩa vụ ngang nhau, tự do lựa chọn vấn đề riêng chính đáng (nghề nghiệp, công tác xã hội, học tập...) đồng thời thống nhất giải quyết việc chung gia đình."
+  },
+  {
+    "id": "c7_63",
+    "chapter": 7,
+    "question": "Sự phát triển của kinh tế hàng hóa và nguồn thu nhập bằng tiền tăng lên đã làm thay đổi vai trò tiêu dùng của gia đình Việt Nam như thế nào?",
+    "options": {
+      "A": "Làm gia đình chấm dứt hoàn toàn việc mua sắm hàng hóa trên thị trường.",
+      "B": "Làm gia đình quay về tự sản xuất toàn bộ lương thực, quần áo để tự dùng.",
+      "C": "Làm cho gia đình trở thành một đơn vị tiêu dùng quan trọng của xã hội.",
+      "D": "Làm giảm đáng kể mức sống vật chất và tinh thần của các hộ gia đình."
+    },
+    "answer": "C",
+    "explanation": "Sự phát triển kinh tế hàng hóa và nguồn thu nhập bằng tiền của gia đình tăng lên làm cho gia đình trở thành một đơn vị tiêu dùng quan trọng của xã hội."
+  },
+  {
+    "id": "c7_64",
+    "chapter": 7,
+    "question": "Theo mục 3.1.2, trong gia đình hiện đại, độ bền vững của hôn nhân phụ thuộc rất nhiều vào những yếu tố nào thay vì chỉ yếu tố có con hay có con trai?",
+    "options": {
+      "A": "Chỉ phụ thuộc duy nhất vào sự sắp đặt của hai bên dòng họ nội ngoại.",
+      "B": "Chỉ phụ thuộc vào số lượng ruộng đất và tài sản thừa kế của cha mẹ.",
+      "C": "Chỉ phụ thuộc vào việc sinh được bao nhiêu người con trai nối dõi.",
+      "D": "Phụ thuộc rất nhiều vào các yếu tố tâm lý, tình cảm và kinh tế."
+    },
+    "answer": "D",
+    "explanation": "Trong gia đình hiện đại, sự bền vững của hôn nhân phụ thuộc rất nhiều vào các yếu tố tâm lý, tình cảm, kinh tế chứ không phải chỉ yếu tố có con hay không, có con trai hay không như truyền thống."
+  },
+  {
+    "id": "c7_65",
+    "chapter": 7,
+    "question": "Trong mục 3.1.3, quy luật nào được rút ra về mức độ mâu thuẫn thế hệ so với số lượng thế hệ cùng chung sống trong một gia đình?",
+    "options": {
+      "A": "Gia đình càng nhiều thế hệ thì mâu thuẫn giữa các thế hệ càng lớn.",
+      "B": "Gia đình càng nhiều thế hệ thì càng hoàn toàn không có mâu thuẫn thế hệ.",
+      "C": "Mâu thuẫn thế hệ chỉ xuất hiện trong các gia đình hạt nhân 2 thế hệ.",
+      "D": "Số lượng thế hệ chung sống không có bất kỳ mối liên hệ nào với mâu thuẫn thế hệ."
+    },
+    "answer": "A",
+    "explanation": "Giáo trình nêu rõ: người già thường hướng về giá trị truyền thống, tuổi trẻ hướng tới giá trị hiện đại; gia đình càng nhiều thế hệ, mâu thuẫn thế hệ càng lớn."
+  },
+  {
+    "id": "c7_66",
+    "chapter": 7,
+    "question": "Đâu KHÔNG phải là một trong các chính sách hỗ trợ sản xuất kinh doanh cho hộ gia đình được nêu ở phương hướng thứ hai (mục 3.2)?",
+    "options": {
+      "A": "Hỗ trợ phát triển sản phẩm mới, sản phẩm sử dụng nguyên liệu tại chỗ.",
+      "B": "Cấm các hộ gia đình tham gia sản xuất hàng hóa phục vụ xuất khẩu.",
+      "C": "Tạo điều kiện thuận lợi cho hộ gia đình vay vốn ngắn hạn và dài hạn.",
+      "D": "Đẩy mạnh loại hình kinh tế trang trại, chuyển dịch cơ cấu sản xuất."
+    },
+    "answer": "B",
+    "explanation": "Phương hướng thứ hai nêu rõ ngược lại: có chính sách kịp thời hỗ trợ các gia đình sản xuất kinh doanh sản phẩm mới, sản phẩm dùng nguyên liệu tại chỗ và hỗ trợ các gia đình tham gia sản xuất phục vụ xuất khẩu."
+  },
+  {
+    "id": "c7_67",
+    "chapter": 7,
+    "question": "Khi phân tích vị trí 'Gia đình là tổ ấm', giáo trình khẳng định điều gì là tiền đề, điều kiện quan trọng để cá nhân hình thành nhân cách, thể lực, trí lực trở thành công dân tốt?",
+    "options": {
+      "A": "Sự cạnh tranh gay gắt về địa vị giữa các thành viên trong cùng một mái nhà.",
+      "B": "Sự tách biệt sớm của trẻ em khỏi tình yêu thương và chăm sóc của gia đình.",
+      "C": "Sự yên ổn, hạnh phúc của mỗi gia đình — môi trường tốt nhất để cá nhân được yêu thương, nuôi dưỡng, trưởng thành.",
+      "D": "Việc áp đặt tuyệt đối ý chí của cha mẹ lên mọi sở thích cá nhân của con cái."
+    },
+    "answer": "C",
+    "explanation": "Gia đình là môi trường tốt nhất để mỗi cá nhân được yêu thương, nuôi dưỡng, chăm sóc; sự yên ổn, hạnh phúc của gia đình là tiền đề quan trọng hình thành nhân cách, thể lực, trí lực thành công dân tốt."
+  },
+  {
+    "id": "c7_68",
+    "chapter": 7,
+    "question": "Trong chức năng kinh tế của gia đình, sự khác nhau về quy mô sản xuất, sở hữu TLSX, cách tổ chức sản xuất và phân phối phụ thuộc vào yếu tố nào?",
+    "options": {
+      "A": "Hoàn toàn giống hệt nhau ở mọi thời đại lịch sử và mọi hình thức gia đình.",
+      "B": "Chỉ phụ thuộc vào số lượng thành viên nam giới trong gia đình.",
+      "C": "Không chịu ảnh hưởng từ sự phát triển của lực lượng sản xuất xã hội.",
+      "D": "Phụ thuộc vào từng hình thức gia đình khác nhau và tùy theo từng giai đoạn phát triển của xã hội."
+    },
+    "answer": "D",
+    "explanation": "Cùng với sự phát triển xã hội, ở các hình thức gia đình khác nhau và tùy từng giai đoạn phát triển của xã hội, chức năng kinh tế của gia đình có sự khác nhau về quy mô, sở hữu, tổ chức sản xuất và phân phối."
+  },
+  {
+    "id": "c7_69",
+    "chapter": 7,
+    "question": "Đâu KHÔNG phải là yếu tố cấu thành định nghĩa đầy đủ về 'gia đình' được kết luận ở cuối mục 1.1?",
+    "options": {
+      "A": "Sự bắt buộc chung một nghề nghiệp và cùng một tôn giáo giữa các thành viên.",
+      "B": "Một hình thức cộng đồng xã hội đặc biệt.",
+      "C": "Hình thành, duy trì, củng cố chủ yếu trên cơ sở hôn nhân, quan hệ huyết thống và quan hệ nuôi dưỡng.",
+      "D": "Có những quy định về quyền và nghĩa vụ của các thành viên trong gia đình."
+    },
+    "answer": "A",
+    "explanation": "Gia đình là hình thức cộng đồng xã hội đặc biệt, hình thành dựa trên hôn nhân, huyết thống, nuôi dưỡng cùng quy định quyền và nghĩa vụ của các thành viên (không đòi hỏi chung nghề nghiệp hay tôn giáo)."
+  },
+  {
+    "id": "c7_70",
+    "chapter": 7,
+    "question": "Theo mục 3.1.2, các hiện tượng tiêu cực như trẻ em hư, bỏ học sớm, lang thang, nghiện hút ma túy, mại dâm phản ánh thực trạng đáng lo ngại nào?",
+    "options": {
+      "A": "Phản ánh sự thành công tuyệt đối của công tác xã hội hóa trẻ em hiện nay.",
+      "B": "Phản ánh phần nào sự bất lực của xã hội và sự bế tắc của một số gia đình trong việc chăm sóc, giáo dục trẻ em.",
+      "C": "Chứng minh gia đình hiện đại không còn cần tham gia vào chức năng giáo dục con cái.",
+      "D": "Chỉ là hiện tượng cá biệt không liên quan đến vai trò giáo dục của gia đình và nhà trường."
+    },
+    "answer": "B",
+    "explanation": "Giáo trình chỉ rõ: hiện tượng trẻ em hư, bỏ học sớm, lang thang, nghiện hút, mại dâm cho thấy phần nào sự bất lực của xã hội và sự bế tắc của một số gia đình trong chăm sóc, giáo dục trẻ em."
+  }
+]

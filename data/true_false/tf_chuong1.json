@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tf_c1_01",
+    "chapter": 1,
+    "statement": "Trong khuôn khổ môn học Chủ nghĩa xã hội khoa học hiện nay, môn học này được nghiên cứu theo nghĩa rộng.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì trong khuôn khổ môn học, Chủ nghĩa xã hội khoa học được nghiên cứu theo nghĩa hẹp — tức là một trong ba bộ phận hợp thành chủ nghĩa Mác - Lênin.",
+    "keywords": ["nghĩa hẹp", "ba bộ phận", "chủ nghĩa Mác - Lênin"]
+  },
+  {
+    "id": "tf_c1_02",
+    "chapter": 1,
+    "statement": "Phong trào công nhân dệt thành phố Lyon (Pháp) năm 1831 và 1834 đã thể hiện tính chất chính trị rõ nét.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì phong trào công nhân dệt ở Lyon năm 1831 và 1834 (cùng phong trào Hiến chương Anh 1836-1848, công nhân dệt Xi-lê-di 1844) cho thấy giai cấp công nhân đã xuất hiện như một lực lượng chính trị độc lập.",
+    "keywords": ["Lyon", "tính chất chính trị", "lực lượng chính trị độc lập"]
+  },
+  {
+    "id": "tf_c1_03",
+    "chapter": 1,
+    "statement": "Chủ nghĩa xã hội không tưởng phê phán đầu thế kỷ XIX đã phát hiện ra quy luật vận động của chủ nghĩa tư bản và sứ mệnh lịch sử của giai cấp công nhân.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì đây chính là hạn chế lịch sử của chủ nghĩa xã hội không tưởng: không phát hiện ra quy luật vận động xã hội và CNTB, không phát hiện ra lực lượng tiên phong là giai cấp công nhân và không chỉ ra biện pháp hiện thực cải tạo xã hội.",
+    "keywords": ["hạn chế", "chủ nghĩa xã hội không tưởng", "quy luật vận động", "giai cấp công nhân"]
+  },
+  {
+    "id": "tf_c1_04",
+    "chapter": 1,
+    "statement": "Ba phát minh khoa học tự nhiên đầu thế kỷ XIX (Học thuyết Tiến hóa, Định luật Bảo toàn và chuyển hóa năng lượng, Học thuyết tế bào) là tiền đề khoa học cho sự ra đời của chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì ba phát minh đột phá trong vật lý học và sinh học của Darwin, Lomonosov và Schleiden đã tạo tiền đề khoa học tự nhiên trực tiếp cho sự ra đời của chủ nghĩa duy vật biện chứng và duy vật lịch sử.",
+    "keywords": ["Học thuyết Tiến hóa", "Bảo toàn năng lượng", "Học thuyết tế bào", "duy vật biện chứng"]
+  },
+  {
+    "id": "tf_c1_05",
+    "chapter": 1,
+    "statement": "Từ năm 1843 đến 1848, C.Mác và Ph.Ăngghen đã chuyển biến từ thế giới quan duy vật sang thế giới quan duy tâm, từ lập trường cộng sản sang dân chủ cách mạng.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì quá trình chuyển biến của C.Mác và Ph.Ăngghen diễn ra theo chiều ngược lại: từ thế giới quan duy tâm sang thế giới quan duy vật, từ lập trường dân chủ cách mạng sang lập trường cộng sản chủ nghĩa.",
+    "keywords": ["duy tâm sang duy vật", "dân chủ cách mạng", "cộng sản chủ nghĩa"]
+  },
+  {
+    "id": "tf_c1_06",
+    "chapter": 1,
+    "statement": "Học thuyết về giá trị thặng dư là phát kiến vĩ đại khẳng định về phương diện kinh tế sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì Học thuyết về giá trị thặng dư (giá trị to lớn nhất của bộ Tư bản) là phát kiến vĩ đại thứ hai, khẳng định về phương diện kinh tế sự diệt vong tất yếu của CNTB và thắng lợi của CNXH.",
+    "keywords": ["giá trị thặng dư", "phương diện kinh tế", "bộ Tư bản"]
+  },
+  {
+    "id": "tf_c1_07",
+    "chapter": 1,
+    "statement": "Tác phẩm 'Tuyên ngôn của Đảng Cộng sản' (tháng 2/1848) đánh dấu sự ra đời chính thức của Chủ nghĩa xã hội khoa học.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì Tuyên ngôn của Đảng Cộng sản do C.Mác và Ph.Ăngghen soạn thảo công bố tháng 2/1848 là cương lĩnh chính trị, kim chỉ nam hành động của phong trào công nhân quốc tế và đánh dấu sự ra đời của CNXHKH.",
+    "keywords": ["Tuyên ngôn của Đảng Cộng sản", "tháng 2/1848", "sự ra đời CNXHKH"]
+  },
+  {
+    "id": "tf_c1_08",
+    "chapter": 1,
+    "statement": "Theo 'Tuyên ngôn của Đảng Cộng sản', giai cấp công nhân có thể tự hoàn thành sứ mệnh lịch sử mà không cần tổ chức ra chính đảng của mình.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì Tuyên ngôn của Đảng Cộng sản khẳng định rõ: giai cấp vô sản không thể hoàn thành sứ mệnh lịch sử nếu không tổ chức ra chính đảng của giai cấp.",
+    "keywords": ["chính đảng", "giai cấp vô sản", "sứ mệnh lịch sử"]
+  },
+  {
+    "id": "tf_c1_09",
+    "chapter": 1,
+    "statement": "Công lao to lớn của V.I.Lênin là đã biến chủ nghĩa xã hội khoa học từ lý luận thành hiện thực, đánh dấu bằng sự ra đời của Nhà nước Xô viết năm 1917.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì dưới sự lãnh đạo của V.I.Lênin, Cách mạng Tháng Mười Nga (1917) thắng lợi đã lập nên Nhà nước Xô viết — nhà nước XHCN đầu tiên trên thế giới, biến CNXHKH từ lý luận thành hiện thực.",
+    "keywords": ["V.I.Lênin", "lý luận thành hiện thực", "Nhà nước Xô viết 1917"]
+  },
+  {
+    "id": "tf_c1_10",
+    "chapter": 1,
+    "statement": "V.I.Lênin khẳng định cách mạng vô sản chỉ có thể nổ ra và thắng lợi đồng thời ở tất cả các nước tư bản phát triển nhất.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì dựa vào quy luật phát triển không đều của CNTB thời kỳ đế quốc chủ nghĩa, V.I.Lênin kết luận cách mạng vô sản có thể nổ ra và thắng lợi ở một số nước, thậm chí ở một nước riêng lẻ là khâu yếu nhất.",
+    "keywords": ["phát triển không đều", "một nước riêng lẻ", "khâu yếu nhất"]
+  },
+  {
+    "id": "tf_c1_11",
+    "chapter": 1,
+    "statement": "Theo V.I.Lênin, không có dân chủ thuần túy hay dân chủ nói chung, mà chỉ có dân chủ tư sản hoặc dân chủ xã hội chủ nghĩa.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì dân chủ luôn mang bản chất giai cấp; sau Cách mạng Tháng Mười Nga, V.I.Lênin khẳng định không có dân chủ thuần túy mà chỉ có dân chủ tư sản hoặc dân chủ xã hội chủ nghĩa.",
+    "keywords": ["không có dân chủ thuần túy", "dân chủ tư sản", "dân chủ xã hội chủ nghĩa"]
+  },
+  {
+    "id": "tf_c1_12",
+    "chapter": 1,
+    "statement": "Trong cương lĩnh xây dựng chủ nghĩa xã hội ở nước Nga, V.I.Lênin chủ trương xóa bỏ ngay lập tức kinh tế hàng hóa nhiều thành phần và không sử dụng chuyên gia tư sản.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì V.I.Lênin nhấn mạnh trong thời kỳ quá độ cần phát triển kinh tế hàng hóa nhiều thành phần, sử dụng rộng rãi chủ nghĩa tư bản nhà nước, học kỹ thuật quản lý của CNTB và sử dụng các chuyên gia tư sản.",
+    "keywords": ["kinh tế hàng hóa nhiều thành phần", "chủ nghĩa tư bản nhà nước", "chuyên gia tư sản"]
+  },
+  {
+    "id": "tf_c1_13",
+    "chapter": 1,
+    "statement": "Hội nghị đại biểu các Đảng Cộng sản và công nhân quốc tế tại Matxcơva tháng 11/1957 đã tổng kết và thông qua 9 quy luật chung của công cuộc cải tạo và xây dựng chủ nghĩa xã hội.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì Hội nghị Matxcơva tháng 11/1957 thông qua 9 quy luật chung của cải tạo và xây dựng CNXH (còn Hội nghị 81 Đảng tháng 1/1960 đưa ra khái niệm 'thời đại hiện nay').",
+    "keywords": ["Matxcơva 11/1957", "9 quy luật chung", "xây dựng CNXH"]
+  },
+  {
+    "id": "tf_c1_14",
+    "chapter": 1,
+    "statement": "Sự sụp đổ của mô hình CNXH ở Liên Xô và Đông Âu cuối thập niên 80, đầu thập niên 90 thế kỷ XX chứng minh chủ nghĩa xã hội khoa học đã cáo chung.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì đó chỉ là sự sụp đổ của một mô hình CNXH cụ thể; nhiều nước có Đảng Cộng sản lãnh đạo kiên trì chủ nghĩa Mác - Lênin (như Việt Nam, Trung Quốc, Cu Ba, Lào) đã đổi mới, cải cách và đạt thành tựu to lớn.",
+    "keywords": ["mô hình CNXH", "Liên Xô và Đông Âu", "đổi mới", "cải cách"]
+  },
+  {
+    "id": "tf_c1_15",
+    "chapter": 1,
+    "statement": "Ở Việt Nam, Đảng Cộng sản Việt Nam xác định phát triển kinh tế là nhiệm vụ trung tâm, xây dựng Đảng là khâu then chốt và phát triển văn hóa là nền tảng tinh thần của xã hội.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là ba trụ cột cho sự phát triển bền vững được Đảng Cộng sản Việt Nam tổng kết và đóng góp vào kho tàng lý luận Mác - Lênin trong công cuộc Đổi mới từ Đại hội VI (1986).",
+    "keywords": ["kinh tế trung tâm", "xây dựng Đảng then chốt", "văn hóa nền tảng tinh thần"]
+  },
+  {
+    "id": "tf_c1_16",
+    "chapter": 1,
+    "statement": "Đối tượng nghiên cứu của Chủ nghĩa xã hội khoa học là các quy luật tự nhiên chung nhất chi phối sự vận động của vật chất trong vũ trụ.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì đối tượng của CNXHKH là những quy luật, tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển hình thái KT-XH cộng sản chủ nghĩa, cùng những nguyên tắc, điều kiện, con đường đấu tranh của GCCN và nhân dân lao động.",
+    "keywords": ["quy luật chính trị - xã hội", "hình thái KT-XH CSCN", "đối tượng nghiên cứu"]
+  },
+  {
+    "id": "tf_c1_17",
+    "chapter": 1,
+    "statement": "Phương pháp kết hợp logic và lịch sử là phương pháp đặc trưng và đặc biệt quan trọng đối với Chủ nghĩa xã hội khoa học.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì phương pháp này đòi hỏi phân tích tư liệu thực tiễn của các sự thật lịch sử để rút ra logic của lịch sử và khái quát lý luận chặt chẽ, không dừng lại ở việc liệt kê sự kiện.",
+    "keywords": ["kết hợp logic và lịch sử", "phương pháp đặc trưng", "logic của lịch sử"]
+  },
+  {
+    "id": "tf_c1_18",
+    "chapter": 1,
+    "statement": "Chủ nghĩa xã hội khoa học không sử dụng phương pháp khảo sát, phân tích chính trị - xã hội hay các phương pháp liên ngành của khoa học xã hội khác.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì trên cơ sở phương pháp luận duy vật biện chứng và duy vật lịch sử, CNXHKH đặc biệt chú trọng phương pháp khảo sát và phân tích CT-XH (phương pháp đặc thù), phương pháp so sánh, các phương pháp liên ngành và tổng kết thực tiễn.",
+    "keywords": ["khảo sát và phân tích", "phương pháp đặc thù", "liên ngành", "tổng kết thực tiễn"]
+  }
+]

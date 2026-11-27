@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tf_c4_01",
+    "chapter": 4,
+    "statement": "Thuật ngữ 'dân chủ' (demokratos) ra đời vào khoảng thế kỷ VII - VI trước Công nguyên ở Hy Lạp cổ đại với nghĩa là quyền lực thuộc về nhân dân.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì các nhà tư tưởng Hy Lạp cổ đại dùng cụm từ 'demokratos' (Demos: nhân dân, kratos: cai trị), mang nghĩa nhân dân cai trị hay quyền lực thuộc về nhân dân.",
+    "keywords": ["demokratos", "Hy Lạp cổ đại", "quyền lực thuộc về nhân dân"]
+  },
+  {
+    "id": "tf_c4_02",
+    "chapter": 4,
+    "statement": "Trong lịch sử nhân loại cho đến nay đã tồn tại 4 nền (chế độ) dân chủ gồm: dân chủ chủ nô, dân chủ phong kiến, dân chủ tư sản và dân chủ xã hội chủ nghĩa.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì trong lịch sử chỉ có 3 nền (chế độ) dân chủ: dân chủ chủ nô, dân chủ tư sản và dân chủ xã hội chủ nghĩa; thời phong kiến là chế độ độc tài chuyên chế, không có nền dân chủ.",
+    "keywords": ["3 nền dân chủ", "độc tài chuyên chế phong kiến", "chủ nô, tư sản, XHCN"]
+  },
+  {
+    "id": "tf_c4_03",
+    "chapter": 4,
+    "statement": "Theo quan điểm của Chủ tịch Hồ Chí Minh, dân chủ là dân là chủ và dân làm chủ, còn Chính phủ và cán bộ là người đầy tớ trung thành của nhân dân.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì Chủ tịch Hồ Chí Minh khẳng định chế độ ta là chế độ dân chủ, nhân dân là người chủ, còn từ Chủ tịch, bộ trưởng đến ủy viên đều làm đầy tớ cho nhân dân chứ không phải 'quan cách mạng'.",
+    "keywords": ["dân là chủ", "dân làm chủ", "đầy tớ trung thành của nhân dân"]
+  },
+  {
+    "id": "tf_c4_04",
+    "chapter": 4,
+    "statement": "Nền dân chủ xã hội chủ nghĩa chính thức được xác lập ngay từ khi Công xã Pari ra đời năm 1871.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì dân chủ XHCN chỉ mới được phôi thai từ thực tiễn đấu tranh ở Pháp và Công xã Pari (1871); đến khi Cách mạng Tháng Mười Nga (1917) thắng lợi với sự ra đời của Nhà nước Xô viết thì nền dân chủ XHCN mới chính thức được xác lập.",
+    "keywords": ["phôi thai Công xã Pari 1871", "xác lập 1917", "Cách mạng Tháng Mười Nga"]
+  },
+  {
+    "id": "tf_c4_05",
+    "chapter": 4,
+    "statement": "Khi xã hội cộng sản chủ nghĩa đạt tới trình độ phát triển rất cao và không còn sự phân chia giai cấp, dân chủ xã hội chủ nghĩa với tư cách là một chế độ nhà nước sẽ tiêu vong.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì dân chủ với tư cách chế độ nhà nước là phạm trù lịch sử, chính trị; khi không còn giai cấp và nhà nước tiêu vong trong CNCS hoàn thiện thì chế độ nhà nước dân chủ XHCN cũng không còn nữa.",
+    "keywords": ["cộng sản chủ nghĩa hoàn thiện", "không còn giai cấp", "chế độ nhà nước tiêu vong"]
+  },
+  {
+    "id": "tf_c4_06",
+    "chapter": 4,
+    "statement": "Nền dân chủ xã hội chủ nghĩa mang tính đa nguyên về chính trị, cho phép nhiều đảng phái đối lập cạnh tranh cầm quyền.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì về bản chất chính trị, nền dân chủ XHCN mang tính nhất nguyên về chính trị — đặt dưới sự lãnh đạo của giai cấp công nhân thông qua Đảng Cộng sản để thực hiện quyền lực của toàn thể nhân dân.",
+    "keywords": ["tính nhất nguyên chính trị", "Đảng Cộng sản lãnh đạo", "bản chất chính trị"]
+  },
+  {
+    "id": "tf_c4_07",
+    "chapter": 4,
+    "statement": "Bản chất kinh tế của nền dân chủ xã hội chủ nghĩa thể hiện ở chế độ công hữu về TLSX chủ yếu và chế độ phân phối lợi ích theo kết quả lao động là chủ yếu.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì nền dân chủ XHCN dựa trên chế độ sở hữu xã hội về TLSX chủ yếu, bảo đảm quyền làm chủ kinh tế của nhân dân và coi lợi ích kinh tế người lao động là động lực cơ bản nhất.",
+    "keywords": ["công hữu TLSX chủ yếu", "phân phối theo kết quả lao động", "bản chất kinh tế"]
+  },
+  {
+    "id": "tf_c4_08",
+    "chapter": 4,
+    "statement": "Xét về bản chất kinh tế, nhà nước xã hội chủ nghĩa không còn là nhà nước theo đúng nghĩa như các nhà nước bóc lột trước đây mà chỉ là 'nửa nhà nước'.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì dựa trên công hữu TLSX chủ yếu, nhà nước XHCN không còn là bộ máy của thiểu số trấn áp đa số mà vừa là cơ quan cưỡng chế vừa là tổ chức quản lý KT-XH của nhân dân lao động.",
+    "keywords": ["nửa nhà nước", "tổ chức quản lý KT-XH", "không còn QHSX bóc lột"]
+  },
+  {
+    "id": "tf_c4_09",
+    "chapter": 4,
+    "statement": "Trong nhà nước xã hội chủ nghĩa, chức năng trấn áp bằng bạo lực đóng vai trò then chốt, quyết định hơn cả chức năng quản lý và xây dựng kinh tế.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì khác với nhà nước bóc lột lấy trấn áp làm quyết định, trong nhà nước XHCN dù vẫn còn chức năng trấn áp nhưng vấn đề quản lý và xây dựng kinh tế để tạo năng suất cao hơn mới là then chốt, quyết định.",
+    "keywords": ["quản lý và xây dựng kinh tế", "then chốt, quyết định", "chức năng nhà nước XHCN"]
+  },
+  {
+    "id": "tf_c4_10",
+    "chapter": 4,
+    "statement": "Dân chủ xã hội chủ nghĩa là cơ sở nền tảng cho việc xây dựng và kiểm soát quyền lực nhà nước XHCN; ngược lại, nhà nước XHCN là công cụ quan trọng thực thi quyền làm chủ của nhân dân.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là mối quan hệ biện chứng hai chiều giữa dân chủ XHCN và nhà nước XHCN nhằm bảo đảm quyền lực thuộc về nhân dân và ngăn chặn sự tha hóa quyền lực.",
+    "keywords": ["cơ sở nền tảng", "kiểm soát quyền lực", "công cụ thực thi quyền làm chủ"]
+  },
+  {
+    "id": "tf_c4_11",
+    "chapter": 4,
+    "statement": "Chế độ dân chủ nhân dân ở Việt Nam chỉ mới bắt đầu được xác lập từ Đại hội VI của Đảng năm 1986.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì chế độ dân chủ nhân dân ở nước ta đã được xác lập ngay sau Cách mạng Tháng Tám năm 1945; Đại hội VI (1986) là mốc khởi xướng đổi mới toàn diện và nhấn mạnh phát huy dân chủ, tư tưởng 'lấy dân làm gốc'.",
+    "keywords": ["Cách mạng Tháng Tám 1945", "Đại hội VI 1986", "lấy dân làm gốc"]
+  },
+  {
+    "id": "tf_c4_12",
+    "chapter": 4,
+    "statement": "Ở Việt Nam, bản chất dân chủ xã hội chủ nghĩa được thực hiện thông qua hai hình thức là dân chủ gián tiếp và dân chủ trực tiếp.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì nhân dân vừa thực hiện dân chủ gián tiếp (ủy quyền cho đại biểu, Quốc hội nhiệm kỳ 5 năm) vừa thực hiện dân chủ trực tiếp (thông tin, bàn bạc, dân chủ cơ sở, kiểm tra giám sát).",
+    "keywords": ["dân chủ gián tiếp", "dân chủ trực tiếp", "Quốc hội nhiệm kỳ 5 năm"]
+  },
+  {
+    "id": "tf_c4_13",
+    "chapter": 4,
+    "statement": "Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam tổ chức quyền lực theo nguyên tắc tam quyền phân lập tuyệt đối, tách rời hoàn toàn lập pháp, hành pháp và tư pháp.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì quyền lực nhà nước ở Việt Nam là THỐNG NHẤT, có sự phân công rõ ràng, có cơ chế phối hợp và kiểm soát lẫn nhau giữa các cơ quan lập pháp, hành pháp và tư pháp.",
+    "keywords": ["quyền lực nhà nước thống nhất", "phân công, phối hợp, kiểm soát", "không tam quyền phân lập"]
+  },
+  {
+    "id": "tf_c4_14",
+    "chapter": 4,
+    "statement": "Nhà nước pháp quyền XHCN Việt Nam do Đảng Cộng sản Việt Nam lãnh đạo và chịu sự giám sát của nhân dân với phương châm 'Dân biết, dân bàn, dân làm, dân kiểm tra'.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là đặc điểm thứ tư trong 6 đặc điểm cơ bản của Nhà nước pháp quyền XHCN ở Việt Nam.",
+    "keywords": ["Đảng Cộng sản lãnh đạo", "Dân biết, dân bàn, dân làm, dân kiểm tra", "giám sát của nhân dân"]
+  },
+  {
+    "id": "tf_c4_15",
+    "chapter": 4,
+    "statement": "Trong Nhà nước pháp quyền XHCN ở Việt Nam, nhân dân có quyền bầu nhưng không có quyền bãi miễn những đại biểu không xứng đáng trong nhiệm kỳ.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì đặc điểm thứ năm của Nhà nước pháp quyền XHCN Việt Nam khẳng định rõ: quyền dân chủ của nhân dân được thực hành rộng rãi, 'nhân dân có quyền bầu và bãi miễn những đại biểu không xứng đáng'.",
+    "keywords": ["quyền bầu và bãi miễn", "đại biểu không xứng đáng", "quyền con người"]
+  },
+  {
+    "id": "tf_c4_16",
+    "chapter": 4,
+    "statement": "Xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh được xác định là điều kiện tiên quyết để xây dựng nền dân chủ xã hội chủ nghĩa Việt Nam.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là giải pháp thứ hai trong 5 giải pháp phát huy dân chủ XHCN ở Việt Nam hiện nay (bên cạnh hoàn thiện thể chế KTTT, xây dựng NNPQ XHCN, nâng cao vai trò tổ chức CT-XH và hoàn thiện giám sát, phản biện).",
+    "keywords": ["Đảng trong sạch vững mạnh", "điều kiện tiên quyết", "phát huy dân chủ"]
+  },
+  {
+    "id": "tf_c4_17",
+    "chapter": 4,
+    "statement": "Ở Việt Nam, cả Quốc hội và Chính phủ đều có quyền lập hiến và lập pháp ngang nhau.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì Quốc hội là cơ quan quyền lực nhà nước cao nhất và là cơ quan DUY NHẤT có quyền lập hiến và lập pháp, đồng thời thực hiện quyền giám sát tối cao đối với toàn bộ hoạt động của Nhà nước.",
+    "keywords": ["Quốc hội", "duy nhất", "quyền lập hiến và lập pháp"]
+  },
+  {
+    "id": "tf_c4_18",
+    "chapter": 4,
+    "statement": "Đấu tranh phòng, chống tham nhũng, lãng phí, thực hành tiết kiệm là nhiệm vụ cấp bách, lâu dài của quá trình xây dựng Nhà nước pháp quyền XHCN ở nước ta.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là giải pháp thứ tư trong hoàn thiện Nhà nước pháp quyền XHCN Việt Nam, gắn với cải cách hành chính, bảo vệ người đấu tranh chống tham nhũng và xử lý nghiêm vi phạm.",
+    "keywords": ["phòng chống tham nhũng", "nhiệm vụ cấp bách, lâu dài", "thực hành tiết kiệm"]
+  }
+]

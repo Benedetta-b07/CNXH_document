@@ -1,0 +1,522 @@
+[
+  {
+    "id": "c1_01",
+    "chapter": 1,
+    "question": "Theo nghĩa rộng, Chủ nghĩa xã hội khoa học được hiểu là gì?",
+    "options": {
+      "A": "Khoa học nghiên cứu các quy luật kinh tế đặc thù của nền sản xuất hàng hóa tư bản chủ nghĩa hiện đại.",
+      "B": "Khoa học luận giải từ các góc độ triết học, kinh tế học chính trị và chính trị - xã hội về sự chuyển biến tất yếu lên CNXH và CNCS.",
+      "C": "Khoa học chỉ tập trung phân tích vai trò tổ chức và lãnh đạo của Đảng Cộng sản trong thời kỳ quá độ lên chủ nghĩa xã hội.",
+      "D": "Khoa học tổng hợp các trào lưu tư tưởng nhân đạo chủ nghĩa và bình đẳng xã hội từ thời kỳ cổ đại đến thế kỷ XIX."
+    },
+    "answer": "B",
+    "explanation": "Theo nghĩa rộng, Chủ nghĩa xã hội khoa học là khoa học luận giải từ các góc độ triết học, kinh tế học chính trị và chính trị - xã hội về sự chuyển biến tất yếu của xã hội loài người từ chủ nghĩa tư bản lên chủ nghĩa xã hội và chủ nghĩa cộng sản."
+  },
+  {
+    "id": "c1_02",
+    "chapter": 1,
+    "question": "Trong khuôn khổ môn học, Chủ nghĩa xã hội khoa học được nghiên cứu theo nghĩa hẹp là gì?",
+    "options": {
+      "A": "Một phân ngành độc lập tách rời khỏi hệ thống triết học và kinh tế chính trị học Mác - Lênin.",
+      "B": "Một học thuyết chỉ bàn về phương thức quản lý kinh tế nhà nước trong các nước xã hội chủ nghĩa.",
+      "C": "Một trào lưu tư tưởng cải cách xã hội tiêu biểu cho chủ nghĩa xã hội không tưởng thế kỷ XIX.",
+      "D": "Một trong ba bộ phận hợp thành chủ nghĩa Mác - Lênin cùng với Triết học và Kinh tế chính trị Mác - Lênin."
+    },
+    "answer": "D",
+    "explanation": "Theo nghĩa hẹp, chủ nghĩa xã hội khoa học là một trong ba bộ phận hợp thành chủ nghĩa Mác - Lênin (Triết học Mác - Lênin, Kinh tế chính trị Mác - Lênin, Chủ nghĩa xã hội khoa học)."
+  },
+  {
+    "id": "c1_03",
+    "chapter": 1,
+    "question": "Điều kiện kinh tế - xã hội trực tiếp dẫn đến sự ra đời của Chủ nghĩa xã hội khoa học vào những năm 40 của thế kỷ XIX là gì?",
+    "options": {
+      "A": "Cuộc cách mạng công nghiệp phát triển mạnh mẽ tạo nên nền đại công nghiệp và làm xuất hiện hai giai cấp cơ bản đối lập về lợi ích.",
+      "B": "Sự sụp đổ hoàn toàn của chế độ phong kiến ở toàn bộ châu Âu và sự hình thành hệ thống thuộc địa kiểu mới trên toàn cầu.",
+      "C": "Cuộc khủng hoảng tài chính thế giới lần thứ nhất làm tan rã các tập đoàn độc quyền tư bản ở Tây Âu và Bắc Mỹ.",
+      "D": "Sự ra đời của các nhà nước dân chủ cộng hòa đầu tiên cùng với quá trình đô thị hóa nhanh chóng ở các nước nông nghiệp."
+    },
+    "answer": "A",
+    "explanation": "Vào những năm 40 của thế kỷ XIX, cuộc cách mạng công nghiệp tạo nên nền đại công nghiệp cơ khí, làm xuất hiện hai giai cấp cơ bản đối lập về lợi ích là giai cấp tư sản và giai cấp công nhân."
+  },
+  {
+    "id": "c1_04",
+    "chapter": 1,
+    "question": "Phong trào đấu tranh nào của giai cấp công nhân nửa đầu thế kỷ XIX đã thể hiện tính chất chính trị rõ nét?",
+    "options": {
+      "A": "Phong trào công nhân dệt ở thành phố Xi-lê-di của nước Đức bùng nổ mạnh mẽ vào năm 1844.",
+      "B": "Phong trào Hiến chương của giai cấp công nhân nước Anh kéo dài liên tục hơn 10 năm (1836 - 1848).",
+      "C": "Phong trào công nhân dệt ở thành phố Lyon của nước Pháp diễn ra quyết liệt vào năm 1831 và năm 1834.",
+      "D": "Phong trào bãi công đòi tăng lương của thợ thủ công ở thành phố Paris diễn ra vào đầu thế kỷ XVIII."
+    },
+    "answer": "C",
+    "explanation": "Tài liệu nêu rõ: đặc biệt, phong trào công nhân dệt thành phố Lyon, nước Pháp diễn ra vào năm 1831 và năm 1834 đã có tính chất chính trị rõ nét."
+  },
+  {
+    "id": "c1_05",
+    "chapter": 1,
+    "question": "Sự phát triển của phong trào công nhân nửa đầu thế kỷ XIX đặt ra yêu cầu bức thiết nào đối với thực tiễn cách mạng?",
+    "options": {
+      "A": "Cần nhanh chóng liên kết giai cấp công nhân với giai cấp tư sản để cùng cải cách chế độ quân chủ chuyên chế.",
+      "B": "Cần có một hệ thống lý luận khoa học soi đường và một cương lĩnh chính trị làm kim chỉ nam cho hành động.",
+      "C": "Cần xây dựng ngay các hợp tác xã sản xuất kiểu mẫu để thay thế hoàn toàn nền đại công nghiệp cơ khí.",
+      "D": "Cần tập trung đấu tranh thuần túy về kinh tế nhằm nâng cao tiền công mà không cần tham gia đấu tranh chính trị."
+    },
+    "answer": "B",
+    "explanation": "Giai cấp công nhân đã xuất hiện như một lực lượng chính trị độc lập, đòi hỏi một cách bức thiết phải có một hệ thống lý luận soi đường và một cương lĩnh chính trị làm kim chỉ nam cho hành động."
+  },
+  {
+    "id": "c1_06",
+    "chapter": 1,
+    "question": "Ba phát minh khoa học tự nhiên đầu thế kỷ XIX làm tiền đề cho sự ra đời của chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử là gì?",
+    "options": {
+      "A": "Học thuyết Tiến hóa, Định luật Bảo toàn và chuyển hóa năng lượng, và Học thuyết tế bào.",
+      "B": "Thuyết Tương đối hẹp, Định luật Vạn vật hấp dẫn, và Bảng tuần hoàn các nguyên tố hóa học.",
+      "C": "Học thuyết Tiến hóa, Định luật Cảm ứng điện từ, và Thuyết di truyền nhiễm sắc thể hiện đại.",
+      "D": "Định luật Bảo toàn khối lượng, Học thuyết nguyên tử lượng tử, và Học thuyết tế bào học."
+    },
+    "answer": "A",
+    "explanation": "Đầu thế kỷ XIX, ba phát minh đột phá là Học thuyết Tiến hóa (Charles Robert Darwin), Định luật Bảo toàn và chuyển hóa năng lượng (Mikhail Vasilyevich Lomonosov) và Học thuyết tế bào (Matthias Jakob Schleiden)."
+  },
+  {
+    "id": "c1_07",
+    "chapter": 1,
+    "question": "Những đại biểu tiêu biểu nào đại diện cho ba nguồn gốc tư tưởng lý luận trực tiếp của Chủ nghĩa xã hội khoa học?",
+    "options": {
+      "A": "Hêghen và Phoiơbắc; Xanh Ximông và Phuriê; Đác-uyn và Lô-mô-nô-xốp.",
+      "B": "A.Smith và D.Ricardo; R.O-oen và M.Schleiden; Ph.Hêghen và L.Phoiơbắc.",
+      "C": "C.Mác và Ph.Ăngghen; V.I.Lênin và J.Xtalin; A.Smith và D.Ricardo.",
+      "D": "Ph.Hêghen và L.Phoiơbắc; A.Smith và D.Ricardo; Xanh Ximông, S.Phuriê và R.O-oen."
+    },
+    "answer": "D",
+    "explanation": "Ba tiền đề tư tưởng lý luận gồm: Triết học cổ điển Đức (Ph.Hêghen, L.Phoiơbắc), Kinh tế chính trị học cổ điển Anh (A.Smith, D.Ricardo) và Chủ nghĩa xã hội không tưởng phê phán (Xanh Ximông, S.Phuriê, R.O-oen)."
+  },
+  {
+    "id": "c1_08",
+    "chapter": 1,
+    "question": "Giá trị lịch sử nổi bật của các tư tưởng xã hội chủ nghĩa không tưởng phê phán đầu thế kỷ XIX KHÔNG bao gồm nội dung nào sau đây?",
+    "options": {
+      "A": "Thể hiện tinh thần phê phán sâu sắc, lên án chế độ quân chủ chuyên chế và chế độ tư bản chủ nghĩa.",
+      "B": "Đưa ra nhiều luận điểm và dự báo có giá trị về tổ chức xã hội tương lai tốt đẹp hơn.",
+      "C": "Phát hiện ra quy luật vận động của chủ nghĩa tư bản và chỉ rõ sứ mệnh lịch sử của giai cấp công nhân.",
+      "D": "Thức tỉnh giai cấp công nhân và người lao động trong cuộc đấu tranh chống chế độ áp bức, bóc lột."
+    },
+    "answer": "C",
+    "explanation": "Chủ nghĩa xã hội không tưởng có 3 giá trị (phê phán chế độ cũ, nêu luận điểm về xã hội tương lai, thức tỉnh quần chúng), nhưng hạn chế lớn nhất của nó là không phát hiện ra quy luật vận động xã hội và không phát hiện ra lực lượng tiên phong là giai cấp công nhân."
+  },
+  {
+    "id": "c1_09",
+    "chapter": 1,
+    "question": "Một trong những hạn chế cơ bản của chủ nghĩa xã hội không tưởng phê phán là gì?",
+    "options": {
+      "A": "Không chỉ ra được những biện pháp hiện thực để cải tạo xã hội áp bức, bất công và xây dựng xã hội mới.",
+      "B": "Không nhận thấy sự tồn tại của tình trạng phân hóa giàu nghèo và bất công trong xã hội tư bản chủ nghĩa.",
+      "C": "Hoàn toàn phủ nhận vai trò của đạo đức, giáo dục và tinh thần nhân đạo trong việc cải thiện đời sống xã hội.",
+      "D": "Tuyệt đối hóa đấu tranh vũ trang bạo lực mà xem nhẹ các hình thức tuyên truyền, thuyết phục hòa bình."
+    },
+    "answer": "A",
+    "explanation": "Hạn chế của chủ nghĩa không tưởng là không phát hiện ra quy luật vận động của xã hội và CNTB, không phát hiện ra lực lượng tiên phong (giai cấp công nhân) và không chỉ ra được những biện pháp hiện thực cải tạo xã hội cũ."
+  },
+  {
+    "id": "c1_10",
+    "chapter": 1,
+    "question": "Sự chuyển biến lập trường triết học và lập trường chính trị của C.Mác và Ph.Ăngghen trong giai đoạn 1843 - 1848 diễn ra theo chiều hướng nào?",
+    "options": {
+      "A": "Từ thế giới quan duy vật siêu hình sang thế giới quan duy tâm biện chứng, từ lập trường tự do sang dân chủ.",
+      "B": "Từ lập trường xã hội dân chủ cải lương sang lập trường cộng sản chủ nghĩa không tưởng phê phán.",
+      "C": "Từ thế giới quan duy vật lịch sử sang thế giới quan duy tâm khách quan, từ dân chủ tư sản sang vô sản.",
+      "D": "Từ thế giới quan duy tâm sang thế giới quan duy vật, từ lập trường dân chủ cách mạng sang cộng sản chủ nghĩa."
+    },
+    "answer": "D",
+    "explanation": "Từ 1843 - 1848, C.Mác (với 'Góp phần phê phán triết học pháp quyền của Hêghen - Lời nói đầu') và Ph.Ăngghen (với 'Tình cảnh nước Anh', 'Lược khảo khoa kinh tế - chính trị') đã chuyển biến từ thế giới quan duy tâm sang duy vật, từ lập trường dân chủ cách mạng sang cộng sản chủ nghĩa."
+  },
+  {
+    "id": "c1_11",
+    "chapter": 1,
+    "question": "Phát kiến vĩ đại thứ nhất của C.Mác và Ph.Ăngghen là gì và khẳng định điều gì về phương diện triết học?",
+    "options": {
+      "A": "Học thuyết giá trị thặng dư, khẳng định về mặt triết học sự tất yếu của cách mạng công nghiệp cơ khí.",
+      "B": "Chủ nghĩa duy vật lịch sử, khẳng định về mặt triết học sự sụp đổ của CNTB và thắng lợi của CNXH đều tất yếu.",
+      "C": "Học thuyết sứ mệnh lịch sử giai cấp công nhân, khẳng định về mặt triết học vai trò của chính đảng vô sản.",
+      "D": "Phép biện chứng duy tâm, khẳng định về mặt triết học sự vận động tuần hoàn của các hình thái kinh tế - xã hội."
+    },
+    "answer": "B",
+    "explanation": "Phát kiến vĩ đại thứ nhất là Chủ nghĩa duy vật lịch sử — sự khẳng định về mặt triết học rằng sự sụp đổ của chủ nghĩa tư bản và sự thắng lợi của chủ nghĩa xã hội đều tất yếu như nhau."
+  },
+  {
+    "id": "c1_12",
+    "chapter": 1,
+    "question": "“Học thuyết về giá trị thặng dư” — giá trị to lớn nhất trong bộ “Tư bản” — có ý nghĩa khẳng định trên phương diện nào?",
+    "options": {
+      "A": "Khẳng định trên phương diện văn hóa - tư tưởng sự phát triển tự do, toàn diện của con người trong tương lai.",
+      "B": "Khẳng định trên phương diện chính trị - pháp lý vai trò quản lý tuyệt đối của nhà nước chuyên chính vô sản.",
+      "C": "Khẳng định trên phương diện kinh tế sự diệt vong không tránh khỏi của CNTB và sự ra đời tất yếu của CNXH.",
+      "D": "Khẳng định trên phương diện khoa học tự nhiên tính thống nhất vật chất và vận động không ngừng của thế giới."
+    },
+    "answer": "C",
+    "explanation": "Học thuyết về giá trị thặng dư (phát kiến vĩ đại thứ hai) là sự khẳng định về phương diện kinh tế sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội."
+  },
+  {
+    "id": "c1_13",
+    "chapter": 1,
+    "question": "Phát kiến vĩ đại nào đã khắc phục triệt để hạn chế lịch sử của chủ nghĩa xã hội không tưởng - phê phán trên phương diện chính trị - xã hội?",
+    "options": {
+      "A": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân.",
+      "B": "Học thuyết về giá trị lao động và quy luật cung cầu thị trường.",
+      "C": "Học thuyết về nhà nước pháp quyền và phân chia quyền lực xã hội.",
+      "D": "Học thuyết về sự tiến hóa tự nhiên và đấu tranh sinh tồn của loài người."
+    },
+    "answer": "A",
+    "explanation": "Phát kiến vĩ đại thứ ba là Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân, khắc phục triệt để hạn chế của CNXH không tưởng - phê phán và khẳng định về phương diện chính trị - xã hội sự thắng lợi tất yếu của CNXH."
+  },
+  {
+    "id": "c1_14",
+    "chapter": 1,
+    "question": "Sự kiện nào đánh dấu sự ra đời chính thức của Chủ nghĩa xã hội khoa học?",
+    "options": {
+      "A": "Quốc tế I được thành lập vào năm 1864 dưới sự lãnh đạo trực tiếp của C.Mác và Ph.Ăngghen.",
+      "B": "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” được công bố trước toàn thế giới vào tháng 2 năm 1848.",
+      "C": "Tập I bộ “Tư bản” của C.Mác được xuất bản lần đầu tiên vào năm 1867 tại châu Âu.",
+      "D": "Cuộc khởi nghĩa Công xã Pari bùng nổ và giành chính quyền tại nước Pháp vào năm 1871."
+    },
+    "answer": "B",
+    "explanation": "Tháng 2 năm 1848, tác phẩm 'Tuyên ngôn của Đảng Cộng sản' do C.Mác và Ph.Ăngghen soạn thảo được công bố, đánh dấu sự ra đời của chủ nghĩa xã hội khoa học."
+  },
+  {
+    "id": "c1_15",
+    "chapter": 1,
+    "question": "Theo “Tuyên ngôn của Đảng Cộng sản”, điều kiện để giai cấp vô sản có thể hoàn thành sứ mệnh lịch sử của mình là gì?",
+    "options": {
+      "A": "Phải hòa giải mâu thuẫn lợi ích với giai cấp tư sản để cùng chia sẻ quyền lực trong nghị viện.",
+      "B": "Phải chấm dứt hoàn toàn sự liên minh với các lực lượng dân chủ và tầng lớp nông dân lao động.",
+      "C": "Phải chờ đợi chủ nghĩa tư bản tự tan rã hoàn toàn thông qua các cuộc cải cách kinh tế hòa bình.",
+      "D": "Phải tổ chức ra chính đảng của giai cấp mình và tiến hành cách mạng không ngừng với sách lược khôn khéo."
+    },
+    "answer": "D",
+    "explanation": "'Tuyên ngôn của Đảng Cộng sản' khẳng định: giai cấp vô sản không thể hoàn thành sứ mệnh lịch sử nếu không tổ chức ra chính đảng của giai cấp, đồng thời phải liên minh với các lực lượng dân chủ và tiến hành cách mạng không ngừng với chiến lược, sách lược khôn khéo, kiên quyết."
+  },
+  {
+    "id": "c1_16",
+    "chapter": 1,
+    "question": "Trong giai đoạn từ 1848 đến Công xã Pari (1871), sự kiện quan trọng nào đã diễn ra và được V.I.Lênin đánh giá rất cao?",
+    "options": {
+      "A": "Hội nghị đại biểu các Đảng Cộng sản và công nhân quốc tế thông qua 9 quy luật chung của CNXH.",
+      "B": "Cách mạng Tháng Mười Nga thành công và thiết lập Nhà nước Xô viết đầu tiên trên thế giới.",
+      "C": "Quốc tế I thành lập (1864) và tập I bộ “Tư bản” của C.Mác được xuất bản (1867).",
+      "D": "Tác phẩm “Góp phần phê phán triết học pháp quyền của Hêghen - Lời nói đầu” được công bố."
+    },
+    "answer": "C",
+    "explanation": "Thời kỳ 1848 đến Công xã Pari (1871) ghi nhận cách mạng dân chủ tư sản Tây Âu (1848-1852), Quốc tế I thành lập (1864) và tập I bộ Tư bản của C.Mác xuất bản (1867)."
+  },
+  {
+    "id": "c1_17",
+    "chapter": 1,
+    "question": "Trong giai đoạn 1848 - 1871, C.Mác và Ph.Ăngghen đã bổ sung tư tưởng quan trọng nào về điều kiện tiên quyết bảo đảm cách mạng đi tới mục tiêu cuối cùng?",
+    "options": {
+      "A": "Xây dựng khối liên minh giữa giai cấp công nhân và giai cấp nông dân kết hợp với đập tan bộ máy nhà nước tư sản.",
+      "B": "Thiết lập nền kinh tế hàng hóa nhiều thành phần và sử dụng rộng rãi hình thức chủ nghĩa tư bản nhà nước.",
+      "C": "Xây dựng cơ chế kinh tế thị trường định hướng xã hội chủ nghĩa gắn với hội nhập kinh tế quốc tế sâu rộng.",
+      "D": "Áp dụng rộng rãi các biện pháp hành chính tập trung để cải tạo ngay lập tức toàn bộ nền kinh tế tiểu nông."
+    },
+    "answer": "A",
+    "explanation": "Giai đoạn 1848 - 1871, C.Mác và Ph.Ăngghen phát triển tư tưởng đập tan bộ máy nhà nước tư sản, thiết lập chuyên chính vô sản, cách mạng không ngừng và xây dựng khối liên minh công - nông như điều kiện tiên quyết."
+  },
+  {
+    "id": "c1_18",
+    "chapter": 1,
+    "question": "Trên cơ sở tổng kết kinh nghiệm Công xã Pari (thời kỳ sau 1871 đến 1895), C.Mác và Ph.Ăngghen đã nêu ra nhiệm vụ nghiên cứu của CNXHKH là gì?",
+    "options": {
+      "A": "Hoàn thiện bộ máy hành chính nhà nước và mở rộng hệ thống giáo dục phổ cập cho toàn dân.",
+      "B": "Chứng minh sự ưu việt của mô hình hợp tác xã công nghiệp so với các xí nghiệp tư bản tư nhân.",
+      "C": "Tổng kết kinh nghiệm xây dựng chủ nghĩa xã hội hiện thực tại các nước công nghiệp phát triển ở châu Âu.",
+      "D": "Làm cho giai cấp công nhân hiểu rõ được những điều kiện và bản chất của sự nghiệp của chính họ."
+    },
+    "answer": "D",
+    "explanation": "Thời kỳ sau Công xã Pari đến 1895, C.Mác và Ph.Ăngghen luận chứng sự phát triển của CNXH từ không tưởng đến khoa học và nêu nhiệm vụ nghiên cứu của CNXHKH là làm cho giai cấp công nhân hiểu rõ những điều kiện và bản chất sự nghiệp của chính họ."
+  },
+  {
+    "id": "c1_19",
+    "chapter": 1,
+    "question": "Công lao lịch sử to lớn nhất của V.I.Lênin đối với Chủ nghĩa xã hội khoa học được khái quát như thế nào?",
+    "options": {
+      "A": "Sáng lập ra học thuyết giá trị thặng dư và chủ nghĩa duy vật lịch sử trong thế kỷ XIX.",
+      "B": "Biến chủ nghĩa xã hội khoa học từ lý luận thành hiện thực với sự ra đời của Nhà nước Xô viết năm 1917.",
+      "C": "Đề xướng đường lối cải cách, mở cửa và xây dựng nền kinh tế thị trường xã hội chủ nghĩa.",
+      "D": "Tổng kết thực tiễn 30 năm đổi mới và đề ra ba trụ cột phát triển bền vững của xã hội mới."
+    },
+    "answer": "B",
+    "explanation": "Công lao của V.I.Lênin là đã biến chủ nghĩa xã hội khoa học từ lý luận thành hiện thực, được đánh dấu bằng sự ra đời của Nhà nước xã hội chủ nghĩa đầu tiên trên thế giới - Nhà nước Xô viết (năm 1917)."
+  },
+  {
+    "id": "c1_20",
+    "chapter": 1,
+    "question": "Trong thời kỳ trước Cách mạng Tháng Mười Nga, V.I.Lênin đã đấu tranh chống những trào lưu phi mác-xít nào để bảo vệ chủ nghĩa Mác?",
+    "options": {
+      "A": "Chủ nghĩa phát xít cực đoan, chủ nghĩa thực dân kiểu mới và chủ nghĩa biệt phái giáo điều.",
+      "B": "Chủ nghĩa duy tâm chủ quan, chủ nghĩa hiện sinh phương Tây và chủ nghĩa thực dụng hiện đại.",
+      "C": "Chủ nghĩa dân túy tự do, phái kinh tế và phái mác-xít hợp pháp ở nước Nga đương thời.",
+      "D": "Chủ nghĩa xã hội không tưởng Pháp, kinh tế chính trị tầm thường và chủ nghĩa vô chính phủ."
+    },
+    "answer": "C",
+    "explanation": "Trước Cách mạng Tháng Mười Nga, V.I.Lênin đã đấu tranh chống các trào lưu phi mác-xít gồm: chủ nghĩa dân túy tự do, phái kinh tế và phái mác-xít hợp pháp."
+  },
+  {
+    "id": "c1_21",
+    "chapter": 1,
+    "question": "Dựa vào quy luật phát triển không đều về kinh tế và chính trị của CNTB thời kỳ đế quốc chủ nghĩa, V.I.Lênin đã đi đến kết luận quan trọng nào?",
+    "options": {
+      "A": "Cách mạng vô sản có thể nổ ra và thắng lợi ở một số nước, thậm chí ở một nước riêng lẻ là khâu yếu nhất.",
+      "B": "Cách mạng vô sản chỉ có thể giành thắng lợi đồng thời ở tất cả các nước tư bản công nghiệp phát triển nhất.",
+      "C": "Cách mạng vô sản không thể nổ ra ở các nước còn tồn tại quan hệ sản xuất phong kiến và kinh tế tiểu nông.",
+      "D": "Cách mạng vô sản tất yếu sẽ thắng lợi bằng con đường bầu cử nghị viện hòa bình ở mọi quốc gia tư bản."
+    },
+    "answer": "A",
+    "explanation": "V.I.Lênin phát hiện quy luật phát triển không đều về kinh tế và chính trị của CNTB trong thời kỳ đế quốc chủ nghĩa và kết luận: cách mạng vô sản có thể nổ ra và thắng lợi ở một số nước, thậm chí ở một nước riêng lẻ — nơi là khâu yếu nhất trong sợi dây chuyền tư bản chủ nghĩa."
+  },
+  {
+    "id": "c1_22",
+    "chapter": 1,
+    "question": "Theo V.I.Lênin trong thời kỳ sau Cách mạng Tháng Mười Nga, bản chất của chuyên chính vô sản được hiểu đúng là gì?",
+    "options": {
+      "A": "Một chế độ chỉ sử dụng bạo lực vũ trang nhằm trấn áp mọi thành phần xã hội khác giai cấp công nhân.",
+      "B": "Một hình thức nhà nước dân chủ đối với người vô sản và người không có của, chuyên chính với giai cấp tư sản.",
+      "C": "Một chế độ dân chủ thuần túy, đứng trên mọi giai cấp và bảo vệ bình đẳng lợi ích của mọi tầng lớp.",
+      "D": "Một bộ máy hành chính quan liêu tạm thời chỉ thực hiện chức năng đối ngoại và phòng thủ quân sự."
+    },
+    "answer": "B",
+    "explanation": "V.I.Lênin khẳng định: chuyên chính vô sản là một hình thức nhà nước mới — nhà nước dân chủ đối với những người vô sản và người không có của, chuyên chính đối với giai cấp tư sản; đồng thời phê phán quan điểm xuyên tạc rằng chuyên chính vô sản chung quy chỉ là bạo lực."
+  },
+  {
+    "id": "c1_23",
+    "chapter": 1,
+    "question": "Trong cương lĩnh xây dựng chủ nghĩa xã hội ở nước Nga sau Cách mạng Tháng Mười, V.I.Lênin đặc biệt nhấn mạnh điều gì về kinh tế trong thời kỳ quá độ?",
+    "options": {
+      "A": "Xóa bỏ ngay lập tức mọi hình thức thương nghiệp và trao đổi hàng hóa để thực hiện phân phối hiện vật.",
+      "B": "Tuyệt đối không sử dụng các chuyên gia tư sản và không tiếp thu kỹ thuật quản lý của chủ nghĩa tư bản.",
+      "C": "Chỉ phát triển duy nhất thành phần kinh tế quốc doanh, nghiêm cấm sự tồn tại của kinh tế hợp tác xã.",
+      "D": "Cần thiết phải phát triển kinh tế hàng hóa nhiều thành phần và sử dụng rộng rãi chủ nghĩa tư bản nhà nước."
+    },
+    "answer": "D",
+    "explanation": "V.I.Lênin nhấn mạnh trong thời kỳ quá độ lên CNXH cần thiết phải phát triển kinh tế hàng hóa nhiều thành phần, sử dụng rộng rãi chủ nghĩa tư bản nhà nước, học kỹ thuật và kinh nghiệm quản lý của CNTB, sử dụng chuyên gia tư sản."
+  },
+  {
+    "id": "c1_24",
+    "chapter": 1,
+    "question": "Ba nguyên tắc cơ bản trong Cương lĩnh dân tộc của V.I.Lênin bao gồm những nội dung nào?",
+    "options": {
+      "A": "Độc lập về lãnh thổ; tự do tín ngưỡng tôn giáo; và thống nhất về ngôn ngữ chung giữa các dân tộc.",
+      "B": "Bình đẳng về kinh tế; đồng hóa tự nguyện về văn hóa; và hợp tác quân sự giữa các nhà nước dân tộc.",
+      "C": "Quyền bình đẳng dân tộc; quyền dân tộc tự quyết; và tình đoàn kết của giai cấp vô sản tất cả các dân tộc.",
+      "D": "Tự chủ về chính sách đối ngoại; liên minh công - nông - trí thức; và xây dựng nhà nước pháp quyền XHCN."
+    },
+    "answer": "C",
+    "explanation": "Ba nguyên tắc cơ bản trong Cương lĩnh dân tộc của V.I.Lênin là: Quyền bình đẳng dân tộc; quyền dân tộc tự quyết; và tình đoàn kết của giai cấp vô sản thuộc tất cả các dân tộc."
+  },
+  {
+    "id": "c1_25",
+    "chapter": 1,
+    "question": "Hội nghị đại biểu các Đảng Cộng sản và công nhân quốc tế họp tại Matxcơva tháng 11 năm 1957 đã đạt được kết quả nổi bật nào?",
+    "options": {
+      "A": "Đưa ra khái niệm 'thời đại hiện nay' và xác định nhiệm vụ hàng đầu là bảo vệ hòa bình thế giới.",
+      "B": "Tổng kết và thông qua 9 quy luật chung của công cuộc cải tạo xã hội chủ nghĩa và xây dựng CNXH.",
+      "C": "Quyết định giải thể Quốc tế III và thành lập hệ thống kinh tế thị trường định hướng XHCN.",
+      "D": "Đề ra chiến lược cải cách, mở cửa nhằm xây dựng chủ nghĩa xã hội mang đặc sắc từng quốc gia."
+    },
+    "answer": "B",
+    "explanation": "Hội nghị đại biểu các Đảng Cộng sản và công nhân quốc tế tại Matxcơva tháng 11-1957 đã tổng kết và thông qua 9 quy luật chung của công cuộc cải tạo xã hội chủ nghĩa và xây dựng chủ nghĩa xã hội."
+  },
+  {
+    "id": "c1_26",
+    "chapter": 1,
+    "question": "Hội nghị đại biểu 81 Đảng Cộng sản và công nhân quốc tế tại Matxcơva tháng 1 năm 1960 đã đưa ra khái niệm và xác định nhiệm vụ hàng đầu nào?",
+    "options": {
+      "A": "Đưa ra khái niệm 'thời đại hiện nay'; nhiệm vụ hàng đầu là bảo vệ, củng cố hòa bình và ngăn chặn chiến tranh thế giới mới.",
+      "B": "Đưa ra khái niệm 'kinh tế tri thức'; nhiệm vụ hàng đầu là đẩy mạnh cuộc cách mạng khoa học - công nghệ hiện đại.",
+      "C": "Đưa ra khái niệm 'chuyên chính vô sản'; nhiệm vụ hàng đầu là điện khí hóa toàn quốc và cải tạo kinh tế tiểu nông.",
+      "D": "Đưa ra khái niệm 'hội nhập quốc tế'; nhiệm vụ hàng đầu là mở rộng quan hệ thương mại với các nước tư bản phát triển."
+    },
+    "answer": "A",
+    "explanation": "Hội nghị 81 Đảng Cộng sản và công nhân quốc tế tại Matxcơva tháng 1/1960 đã đưa ra khái niệm 'thời đại hiện nay' và xác định nhiệm vụ hàng đầu là bảo vệ, củng cố hòa bình, ngăn chặn bọn đế quốc hiếu chiến phát động chiến tranh thế giới mới."
+  },
+  {
+    "id": "c1_27",
+    "chapter": 1,
+    "question": "Sự kiện biến động lớn nào đã xảy ra đối với hệ thống xã hội chủ nghĩa thế giới vào cuối thập niên 80, đầu thập niên 90 của thế kỷ XX?",
+    "options": {
+      "A": "Hệ thống các nước xã hội chủ nghĩa mở rộng ra toàn bộ châu Âu và khu vực Bắc Mỹ.",
+      "B": "Quốc tế III được tái lập với sự tham gia của hơn 100 Đảng Cộng sản trên toàn thế giới.",
+      "C": "Cuộc khủng hoảng dầu mỏ toàn cầu làm sụp đổ hoàn toàn hệ thống kinh tế tư bản chủ nghĩa.",
+      "D": "Mô hình chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu sụp đổ, hệ thống XHCN tan rã."
+    },
+    "answer": "D",
+    "explanation": "Cuối thập niên 80 đầu thập niên 90 thế kỷ XX, do nhiều tác động tiêu cực từ bên trong và bên ngoài, mô hình chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu sụp đổ, hệ thống xã hội chủ nghĩa tan rã."
+  },
+  {
+    "id": "c1_28",
+    "chapter": 1,
+    "question": "Trong công cuộc cải cách, mở cửa từ năm 1978, Đảng Cộng sản Trung Quốc kiên trì phương châm cầm quyền nào?",
+    "options": {
+      "A": "Cầm quyền tập trung, cầm quyền hành chính, cầm quyền tuyệt đối; tất cả vì tăng trưởng kinh tế.",
+      "B": "Cầm quyền liên minh, cầm quyền nghị viện, cầm quyền đa nguyên; tất cả dựa vào thị trường tự do.",
+      "C": "Cầm quyền khoa học, cầm quyền dân chủ, cầm quyền theo pháp luật; tất cả vì nhân dân, dựa vào nhân dân.",
+      "D": "Cầm quyền hiện đại, cầm quyền mở cửa, cầm quyền hòa bình; tất cả vì mục tiêu công nghiệp hóa."
+    },
+    "answer": "C",
+    "explanation": "Đảng Cộng sản Trung Quốc trong cải cách, mở cửa kiên trì phương châm: 'cầm quyền khoa học, cầm quyền dân chủ, cầm quyền theo pháp luật; tất cả vì nhân dân; tất cả dựa vào nhân dân'."
+  },
+  {
+    "id": "c1_29",
+    "chapter": 1,
+    "question": "Đại hội XIX (2017) của Đảng Cộng sản Trung Quốc đã khẳng định mục tiêu chiến lược đến năm 2050 là gì?",
+    "options": {
+      "A": "Xây dựng Trung Quốc thành cường quốc hiện đại hóa XHCN giàu mạnh, dân chủ, văn minh, hài hòa, tươi đẹp.",
+      "B": "Hoàn thành công cuộc cải tạo kinh tế kế hoạch hóa tập trung và xóa bỏ hoàn toàn kinh tế thị trường.",
+      "C": "Chuyển đổi mô hình từ nền kinh tế công nghiệp hóa sang nền kinh tế nông nghiệp sinh thái bền vững.",
+      "D": "Thiết lập liên minh kinh tế - chính trị thống nhất giữa tất cả các quốc gia thuộc khu vực châu Á."
+    },
+    "answer": "A",
+    "explanation": "Đại hội XIX (2017) của Đảng Cộng sản Trung Quốc khẳng định mục tiêu đến năm 2050 xây dựng Trung Quốc trở thành cường quốc hiện đại hóa xã hội chủ nghĩa giàu mạnh, dân chủ, văn minh, hài hòa, tươi đẹp."
+  },
+  {
+    "id": "c1_30",
+    "chapter": 1,
+    "question": "Ở Việt Nam, công cuộc Đổi mới do Đảng Cộng sản Việt Nam khởi xướng từ Đại hội VI (1986) xác định ba trụ cột cho sự phát triển bền vững là gì?",
+    "options": {
+      "A": "Công nghiệp hóa là trọng tâm, nông nghiệp là nền tảng và dịch vụ thương mại là khâu đột phá.",
+      "B": "Phát triển kinh tế là nhiệm vụ trung tâm, xây dựng Đảng là khâu then chốt và phát triển văn hóa là nền tảng tinh thần.",
+      "C": "Ổn định chính trị là trung tâm, mở rộng đối ngoại là then chốt và bảo đảm quốc phòng là nền tảng.",
+      "D": "Đổi mới giáo dục là nhiệm vụ trung tâm, khoa học công nghệ là then chốt và an sinh xã hội là nền tảng."
+    },
+    "answer": "B",
+    "explanation": "Đảng Cộng sản Việt Nam xác định gắn phát triển kinh tế là nhiệm vụ trung tâm, xây dựng Đảng là khâu then chốt và phát triển văn hóa là nền tảng tinh thần của xã hội — tạo ra ba trụ cột cho sự phát triển bền vững."
+  },
+  {
+    "id": "c1_31",
+    "chapter": 1,
+    "question": "Trong các đóng góp lý luận của Đảng Cộng sản Việt Nam từ Đổi mới (1986), nhân tố nào được khẳng định là quan trọng hàng đầu bảo đảm thắng lợi của sự nghiệp đổi mới?",
+    "options": {
+      "A": "Mở rộng nhanh chóng các nguồn vốn đầu tư nước ngoài và tự do hóa hoàn toàn thị trường tài chính.",
+      "B": "Thực hiện đa nguyên chính trị, đa đảng đối lập để tăng cường cơ chế giám sát quyền lực nhà nước.",
+      "C": "Ưu tiên đổi mới thể chế chính trị đi trước một bước so với quá trình cải cách cơ cấu kinh tế.",
+      "D": "Giữ vững và tăng cường vai trò lãnh đạo của Đảng Cộng sản Việt Nam trong toàn bộ tiến trình đổi mới."
+    },
+    "answer": "D",
+    "explanation": "Tài liệu nêu rõ: giữ vững và tăng cường vai trò lãnh đạo của Đảng Cộng sản Việt Nam là nhân tố quan trọng hàng đầu bảo đảm thắng lợi của sự nghiệp đổi mới, hội nhập và phát triển đất nước."
+  },
+  {
+    "id": "c1_32",
+    "chapter": 1,
+    "question": "Từ thực tiễn 30 năm đổi mới, bài học lớn thứ hai mà Đảng Cộng sản Việt Nam rút ra nhấn mạnh quan điểm cốt lõi nào?",
+    "options": {
+      "A": "Đặt lợi ích quốc gia - dân tộc lên trên hết và chủ động hội nhập quốc tế trên cơ sở bình đẳng.",
+      "B": "Đổi mới toàn diện, đồng bộ, có bước đi phù hợp và tôn trọng nghiêm ngặt các quy luật khách quan.",
+      "C": "Luôn quán triệt quan điểm 'dân là gốc', vì lợi ích của nhân dân, dựa vào nhân dân và phát huy đại đoàn kết.",
+      "D": "Thường xuyên tự đổi mới, tự chỉnh đốn Đảng và xây dựng đội ngũ cán bộ cấp chiến lược ngang tầm nhiệm vụ."
+    },
+    "answer": "C",
+    "explanation": "Bài học thứ hai qua 30 năm đổi mới là: đổi mới phải luôn luôn quán triệt quan điểm 'dân là gốc', vì lợi ích của nhân dân, dựa vào nhân dân, phát huy vai trò làm chủ và sức mạnh đoàn kết toàn dân tộc."
+  },
+  {
+    "id": "c1_33",
+    "chapter": 1,
+    "question": "Đối tượng nghiên cứu của Chủ nghĩa xã hội khoa học được khái quát là gì?",
+    "options": {
+      "A": "Những quy luật, tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển hình thái KT-XH cộng sản chủ nghĩa.",
+      "B": "Những quy luật chung nhất của tự nhiên, xã hội và tư duy con người trong suốt tiến trình phát triển của lịch sử nhân loại.",
+      "C": "Những quy luật kinh tế vận động của nền sản xuất hàng hóa và sự hình thành giá trị thặng dư trong chủ nghĩa tư bản.",
+      "D": "Những đặc điểm tâm lý, văn hóa truyền thống và cơ cấu tổ chức hành chính của các quốc gia dân tộc thời hiện đại."
+    },
+    "answer": "A",
+    "explanation": "Đối tượng của CNXHKH là những quy luật, tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển của hình thái kinh tế - xã hội cộng sản chủ nghĩa mà giai đoạn thấp là CNXH; những nguyên tắc, điều kiện, con đường và phương pháp đấu tranh của giai cấp công nhân và nhân dân lao động."
+  },
+  {
+    "id": "c1_34",
+    "chapter": 1,
+    "question": "Nhiệm vụ quan trọng về mặt tư tưởng - lý luận của Chủ nghĩa xã hội khoa học đối với các trào lưu sai trái là gì?",
+    "options": {
+      "A": "Dung hòa các quan điểm tư sản hiện đại với nguyên lý Mác - Lênin để hình thành hệ tư tưởng chung.",
+      "B": "Bỏ qua các quan điểm chống đối nhằm tập trung toàn lực cho các vấn đề kỹ thuật và tăng trưởng kinh tế.",
+      "C": "Chỉ tập trung phê phán các học thuyết cổ đại mà không cần đối thoại với các trào lưu tư tưởng đương đại.",
+      "D": "Phê phán, đấu tranh bác bỏ những trào lưu tư tưởng chống cộng, chống CNXH, bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin."
+    },
+    "answer": "D",
+    "explanation": "CNXHKH có nhiệm vụ vô cùng quan trọng là phê phán, đấu tranh bác bỏ những trào lưu tư tưởng chống cộng, chống chủ nghĩa xã hội, bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin và thành quả của cách mạng XHCN."
+  },
+  {
+    "id": "c1_35",
+    "chapter": 1,
+    "question": "Phương pháp luận chung nhất mà Chủ nghĩa xã hội khoa học sử dụng là gì?",
+    "options": {
+      "A": "Phương pháp thống kê định lượng và mô hình hóa toán học trong nghiên cứu khoa học xã hội.",
+      "B": "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử của triết học Mác - Lênin.",
+      "C": "Phương pháp khảo sát thực địa kết hợp với điều tra xã hội học và phân tích định tính.",
+      "D": "Phương pháp so sánh thể chế chính trị và tổng kết kinh nghiệm thực tiễn của các quốc gia."
+    },
+    "answer": "B",
+    "explanation": "Chủ nghĩa xã hội khoa học sử dụng phương pháp luận chung nhất là chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử của triết học Mác - Lênin."
+  },
+  {
+    "id": "c1_36",
+    "chapter": 1,
+    "question": "Phương pháp nghiên cứu cụ thể nào được coi là đặc trưng và đặc biệt quan trọng đối với Chủ nghĩa xã hội khoa học?",
+    "options": {
+      "A": "Phương pháp điều tra xã hội học bằng bảng hỏi và xử lý dữ liệu thống kê.",
+      "B": "Phương pháp sơ đồ hóa, mô hình hóa cấu trúc của các thể chế chính trị.",
+      "C": "Phương pháp kết hợp logic và lịch sử để rút ra những khái quát lý luận khoa học.",
+      "D": "Phương pháp thực nghiệm khoa học tự nhiên trong phòng thí nghiệm hiện đại."
+    },
+    "answer": "C",
+    "explanation": "Phương pháp kết hợp logic và lịch sử là phương pháp đặc trưng và đặc biệt quan trọng đối với CNXHKH: trên cơ sở tư liệu thực tiễn lịch sử để rút ra logic của lịch sử, không dừng lại ở việc liệt kê sự thật lịch sử."
+  },
+  {
+    "id": "c1_37",
+    "chapter": 1,
+    "question": "Phương pháp nào được xác định là phương pháp có tính đặc thù của Chủ nghĩa xã hội khoa học, đòi hỏi sự nhạy bén về chính trị - xã hội?",
+    "options": {
+      "A": "Phương pháp phân tích ngôn ngữ và đối chiếu văn bản lịch sử cổ đại.",
+      "B": "Phương pháp khảo sát và phân tích về mặt chính trị - xã hội dựa trên điều kiện KT-XH cụ thể.",
+      "C": "Phương pháp quy nạp toán học và dự báo xu hướng biến động của thị trường tài chính.",
+      "D": "Phương pháp tổng hợp tài liệu thư viện từ các công trình kinh tế học cổ điển."
+    },
+    "answer": "B",
+    "explanation": "Phương pháp khảo sát và phân tích về mặt chính trị - xã hội dựa trên các điều kiện kinh tế - xã hội cụ thể là phương pháp có tính đặc thù của CNXHKH, đòi hỏi sự nhạy bén về chính trị - xã hội."
+  },
+  {
+    "id": "c1_38",
+    "chapter": 1,
+    "question": "Trong nghiên cứu Chủ nghĩa xã hội khoa học, phương pháp so sánh được sử dụng nhằm mục đích chính nào?",
+    "options": {
+      "A": "Làm sáng tỏ những luận điểm tương đồng và khác biệt về chính trị - xã hội giữa các phương thức sản xuất và thể chế.",
+      "B": "Đo lường chính xác tốc độ tăng trưởng sản lượng công nghiệp giữa các doanh nghiệp trong cùng một ngành.",
+      "C": "Thay thế hoàn toàn phương pháp luận duy vật biện chứng khi phân tích các vấn đề chính trị quốc tế.",
+      "D": "Chứng minh mọi mô hình dân chủ tư sản và dân chủ xã hội chủ nghĩa có bản chất giai cấp hoàn toàn giống nhau."
+    },
+    "answer": "A",
+    "explanation": "Phương pháp so sánh nhằm so sánh và làm sáng tỏ những luận điểm tương đồng và khác biệt trên phương diện chính trị - xã hội giữa PTSX TBCN và XHCN, giữa các thể chế chính trị, chế độ dân chủ và các mô hình CNXH."
+  },
+  {
+    "id": "c1_39",
+    "chapter": 1,
+    "question": "Về mặt lý luận, việc nghiên cứu, học tập Chủ nghĩa xã hội khoa học mang lại ý nghĩa nào sau đây?",
+    "options": {
+      "A": "Cung cấp trực tiếp các kỹ năng quản trị doanh nghiệp và kế toán tài chính cho người lao động.",
+      "B": "Giúp loại bỏ hoàn toàn mọi mâu thuẫn kinh tế - xã hội ngay khi bắt đầu bước vào thời kỳ quá độ.",
+      "C": "Thay thế toàn bộ vai trò của các ngành khoa học tự nhiên và khoa học kỹ thuật trong xây dựng đất nước.",
+      "D": "Trang bị nhận thức chính trị - xã hội, định hướng hoạt động thực tiễn và làm căn cứ đấu tranh chống nhận thức sai lệch."
+    },
+    "answer": "D",
+    "explanation": "Về mặt lý luận, nghiên cứu CNXHKH trang bị nhận thức chính trị - xã hội và phương pháp luận khoa học, góp phần định hướng chính trị - xã hội cho hoạt động thực tiễn, và tạo căn cứ khoa học để đấu tranh chống nhận thức sai lệch, tuyên truyền chống phá."
+  },
+  {
+    "id": "c1_40",
+    "chapter": 1,
+    "question": "Về mặt thực tiễn, việc nghiên cứu Chủ nghĩa xã hội khoa học có ý nghĩa quan trọng nào đối với công cuộc xây dựng và bảo vệ Tổ quốc ở Việt Nam?",
+    "options": {
+      "A": "Khẳng định Việt Nam không cần hội nhập quốc tế mà chỉ phát triển khép kín dựa vào nội lực sẵn có.",
+      "B": "Chứng minh công nghiệp hóa, hiện đại hóa là nhiệm vụ riêng của cơ quan nhà nước, không gắn với thế hệ trẻ.",
+      "C": "Củng cố bản lĩnh kiên định mục tiêu XHCN, giáo dục niềm tin khoa học và góp phần đẩy mạnh công nghiệp hóa, hiện đại hóa.",
+      "D": "Khẳng định không cần tiến hành xây dựng, chỉnh đốn Đảng khi đất nước đã đạt được thành tựu đổi mới."
+    },
+    "answer": "C",
+    "explanation": "Về mặt thực tiễn, nghiên cứu CNXHKH giúp củng cố bản lĩnh kiên định con đường XHCN, là cơ sở khẳng định sự cần thiết xây dựng, chỉnh đốn Đảng, góp phần đẩy mạnh CNH-HĐH và hội nhập quốc tế, giáo dục niềm tin khoa học cho nhân dân."
+  }
+]

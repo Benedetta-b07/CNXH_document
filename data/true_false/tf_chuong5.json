@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tf_c5_01",
+    "chapter": 5,
+    "statement": "Trong hệ thống các loại hình cơ cấu xã hội, cơ cấu xã hội - giai cấp có vị trí quan trọng hàng đầu và chi phối các loại hình cơ cấu xã hội khác.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì cơ cấu xã hội - giai cấp liên quan trực tiếp đến đảng phái chính trị, nhà nước, quyền sở hữu TLSX, quản lý lao động và phân phối thu nhập; biến đổi của nó tác động đến toàn bộ cơ cấu xã hội.",
+    "keywords": ["vị trí quan trọng hàng đầu", "chi phối cơ cấu khác", "sở hữu TLSX"]
+  },
+  {
+    "id": "tf_c5_02",
+    "chapter": 5,
+    "statement": "Vì cơ cấu xã hội - giai cấp giữ vị trí quan trọng hàng đầu nên có thể tuyệt đối hóa nó và dùng ý muốn chủ quan để nhanh chóng xóa bỏ các giai cấp, tầng lớp xã hội.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì dù cơ cấu XH-GC giữ vị trí quan trọng song không được tuyệt đối hóa hay xem nhẹ các loại hình cơ cấu xã hội khác, tránh tùy tiện muốn xóa bỏ nhanh các giai cấp, tầng lớp theo ý muốn chủ quan.",
+    "keywords": ["không tuyệt đối hóa", "ý muốn chủ quan", "quy luật khách quan"]
+  },
+  {
+    "id": "tf_c5_03",
+    "chapter": 5,
+    "statement": "Trong thời kỳ quá độ lên CNXH, cơ cấu xã hội - giai cấp biến đổi gắn liền và bị quy định bởi cơ cấu kinh tế của thời kỳ quá độ.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là quy luật biến đổi thứ nhất của cơ cấu XH-GC trong TKQĐ: thay đổi về PTSX, cơ cấu ngành nghề, thành phần kinh tế và cơ chế kinh tế tất yếu dẫn đến biến đổi cơ cấu xã hội - giai cấp.",
+    "keywords": ["quy luật biến đổi", "cơ cấu kinh tế", "thành phần kinh tế"]
+  },
+  {
+    "id": "tf_c5_04",
+    "chapter": 5,
+    "statement": "Trong thời kỳ quá độ lên CNXH, cơ cấu xã hội - giai cấp ngày càng đơn giản hóa và không xuất hiện thêm các tầng lớp xã hội mới.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì do kết cấu kinh tế nhiều thành phần, cơ cấu XH-GC biến đổi phức tạp, đa dạng và làm xuất hiện các tầng lớp xã hội mới như doanh nhân, tiểu chủ, tầng lớp người giàu có và trung lưu.",
+    "keywords": ["biến đổi phức tạp, đa dạng", "tầng lớp xã hội mới", "kinh tế nhiều thành phần"]
+  },
+  {
+    "id": "tf_c5_05",
+    "chapter": 5,
+    "statement": "Trong thời kỳ quá độ lên CNXH, các giai cấp, tầng lớp biến đổi trong mối quan hệ vừa đấu tranh, vừa liên minh, từng bước xóa bỏ bất bình đẳng và xích lại gần nhau.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là quy luật biến đổi thứ ba, đặc biệt là sự xích lại gần nhau giữa công nhân, nông dân và trí thức, trong đó giai cấp công nhân giữ vai trò chủ đạo, tiên phong.",
+    "keywords": ["vừa đấu tranh, vừa liên minh", "xích lại gần nhau", "GCCN giữ vai trò chủ đạo"]
+  },
+  {
+    "id": "tf_c5_06",
+    "chapter": 5,
+    "statement": "Theo C.Mác và Ph.Ăngghen, nhiều cuộc đấu tranh của giai cấp công nhân ở châu Âu thất bại chủ yếu do công nhân đã 'đơn độc', không liên minh với giai cấp nông dân.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì C.Mác và Ph.Ăngghen gọi giai cấp nông dân là 'người bạn đồng minh tự nhiên' của giai cấp công nhân và khái quát liên minh công - nông thành vấn đề mang tính nguyên tắc.",
+    "keywords": ["người bạn đồng minh tự nhiên", "công nhân đơn độc", "liên minh công - nông"]
+  },
+  {
+    "id": "tf_c5_07",
+    "chapter": 5,
+    "statement": "V.I.Lênin cho rằng liên minh giữa giai cấp vô sản và giai cấp nông dân chỉ cần thiết khi giành chính quyền, còn sau khi đã cầm quyền thì không cần duy trì nữa.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì V.I.Lênin khẳng định: nguyên tắc cao nhất của chuyên chính là duy trì khối liên minh giữa giai cấp vô sản và nông dân để giữ vai trò lãnh đạo và chính quyền nhà nước cả trong xây dựng chế độ mới.",
+    "keywords": ["nguyên tắc cao nhất của chuyên chính", "duy trì chính quyền", "V.I.Lênin"]
+  },
+  {
+    "id": "tf_c5_08",
+    "chapter": 5,
+    "statement": "Trong quan hệ lợi ích kinh tế giữa công nhân, nông dân và trí thức ở thời kỳ quá độ, chỉ tồn tại sự thống nhất tuyệt đối mà không bao giờ nảy sinh mâu thuẫn lợi ích.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì bên cạnh sự thống nhất về lợi ích kinh tế, trong thực tế vẫn xuất hiện những mâu thuẫn lợi ích ở những mức độ khác nhau giữa công nhân, nông dân và trí thức, ảnh hưởng đến sự đoàn kết của khối liên minh.",
+    "keywords": ["thống nhất lợi ích", "mâu thuẫn lợi ích", "quan hệ lợi ích kinh tế"]
+  },
+  {
+    "id": "tf_c5_09",
+    "chapter": 5,
+    "statement": "Trong thời kỳ quá độ lên CNXH ở Việt Nam, giai cấp nông dân có xu hướng giảm dần về số lượng và tỷ lệ trong cơ cấu xã hội - giai cấp.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì cùng với CNH, HĐH, một bộ phận nông dân chuyển sang lao động trong khu công nghiệp, dịch vụ trở thành công nhân; song nông dân vẫn giữ vị trí chiến lược và là chủ thể xây dựng nông thôn mới.",
+    "keywords": ["giảm dần số lượng và tỷ lệ", "chuyển thành công nhân", "chủ thể nông thôn mới"]
+  },
+  {
+    "id": "tf_c5_10",
+    "chapter": 5,
+    "statement": "Ở Việt Nam hiện nay, đội ngũ trí thức là một giai cấp độc lập giữ vai trò lãnh đạo toàn bộ hệ thống chính trị.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì đội ngũ trí thức là một tầng lớp xã hội (lực lượng lao động sáng tạo đặc biệt quan trọng trong khối liên minh), còn giai cấp lãnh đạo cách mạng là giai cấp công nhân thông qua Đảng Cộng sản Việt Nam.",
+    "keywords": ["lực lượng lao động sáng tạo", "tầng lớp xã hội", "GCCN lãnh đạo"]
+  },
+  {
+    "id": "tf_c5_11",
+    "chapter": 5,
+    "statement": "Đội ngũ doanh nhân ở Việt Nam hiện nay là tầng lớp xã hội đặc biệt được Đảng chủ trương xây dựng thành một đội ngũ vững mạnh.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đội ngũ doanh nhân (cả lớn, vừa và nhỏ thuộc các thành phần kinh tế) đóng góp tích cực vào phát triển KT-XH, giải quyết việc làm, an sinh xã hội và bảo đảm độc lập, tự chủ của nền kinh tế.",
+    "keywords": ["đội ngũ doanh nhân", "tầng lớp xã hội đặc biệt", "độc lập tự chủ kinh tế"]
+  },
+  {
+    "id": "tf_c5_12",
+    "chapter": 5,
+    "statement": "Trong ba nội dung của liên minh giai cấp, tầng lớp ở Việt Nam, nội dung văn hóa - xã hội là nội dung cơ bản quyết định nhất.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì nội dung KINH TẾ mới là nội dung cơ bản quyết định nhất, là cơ sở vật chất - kỹ thuật của liên minh nhằm thỏa mãn lợi ích kinh tế thiết thân của các giai cấp, tầng lớp.",
+    "keywords": ["nội dung kinh tế", "cơ bản quyết định nhất", "cơ sở vật chất - kỹ thuật"]
+  },
+  {
+    "id": "tf_c5_13",
+    "chapter": 5,
+    "statement": "Nội dung kinh tế của liên minh ở Việt Nam đòi hỏi tăng cường hợp tác công - nông - trí thức và mở rộng liên kết hợp tác đặc biệt với đội ngũ doanh nhân.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì nội dung kinh tế nhấn mạnh gắn kết công nghiệp - nông nghiệp - KHCN - dịch vụ và mở rộng hợp tác giữa công nhân, nông dân, trí thức với đội ngũ doanh nhân để xây dựng nền kinh tế hiện đại.",
+    "keywords": ["hợp tác công - nông - trí thức", "đội ngũ doanh nhân", "công nghiệp - nông nghiệp - KHCN - dịch vụ"]
+  },
+  {
+    "id": "tf_c5_14",
+    "chapter": 5,
+    "statement": "Trong hệ thống chính sách xã hội tổng thể ở Việt Nam, các chính sách liên quan đến cơ cấu xã hội - giai cấp cần được đặt lên vị trí hàng đầu.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì chính sách về cơ cấu XH-GC trực tiếp giải quyết quan hệ nội bộ và giữa các giai cấp, tầng lớp nhằm bảo đảm công bằng xã hội, thu hẹp khoảng cách phát triển và phân hóa giàu nghèo.",
+    "keywords": ["chính sách xã hội tổng thể", "vị trí hàng đầu", "thu hẹp phân hóa giàu nghèo"]
+  },
+  {
+    "id": "tf_c5_15",
+    "chapter": 5,
+    "statement": "Chính sách đối với đội ngũ trí thức ở Việt Nam hạn chế tự do tư tưởng trong nghiên cứu sáng tạo để tránh phát sinh quan điểm mới.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì chính sách đối với trí thức nhấn mạnh tôn trọng và phát huy tự do tư tưởng trong hoạt động nghiên cứu, sáng tạo, trọng dụng theo cống hiến, bảo vệ quyền sở hữu trí tuệ và có cơ chế đặc biệt thu hút nhân tài.",
+    "keywords": ["tự do tư tưởng nghiên cứu", "sở hữu trí tuệ", "thu hút nhân tài"]
+  },
+  {
+    "id": "tf_c5_16",
+    "chapter": 5,
+    "statement": "Chính sách xã hội đối với phụ nữ ở Việt Nam chủ trương tăng tỷ lệ phụ nữ tham gia vào cấp ủy và bộ máy quản lý các cấp.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì bên cạnh thực hiện bình đẳng giới, hoàn thiện pháp luật lao động nữ và xử lý nghiêm bạo lực, xâm hại phụ nữ, Đảng và Nhà nước chú trọng tăng tỷ lệ phụ nữ tham gia cấp ủy và bộ máy quản lý các cấp.",
+    "keywords": ["bình đẳng giới", "cấp ủy và bộ máy quản lý", "lao động nữ"]
+  },
+  {
+    "id": "tf_c5_17",
+    "chapter": 5,
+    "statement": "Trong nội bộ giai cấp công nhân và giai cấp nông dân Việt Nam hiện nay đã hoàn toàn xóa bỏ sự phân hóa giàu nghèo.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì giáo trình chỉ rõ sự phân hóa giàu nghèo trong nội bộ công nhân (còn bộ phận thu nhập thấp, khó khăn) và trong nội bộ nông dân (chủ trang trại lớn bên cạnh nông dân thiếu đất, làm thuê) vẫn ngày càng rõ nét.",
+    "keywords": ["phân hóa giàu nghèo", "nội bộ công nhân", "nội bộ nông dân"]
+  },
+  {
+    "id": "tf_c5_18",
+    "chapter": 5,
+    "statement": "Mặt trận Tổ quốc Việt Nam chỉ cần hoạt động độc lập, không cần phối hợp với Công đoàn, Hội Nông dân hay tổ chức thanh niên trong tăng cường khối liên minh.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì phương hướng thứ năm yêu cầu Mặt trận Tổ quốc thường xuyên giữ mối liên hệ và phối hợp chặt chẽ với Công đoàn, Hội Nông dân, Liên hiệp các Hội KHKT, doanh nhân, Đoàn TNCS Hồ Chí Minh và Hội LHTN Việt Nam.",
+    "keywords": ["Mặt trận Tổ quốc", "phối hợp chặt chẽ", "đại đoàn kết toàn dân"]
+  }
+]

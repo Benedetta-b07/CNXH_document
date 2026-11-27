@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tf_c3_01",
+    "chapter": 3,
+    "statement": "Chủ nghĩa xã hội là giai đoạn cao nhất, hoàn thiện cuối cùng của hình thái kinh tế - xã hội cộng sản chủ nghĩa.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì chủ nghĩa xã hội là giai đoạn ĐẦU (giai đoạn thấp) của hình thái kinh tế - xã hội cộng sản chủ nghĩa; giai đoạn cao là giai đoạn cộng sản chủ nghĩa.",
+    "keywords": ["giai đoạn đầu", "giai đoạn thấp", "hình thái KT-XH CSCN"]
+  },
+  {
+    "id": "tf_c3_02",
+    "chapter": 3,
+    "statement": "Hình thái kinh tế - xã hội cộng sản chủ nghĩa không tự nhiên ra đời mà chỉ hình thành thông qua cách mạng vô sản dưới sự lãnh đạo của Đảng Cộng sản.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì khác về bản chất với các hình thái trước đó, hình thái KT-XH CSCN chỉ hình thành thông qua cách mạng vô sản (trên thực tế bằng bạo lực cách mạng) dưới sự lãnh đạo của Đảng Cộng sản.",
+    "keywords": ["không tự nhiên ra đời", "cách mạng vô sản", "Đảng Cộng sản"]
+  },
+  {
+    "id": "tf_c3_03",
+    "chapter": 3,
+    "statement": "Trong giai đoạn đầu là chủ nghĩa xã hội, nhà nước xã hội chủ nghĩa phải thủ tiêu ngay lập tức mọi hình thức chế độ tư hữu.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì trong giai đoạn đầu là CNXH không thể ngay lập tức thủ tiêu chế độ tư hữu mà chỉ có thể cải tạo xã hội một cách dần dần, từng bước xác lập chế độ công hữu về TLSX chủ yếu.",
+    "keywords": ["cải tạo dần dần", "chế độ tư hữu", "từng bước xác lập công hữu"]
+  },
+  {
+    "id": "tf_c3_04",
+    "chapter": 3,
+    "statement": "Đặc trưng 'chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ' thể hiện thuộc tính bản chất của CNXH — xã hội vì con người và do con người.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là đặc trưng thứ hai trong 6 đặc trưng cơ bản của CNXH, thể hiện chế độ chính trị dân chủ với nhà nước XHCN và hệ thống pháp luật ngày càng hoàn thiện.",
+    "keywords": ["nhân dân lao động làm chủ", "thuộc tính bản chất", "vì con người"]
+  },
+  {
+    "id": "tf_c3_05",
+    "chapter": 3,
+    "statement": "Trong lịch sử cho đến nay, hình thức quá độ trực tiếp từ chủ nghĩa tư bản phát triển lên chủ nghĩa cộng sản đã diễn ra thành công ở Liên Xô và Trung Quốc.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì cho đến nay quá độ trực tiếp chưa từng diễn ra; Liên Xô, Đông Âu trước đây cũng như Trung Quốc, Việt Nam ngày nay đều trải qua thời kỳ quá độ gián tiếp.",
+    "keywords": ["quá độ trực tiếp", "chưa từng diễn ra", "quá độ gián tiếp"]
+  },
+  {
+    "id": "tf_c3_06",
+    "chapter": 3,
+    "statement": "Theo V.I.Lênin, đối với những nước chưa có chủ nghĩa tư bản phát triển cao, cần thiết phải có thời kỳ quá độ khá lâu dài lên CNXH ('những cơn đau đẻ kéo dài').",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì từ thực tiễn nước Nga, V.I.Lênin chỉ rõ các nước chưa qua CNTB phát triển phải trải qua thời kỳ quá độ khá lâu dài, khó khăn để xây dựng cơ sở vật chất - kỹ thuật cho CNXH.",
+    "keywords": ["V.I.Lênin", "thời kỳ quá độ khá lâu dài", "những cơn đau đẻ kéo dài"]
+  },
+  {
+    "id": "tf_c3_07",
+    "chapter": 3,
+    "statement": "Xã hội của thời kỳ quá độ lên chủ nghĩa xã hội đã xóa sạch hoàn toàn mọi tàn dư kinh tế, đạo đức, tinh thần của xã hội cũ.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì xã hội thời kỳ quá độ là xã hội có sự đan xen giữa nhiều tàn dư về kinh tế, đạo đức, tinh thần của xã hội cũ với những yếu tố mới mang tính chất XHCN mới phát sinh.",
+    "keywords": ["đan xen", "tàn dư xã hội cũ", "yếu tố mới XHCN"]
+  },
+  {
+    "id": "tf_c3_08",
+    "chapter": 3,
+    "statement": "Về phương diện kinh tế trong thời kỳ quá độ lên chủ nghĩa xã hội, tất yếu tồn tại nền kinh tế nhiều thành phần, trong đó có cả thành phần đối lập.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì như V.I.Lênin chỉ ra ở nước Nga thời kỳ quá độ tồn tại 5 thành phần kinh tế: gia trưởng, hàng hóa nhỏ, tư bản, tư bản nhà nước và xã hội chủ nghĩa.",
+    "keywords": ["kinh tế nhiều thành phần", "5 thành phần kinh tế", "thành phần đối lập"]
+  },
+  {
+    "id": "tf_c3_09",
+    "chapter": 3,
+    "statement": "Trên lĩnh vực chính trị của thời kỳ quá độ lên CNXH, cuộc đấu tranh giai cấp đã kết thúc hoàn toàn ngay sau khi giai cấp công nhân giành được chính quyền.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì cuộc đấu tranh giai cấp vẫn tiếp tục trong điều kiện mới (GCCN cầm quyền), nội dung mới (xây dựng toàn diện xã hội mới, trọng tâm nhà nước có tính kinh tế) và hình thức mới (cơ bản là hòa bình tổ chức xây dựng).",
+    "keywords": ["đấu tranh giai cấp", "điều kiện mới", "hòa bình tổ chức xây dựng"]
+  },
+  {
+    "id": "tf_c3_10",
+    "chapter": 3,
+    "statement": "Về phương diện xã hội trong thời kỳ quá độ lên CNXH, nguyên tắc phân phối theo lao động giữ vai trò chủ đạo.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì trong thời kỳ quá độ còn nhiều hình thức phân phối, nhưng thiết lập công bằng xã hội dựa trên cơ sở thực hiện nguyên tắc phân phối theo lao động là chủ đạo.",
+    "keywords": ["phân phối theo lao động", "chủ đạo", "công bằng xã hội"]
+  },
+  {
+    "id": "tf_c3_11",
+    "chapter": 3,
+    "statement": "Việt Nam quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa có nghĩa là phủ định sạch trơn mọi thành tựu mà nhân loại đạt được dưới chủ nghĩa tư bản.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì bỏ qua chế độ TBCN là bỏ qua việc xác lập vị trí thống trị của QHSX và KTTT TBCN, nhưng phải tiếp thu, kế thừa thành tựu nhân loại đạt được dưới CNTB, đặc biệt về khoa học, công nghệ và quản lý.",
+    "keywords": ["bỏ qua vị trí thống trị", "QHSX và KTTT TBCN", "tiếp thu KH-CN và quản lý"]
+  },
+  {
+    "id": "tf_c3_12",
+    "chapter": 3,
+    "statement": "Trong thời kỳ quá độ lên CNXH bỏ qua chế độ TBCN ở Việt Nam, vẫn còn tồn tại quan hệ bóc lột nhưng quan hệ bóc lột tư bản chủ nghĩa không giữ vai trò thống trị.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì thời kỳ quá độ còn nhiều hình thức sở hữu, nhiều thành phần kinh tế và còn quan hệ bóc lột, song sở hữu tư nhân TBCN và quan hệ bóc lột TBCN không chiếm vai trò chủ đạo, thống trị.",
+    "keywords": ["nhiều thành phần kinh tế", "quan hệ bóc lột", "không giữ vai trò thống trị"]
+  },
+  {
+    "id": "tf_c3_13",
+    "chapter": 3,
+    "statement": "Cương lĩnh xây dựng đất nước (bổ sung, phát triển năm 2011) tại Đại hội XI xác định mô hình chủ nghĩa xã hội Việt Nam gồm 6 đặc trưng và 7 phương hướng cơ bản.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì 6 đặc trưng và 7 phương hướng là của Cương lĩnh năm 1991 (Đại hội VII); đến Cương lĩnh bổ sung, phát triển năm 2011 (Đại hội XI) đã phát triển thành 8 đặc trưng và 8 phương hướng cơ bản.",
+    "keywords": ["Cương lĩnh 1991", "Cương lĩnh 2011", "8 đặc trưng", "8 phương hướng"]
+  },
+  {
+    "id": "tf_c3_14",
+    "chapter": 3,
+    "statement": "Đặc trưng đầu tiên của chủ nghĩa xã hội Việt Nam theo Cương lĩnh năm 2011 là: 'Dân giàu, nước mạnh, dân chủ, công bằng, văn minh'.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì Cương lĩnh bổ sung, phát triển năm 2011 đặt mục tiêu tổng quát 'Dân giàu, nước mạnh, dân chủ, công bằng, văn minh' làm đặc trưng thứ nhất của CNXH Việt Nam.",
+    "keywords": ["Cương lĩnh 2011", "dân giàu, nước mạnh", "dân chủ, công bằng, văn minh"]
+  },
+  {
+    "id": "tf_c3_15",
+    "chapter": 3,
+    "statement": "Đại hội XII của Đảng (2016) xác định giáo dục, đào tạo và khoa học, công nghệ giữ vai trò quốc sách hàng đầu đối với sự nghiệp đổi mới và phát triển đất nước.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì nhiệm vụ thứ 3 trong 12 nhiệm vụ cơ bản của Đại hội XII nhấn mạnh đổi mới căn bản toàn diện GD-ĐT và phát huy vai trò quốc sách hàng đầu của giáo dục, đào tạo và khoa học, công nghệ.",
+    "keywords": ["Đại hội XII", "quốc sách hàng đầu", "giáo dục đào tạo", "khoa học công nghệ"]
+  },
+  {
+    "id": "tf_c3_16",
+    "chapter": 3,
+    "statement": "Do chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu sụp đổ nên thời đại ngày nay không còn là thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì Đảng ta khẳng định thời đại ngày nay vẫn là thời đại quá độ từ CNTB lên CNXH cho dù Liên Xô và Đông Âu sụp đổ; theo quy luật tiến hóa lịch sử, loài người nhất định sẽ tiến tới CNXH.",
+    "keywords": ["thời đại quá độ", "quy luật tiến hóa lịch sử", "Liên Xô và Đông Âu"]
+  },
+  {
+    "id": "tf_c3_17",
+    "chapter": 3,
+    "statement": "Đại hội XII của Đảng đã xác định 9 mối quan hệ lớn cần nhận thức và giải quyết tốt, không phiến diện, cực đoan, duy ý chí.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì Đại hội XII xác định 9 mối quan hệ lớn (như đổi mới - ổn định - phát triển; Nhà nước - thị trường; tăng trưởng kinh tế - phát triển văn hóa, công bằng xã hội; Đảng lãnh đạo - Nhà nước quản lý - nhân dân làm chủ...).",
+    "keywords": ["9 mối quan hệ lớn", "Đại hội XII", "không phiến diện, cực đoan"]
+  },
+  {
+    "id": "tf_c3_18",
+    "chapter": 3,
+    "statement": "Trong đường lối đối ngoại theo Đại hội XII, Việt Nam chỉ thiết lập quan hệ hợp tác với các nước xã hội chủ nghĩa và hạn chế hội nhập kinh tế quốc tế.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì Việt Nam thực hiện đường lối đối ngoại độc lập, tự chủ, đa phương hóa, đa dạng hóa, chủ động và tích cực hội nhập quốc tế, tham gia hiệu quả vào mạng sản xuất và chuỗi giá trị toàn cầu.",
+    "keywords": ["độc lập, tự chủ", "đa phương hóa, đa dạng hóa", "hội nhập quốc tế"]
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "c2_71",
+    "chapter": 2,
+    "question": "Vì sao giai cấp công nhân có tinh thần cách mạng triệt để nhất trong xã hội tư bản chủ nghĩa?",
+    "options": {
+      "A": "Vì họ không sở hữu tư liệu sản xuất chủ yếu, bị bóc lột trực tiếp và chỉ có thể giải phóng mình khi xóa bỏ triệt để chế độ tư hữu TBCN.",
+      "B": "Vì họ có tài sản riêng lớn nhất nên muốn bảo vệ nguyên trạng trật tự xã hội tư bản hiện hành.",
+      "C": "Vì họ là giai cấp duy nhất được giai cấp tư sản ưu tiên chia sẻ quyền lực chính trị.",
+      "D": "Vì họ lao động phân tán, độc lập ở nông thôn nên ít chịu sự ràng buộc của kỷ luật sản xuất."
+    },
+    "answer": "A",
+    "explanation": "Do địa vị kinh tế không có TLSX chủ yếu, bị bóc lột giá trị thặng dư và gắn với nền đại công nghiệp xã hội hóa cao, GCCN có tinh thần cách mạng triệt để nhất để xóa bỏ tận gốc chế độ tư hữu TBCN."
+  },
+  {
+    "id": "c2_72",
+    "chapter": 2,
+    "question": "Bản chất của luận điểm 'giai cấp công nhân là lực lượng duy nhất có đủ điều kiện để tổ chức và lãnh đạo xã hội xây dựng CNXH' bắt nguồn trực tiếp từ đâu?",
+    "options": {
+      "A": "Từ sự áp đặt chủ quan của các nhà lý luận mà không dựa trên cơ sở kinh tế khách quan.",
+      "B": "Từ địa vị kinh tế của GCCN với tư cách chủ thể sản xuất vật chất hiện đại, đại diện PTSX tiên tiến nhất.",
+      "C": "Từ việc GCCN luôn chiếm trên 90% dân số ở mọi quốc gia ngay từ trước khi công nghiệp hóa.",
+      "D": "Từ truyền thống quản lý hành chính phong kiến kéo dài nhiều thế kỷ của tầng lớp công nhân."
+    },
+    "answer": "B",
+    "explanation": "Điều kiện khách quan về địa vị kinh tế (chủ thể quá trình sản xuất vật chất hiện đại, đại diện PTSX tiên tiến) quy định GCCN là lực lượng duy nhất đủ điều kiện tổ chức và lãnh đạo xây dựng xã hội XHCN."
+  },
+  {
+    "id": "c2_73",
+    "chapter": 2,
+    "question": "Tại sao một số quan điểm hiện nay cho rằng xu hướng 'trí tuệ hóa' làm giai cấp công nhân biến mất là sai lầm về mặt bản chất?",
+    "options": {
+      "A": "Vì công nhân hiện đại hoàn toàn không sử dụng tri thức hay công nghệ cao trong sản xuất.",
+      "B": "Vì toàn bộ công nhân hiện đại đều đã trở thành chủ sở hữu của các tập đoàn đa quốc gia.",
+      "C": "Vì dù trí tuệ hóa, GCCN vẫn là LLSX hàng đầu gắn với sản xuất công nghiệp hiện đại và ở nước TBCN vẫn bị bóc lột giá trị thặng dư.",
+      "D": "Vì quá trình toàn cầu hóa đã chấm dứt hoàn toàn sự tồn tại của nền sản xuất công nghiệp."
+    },
+    "answer": "C",
+    "explanation": "Trí tuệ hóa là bước phát triển mới về chất lượng của GCCN gắn với kinh tế tri thức; về bản chất GCCN vẫn là LLSX hàng đầu, chủ thể sản xuất công nghiệp và ở nước TBCN vẫn bị bóc lột giá trị thặng dư."
+  },
+  {
+    "id": "c2_74",
+    "chapter": 2,
+    "question": "Việc sản xuất công nghiệp hiện đại mở rộng thành 'chuỗi giá trị toàn cầu' tác động như thế nào đến bản chất của lực lượng sản xuất và phong trào công nhân?",
+    "options": {
+      "A": "Làm thu hẹp tính xã hội hóa của lao động xuống phạm vi khép kín của từng địa phương.",
+      "B": "Xóa bỏ hoàn toàn mọi mâu thuẫn lợi ích giữa lao động và tư bản trên phạm vi quốc tế.",
+      "C": "Làm mất đi nhu cầu liên kết và đoàn kết quốc tế giữa giai cấp công nhân các nước.",
+      "D": "Đưa LLSX vượt ra khỏi phạm vi quốc gia - dân tộc mang tính quốc tế, thúc đẩy đấu tranh chống bóc lột trên phạm vi toàn cầu."
+    },
+    "answer": "D",
+    "explanation": "Chuỗi giá trị toàn cầu nâng cao tính xã hội hóa của lao động vượt ra ngoài biên giới quốc gia, đồng thời mâu thuẫn lợi ích công nhân - tư sản sâu sắc hơn trên phạm vi toàn cầu, thúc đẩy đấu tranh vì trật tự công bằng, bình đẳng."
+  },
+  {
+    "id": "c2_75",
+    "chapter": 2,
+    "question": "Vì sao giai cấp công nhân Việt Nam dù số lượng ban đầu ít ỏi và phát triển chậm nhưng vẫn sớm trở thành lực lượng chính trị tiên phong lãnh đạo cách mạng giải phóng dân tộc?",
+    "options": {
+      "A": "Vì ra đời trước giai cấp tư sản, trực tiếp đối kháng tư bản thực dân Pháp, gắn bó mật thiết với nhân dân và truyền thống yêu nước, sớm có Đảng Cộng sản lãnh đạo.",
+      "B": "Vì giai cấp công nhân Việt Nam sớm nắm giữ toàn bộ hệ thống đồn điền và hầm mỏ của thực dân Pháp.",
+      "C": "Vì các giai cấp khác trong xã hội thuộc địa Việt Nam hoàn toàn không tham gia đấu tranh yêu nước.",
+      "D": "Vì Việt Nam đầu thế kỷ XX đã là một nước đại công nghiệp phát triển hàng đầu châu Á."
+    },
+    "answer": "A",
+    "explanation": "GCCN Việt Nam ra đời trước GCTS, trực tiếp đối kháng tư bản thực dân Pháp, gắn bó mật thiết với nhân dân và truyền thống yêu nước, trung thành với chủ nghĩa Mác - Lênin và sớm có Đảng Cộng sản lãnh đạo."
+  },
+  {
+    "id": "c2_76",
+    "chapter": 2,
+    "question": "Sự thống nhất giữa lợi ích của giai cấp công nhân Việt Nam và lợi ích của dân tộc đã tạo ra động lực lịch sử nào xuyên suốt cách mạng Việt Nam?",
+    "options": {
+      "A": "Tạo ra sự tách biệt giữa mục tiêu giải phóng giai cấp và mục tiêu độc lập dân tộc.",
+      "B": "Thúc đẩy đoàn kết giai cấp gắn liền với đoàn kết dân tộc từ cách mạng giải phóng dân tộc đến xây dựng CNXH và đổi mới.",
+      "C": "Làm giảm vai trò lãnh đạo của Đảng Cộng sản để nhường chỗ cho các tổ chức tự phát.",
+      "D": "Chỉ có tác dụng trong thời kỳ kháng chiến, không còn ý nghĩa trong thời kỳ hội nhập hiện nay."
+    },
+    "answer": "B",
+    "explanation": "Lợi ích của GCCN và lợi ích dân tộc gắn chặt với nhau, tạo thành động lực thúc đẩy đoàn kết giai cấp gắn liền với đoàn kết dân tộc trong mọi thời kỳ từ giải phóng dân tộc đến xây dựng CNXH và đổi mới."
+  },
+  {
+    "id": "c2_77",
+    "chapter": 2,
+    "question": "Trong bối cảnh Việt Nam phát triển nền kinh tế nhiều thành phần hiện nay, vì sao đội ngũ công nhân trong khu vực kinh tế nhà nước vẫn giữ vai trò nòng cốt, chủ đạo?",
+    "options": {
+      "A": "Vì toàn bộ công nhân Việt Nam hiện nay chỉ làm việc duy nhất trong khu vực kinh tế nhà nước.",
+      "B": "Vì công nhân khu vực ngoài nhà nước không tham gia vào sự nghiệp công nghiệp hóa đất nước.",
+      "C": "Vì dù cơ cấu nghề nghiệp đa dạng ở mọi thành phần kinh tế, công nhân khu vực nhà nước là đội ngũ tiêu biểu đại diện cho vai trò chủ đạo của kinh tế nhà nước.",
+      "D": "Vì pháp luật không cho phép thành lập tổ chức công đoàn trong các doanh nghiệp tư nhân."
+    },
+    "answer": "C",
+    "explanation": "GCCN Việt Nam hiện nay đa dạng nghề nghiệp, có mặt trong mọi thành phần kinh tế nhưng đội ngũ công nhân trong khu vực kinh tế nhà nước là tiêu biểu, đóng vai trò nòng cốt, chủ đạo."
+  },
+  {
+    "id": "c2_78",
+    "chapter": 2,
+    "question": "Việc khẳng định 'công nhân tri thức và công nhân trẻ được đào tạo theo chuẩn nghề nghiệp là lực lượng chủ đạo' phản ánh yêu cầu thực tiễn nào của Việt Nam hiện nay?",
+    "options": {
+      "A": "Yêu cầu giảm dần ứng dụng khoa học công nghệ để tạo thêm việc làm thủ công giản đơn.",
+      "B": "Yêu cầu thay thế hoàn toàn giai cấp công nhân bằng tầng lớp doanh nhân thương mại.",
+      "C": "Yêu cầu hạn chế hội nhập quốc tế nhằm bảo vệ các ngành sản xuất công nghệ lạc hậu.",
+      "D": "Yêu cầu đẩy mạnh CNH, HĐH gắn với kinh tế tri thức và CMCN 4.0 đòi hỏi công nhân làm chủ KHCN tiên tiến."
+    },
+    "answer": "D",
+    "explanation": "Trong bối cảnh CNH, HĐH gắn với kinh tế tri thức và CMCN 4.0, công nhân tri thức và công nhân trẻ có chuẩn nghề nghiệp, làm chủ KHCN tiên tiến trở thành lực lượng chủ đạo của GCCN Việt Nam."
+  },
+  {
+    "id": "c2_79",
+    "chapter": 2,
+    "question": "Tại sao việc đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước được coi là 'vấn đề nổi bật nhất' về mặt kinh tế trong SMLS của GCCN Việt Nam hiện nay?",
+    "options": {
+      "A": "Vì CNH, HĐH giúp phát triển LLSX hiện đại, xây dựng nền KTTT định hướng XHCN và tạo cơ sở vật chất - kỹ thuật cho CNXH.",
+      "B": "Vì CNH, HĐH nhằm xóa bỏ hoàn toàn vai trò của nông nghiệp và khu vực nông thôn Việt Nam.",
+      "C": "Vì CNH, HĐH chỉ đòi hỏi vốn đầu tư nước ngoài mà không cần vai trò của nguồn nhân lực trong nước.",
+      "D": "Vì CNH, HĐH đồng nghĩa với việc quay lại mô hình kinh tế kế hoạch hóa tập trung bao cấp."
+    },
+    "answer": "A",
+    "explanation": "GCCN là nguồn nhân lực chủ yếu và lực lượng đi đầu đẩy mạnh CNH, HĐH đất nước, tạo tiền đề vật chất - kỹ thuật cho CNXH và đảm bảo tăng trưởng đi đôi với tiến bộ, công bằng xã hội."
+  },
+  {
+    "id": "c2_80",
+    "chapter": 2,
+    "question": "Trong thực tiễn phát triển nông nghiệp, nông thôn Việt Nam hiện nay, giai cấp công nhân thể hiện vai trò của mình thông qua cơ chế nào?",
+    "options": {
+      "A": "Tách biệt hoàn toàn khu công nghiệp đô thị khỏi sự phát triển của vùng nông thôn.",
+      "B": "Phát huy vai trò công nghiệp và khối liên minh công - nông - trí thức hướng tới phát triển nông nghiệp bền vững, hiện đại hóa và bảo vệ sinh thái.",
+      "C": "Ngừng cung cấp máy móc, công nghệ cho nông dân để giữ gìn phương thức canh tác cổ truyền.",
+      "D": "Chuyển đổi toàn bộ đất nông nghiệp thành khu đô thị thương mại trong thời gian ngắn."
+    },
+    "answer": "B",
+    "explanation": "GCCN phát huy vai trò của công nghiệp, thực hiện khối liên minh công - nông - trí thức tạo động lực phát triển nông nghiệp - nông thôn - nông dân theo hướng bền vững, hiện đại hóa, hội nhập và bảo vệ môi trường."
+  },
+  {
+    "id": "c2_81",
+    "chapter": 2,
+    "question": "Vì sao bảo vệ Đảng, bảo vệ chế độ xã hội chủ nghĩa lại gắn chặt với mục tiêu 'để bảo vệ nhân dân' trong trọng trách chính trị - xã hội của GCCN Việt Nam hiện nay?",
+    "options": {
+      "A": "Vì Đảng Cộng sản Việt Nam chỉ đại diện cho lợi ích riêng của đội ngũ cán bộ quản lý.",
+      "B": "Vì nhân dân lao động không có quyền tham gia giám sát hay xây dựng Đảng trong sạch vững mạnh.",
+      "C": "Vì Đảng mang bản chất GCCN, đại biểu trung thành cho lợi ích của GCCN, nhân dân lao động và dân tộc; chế độ XHCN phục vụ nhân dân.",
+      "D": "Vì bảo vệ chế độ XHCN hoàn toàn không liên quan đến việc phòng chống 'tự diễn biến', 'tự chuyển hóa'."
+    },
+    "answer": "C",
+    "explanation": "Đảng đại biểu trung thành cho lợi ích của GCCN, nhân dân và dân tộc; do đó cán bộ đảng viên trong GCCN tiên phong xây dựng chỉnh đốn Đảng, bảo vệ Đảng, bảo vệ chế độ XHCN chính là để bảo vệ nhân dân."
+  },
+  {
+    "id": "c2_82",
+    "chapter": 2,
+    "question": "Trong đời sống văn hóa - tư tưởng tại các khu công nghiệp Việt Nam hiện nay, việc rèn luyện 'tác phong công nghiệp, văn minh, hiện đại' cho công nhân có ý nghĩa trực tiếp nào?",
+    "options": {
+      "A": "Làm mất đi bản sắc văn hóa dân tộc truyền thống của người lao động Việt Nam.",
+      "B": "Chỉ cần thiết đối với công nhân làm việc tại các doanh nghiệp ở nước ngoài.",
+      "C": "Thay thế hoàn toàn việc giáo dục đạo đức cách mạng và lý tưởng độc lập dân tộc, CNXH.",
+      "D": "Góp phần xây dựng con người mới XHCN, hoàn thiện nhân cách và đáp ứng yêu cầu kỷ luật của nền sản xuất hiện đại."
+    },
+    "answer": "D",
+    "explanation": "Về văn hóa tư tưởng, cốt lõi là xây dựng con người mới XHCN, giáo dục đạo đức cách mạng, rèn luyện lối sống, tác phong công nghiệp, văn minh, hiện đại và hoàn thiện nhân cách."
+  },
+  {
+    "id": "c2_83",
+    "chapter": 2,
+    "question": "Ý nghĩa của việc kết nạp đảng viên từ những công nhân ưu tú (được nêu trong phương hướng Đại hội X) đối với Đảng Cộng sản Việt Nam là gì?",
+    "options": {
+      "A": "Trực tiếp củng cố và phát triển cơ sở chính trị - xã hội quan trọng của Đảng, giữ vững bản chất giai cấp công nhân của Đảng.",
+      "B": "Chỉ mang ý nghĩa hình thức nhằm tăng số lượng đảng viên mà không ảnh hưởng chất lượng Đảng.",
+      "C": "Làm giảm vai trò của trí thức và nông dân ưu tú trong công tác xây dựng Đảng.",
+      "D": "Thay thế vai trò của tổ chức công đoàn cơ sở trong các doanh nghiệp sản xuất."
+    },
+    "answer": "A",
+    "explanation": "Chăm lo đào tạo cán bộ và kết nạp đảng viên từ công nhân ưu tú giúp củng cố, phát triển cơ sở chính trị - xã hội quan trọng của Đảng và giữ vững bản chất giai cấp công nhân của Đảng."
+  },
+  {
+    "id": "c2_84",
+    "chapter": 2,
+    "question": "Tại sao giải pháp xây dựng giai cấp công nhân Việt Nam hiện nay nhấn mạnh mở rộng liên minh từ 'công - nông - trí thức' sang có thêm 'đội ngũ doanh nhân'?",
+    "options": {
+      "A": "Vì đội ngũ doanh nhân đã thay thế giai cấp công nhân giữ vai trò lãnh đạo cách mạng.",
+      "B": "Vì trong KTTT định hướng XHCN, doanh nhân là lực lượng quan trọng hợp tác phát triển sản xuất, giải quyết việc làm và hài hòa lợi ích lao động.",
+      "C": "Vì giai cấp nông dân không còn là thành phần quan trọng trong khối liên minh giai cấp.",
+      "D": "Vì liên minh với doanh nhân nhằm xóa bỏ hoàn toàn vai trò quản lý của Nhà nước XHCN."
+    },
+    "answer": "B",
+    "explanation": "Đại hội XII và giải pháp thứ hai khẳng định xây dựng GCCN lớn mạnh gắn với liên minh công nhân - nông dân - trí thức - doanh nhân dưới sự lãnh đạo của Đảng để phát huy sức mạnh tổng hợp phát triển đất nước."
+  },
+  {
+    "id": "c2_85",
+    "chapter": 2,
+    "question": "Trong thực tiễn quan hệ lao động ở Việt Nam hiện nay, việc 'đảm bảo hài hòa lợi ích giữa công nhân và người sử dụng lao động' (giải pháp thứ ba) có tác dụng gì?",
+    "options": {
+      "A": "Xóa bỏ hoàn toàn nhu cầu ban hành Luật Lao động và Luật Công đoàn của Nhà nước.",
+      "B": "Chỉ bảo vệ quyền lợi của chủ doanh nghiệp khi xảy ra tranh chấp về tiền lương.",
+      "C": "Ổn định quan hệ lao động, bảo vệ quyền lợi chính đáng của công nhân đồng thời thúc đẩy doanh nghiệp và nền kinh tế phát triển bền vững.",
+      "D": "Buộc công nhân phải từ bỏ quyền tham gia bảo hiểm xã hội và bảo hiểm y tế."
+    },
+    "answer": "C",
+    "explanation": "Giải pháp thứ ba yêu cầu xử lý đúng mối quan hệ giữa tăng trưởng kinh tế với tiến bộ, công bằng xã hội và đảm bảo hài hòa lợi ích giữa công nhân với người sử dụng lao động để phát triển ổn định, bền vững."
+  },
+  {
+    "id": "c2_86",
+    "chapter": 2,
+    "question": "Vì sao bản thân mỗi người công nhân phải tự nỗ lực vươn lên (bên cạnh trách nhiệm của hệ thống chính trị và xã hội) theo giải pháp thứ năm?",
+    "options": {
+      "A": "Vì hệ thống chính trị và doanh nghiệp không có trách nhiệm đào tạo hay chăm lo cho công nhân.",
+      "B": "Vì công nhân chỉ cần tự học hỏi kỹ năng mà không cần sự bảo vệ của pháp luật lao động.",
+      "C": "Vì quá trình tri thức hóa chỉ diễn ra tự phát bên ngoài sự cố gắng của từng cá nhân.",
+      "D": "Vì sự chủ động học tập nâng cao tay nghề, bản lĩnh chính trị và tác phong công nghiệp của chính công nhân là nội lực trực tiếp giúp GCCN lớn mạnh."
+    },
+    "answer": "D",
+    "explanation": "Giải pháp thứ năm nhấn mạnh xây dựng GCCN lớn mạnh là trách nhiệm của cả hệ thống chính trị, toàn xã hội, sự nỗ lực vươn lên của bản thân mỗi công nhân và đóng góp tích cực của người sử dụng lao động."
+  },
+  {
+    "id": "c2_87",
+    "chapter": 2,
+    "question": "Sự ra đời của tổ chức công đoàn và nghiệp đoàn đều khắp ở các thành phần kinh tế ở Việt Nam có ý nghĩa thực tiễn thiết yếu nào?",
+    "options": {
+      "A": "Đại diện bảo vệ quyền, lợi ích hợp pháp chính đáng của người lao động, xây dựng quan hệ lao động hài hòa và tập hợp lực lượng công nhân.",
+      "B": "Thay thế vai trò quản lý kinh doanh của hội đồng quản trị trong các doanh nghiệp tư nhân.",
+      "C": "Thu hẹp quyền tự do lựa chọn việc làm của công nhân tại các khu công nghiệp.",
+      "D": "Chỉ phục vụ việc tổ chức các hoạt động văn nghệ định kỳ mà không tham gia giám sát pháp luật lao động."
+    },
+    "answer": "A",
+    "explanation": "Xây dựng tổ chức, phát triển đoàn viên công đoàn, nghiệp đoàn đều khắp các thành phần kinh tế nhằm thực hiện tốt Luật Lao động, Luật Công đoàn, chăm lo và bảo vệ quyền lợi chính đáng của công nhân."
+  },
+  {
+    "id": "c2_88",
+    "chapter": 2,
+    "question": "Tại sao cuộc đấu tranh ý thức hệ giữa CNXH và CNTB trên lĩnh vực văn hóa - tư tưởng hiện nay diễn ra đặc biệt phức tạp trong nền kinh tế thị trường?",
+    "options": {
+      "A": "Vì kinh tế thị trường hoàn toàn không đem lại bất kỳ thành tựu vật chất nào cho xã hội.",
+      "B": "Vì tác động mặt trái của kinh tế thị trường cùng thử thách niềm tin sau khi hệ thống XHCN ở Liên Xô, Đông Âu tan rã làm cuộc đấu tranh thêm gay gắt.",
+      "C": "Vì nhân loại ngày nay đã từ bỏ hoàn toàn các giá trị công bằng, dân chủ, bình đẳng, tự do.",
+      "D": "Vì giai cấp công nhân hiện đại không còn quan tâm đến các vấn đề văn hóa và tư tưởng."
+    },
+    "answer": "B",
+    "explanation": "Cuộc đấu tranh ý thức hệ diễn ra phức tạp, quyết liệt do tác động mặt trái của kinh tế thị trường phát triển và thử thách niềm tin lý tưởng sau khi hệ thống XHCN thế giới tan rã."
+  },
+  {
+    "id": "c2_89",
+    "chapter": 2,
+    "question": "Khi nói 'sự lớn mạnh của giai cấp công nhân là một điều kiện tiên quyết bảo đảm thành công của công cuộc đổi mới, CNH, HĐH đất nước', Đảng ta muốn khẳng định điều gì?",
+    "options": {
+      "A": "Chỉ cần phát triển riêng giai cấp công nhân mà không cần quan tâm đến nông dân và trí thức.",
+      "B": "Công cuộc đổi mới đã hoàn thành xong nên không cần tiếp tục chăm lo xây dựng GCCN.",
+      "C": "Vai trò không thể thay thế của GCCN — lực lượng đi đầu CNH, HĐH và là cơ sở giai cấp của Đảng lãnh đạo cách mạng.",
+      "D": "Số lượng công nhân là yếu tố duy nhất quyết định thành công, không cần chú trọng chất lượng."
+    },
+    "answer": "C",
+    "explanation": "Giải pháp thứ nhất khẳng định kiên định quan điểm GCCN là giai cấp lãnh đạo cách mạng thông qua Đảng; sự lớn mạnh của GCCN là điều kiện tiên quyết bảo đảm thành công đổi mới và CNH, HĐH."
+  },
+  {
+    "id": "c2_90",
+    "chapter": 2,
+    "question": "Vận dụng quan điểm về 'tri thức hóa giai cấp công nhân' đối với sinh viên kỹ thuật, công nghệ Việt Nam hiện nay đòi hỏi hành động thiết thực nào?",
+    "options": {
+      "A": "Chỉ học lý thuyết hàn lâm và tránh tiếp cận môi trường sản xuất công nghiệp thực tế.",
+      "B": "Tập trung làm việc tự phát không cần tuân thủ kỷ luật hay chuẩn mực nghề nghiệp.",
+      "C": "Xem nhẹ rèn luyện bản lĩnh chính trị và đạo đức nghề nghiệp vì chỉ cần kỹ năng máy móc.",
+      "D": "Chủ động trau dồi chuyên môn, làm chủ KHCN hiện đại, rèn luyện tác phong công nghiệp, kỷ luật cao và bản lĩnh chính trị vững vàng."
+    },
+    "answer": "D",
+    "explanation": "Quá trình tri thức hóa GCCN đòi hỏi thế hệ lao động trẻ có học vấn, chuyên môn, kỹ năng nghề nghiệp cao, làm chủ KHCN tiên tiến, có tác phong công nghiệp, kỷ luật cao và bản lĩnh chính trị vững vàng."
+  },
+  {
+    "id": "c2_91",
+    "chapter": 2,
+    "question": "Trong nội dung chính trị - xã hội của SMLS giai cấp công nhân nói chung, vì sao giai cấp công nhân phải sử dụng nhà nước kiểu mới của mình làm công cụ cải tạo xã hội cũ?",
+    "options": {
+      "A": "Vì nhà nước kiểu mới mang bản chất GCCN là công cụ có hiệu lực để tổ chức xây dựng xã hội mới, quản lý KT-XH phục vụ lợi ích đa số nhân dân.",
+      "B": "Vì sau khi lật đổ giai cấp tư sản, xã hội mới tự động hình thành mà không cần quản lý nhà nước.",
+      "C": "Vì nhà nước kiểu mới dùng để thiết lập chế độ đặc quyền bóc lột mới cho riêng giai cấp công nhân.",
+      "D": "Vì giai cấp công nhân muốn giữ nguyên bộ máy nhà nước tư sản cũ mà không cần cải biến."
+    },
+    "answer": "A",
+    "explanation": "GCCN sử dụng nhà nước của mình như công cụ có hiệu lực để cải tạo xã hội cũ, xây dựng xã hội mới, phát triển kinh tế - văn hóa, xây dựng nền chính trị dân chủ - pháp quyền phục vụ nhân dân lao động."
+  },
+  {
+    "id": "c2_92",
+    "chapter": 2,
+    "question": "Bản chất mối quan hệ giữa 'tính tổ chức, kỷ luật lao động' của giai cấp công nhân với phương thức sản xuất đại công nghiệp là gì?",
+    "options": {
+      "A": "Tính tổ chức, kỷ luật chỉ là phẩm chất bẩm sinh không liên quan đến môi trường lao động.",
+      "B": "Chính dây chuyền sản xuất công nghiệp hiện đại, xã hội hóa cao đã rèn luyện cho GCCN tính tổ chức, kỷ luật tự giác và tinh thần hợp tác.",
+      "C": "Nền đại công nghiệp cơ khí làm cho người công nhân trở nên phân tán và thiếu kỷ luật hơn.",
+      "D": "Tính tổ chức, kỷ luật chỉ tồn tại ở giai cấp nông dân sản xuất cá thể ở nông thôn."
+    },
+    "answer": "B",
+    "explanation": "Lao động bằng phương thức công nghiệp với máy móc và tính chất xã hội hóa cao đã rèn luyện GCCN có phẩm chất đặc biệt về tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp."
+  },
+  {
+    "id": "c2_93",
+    "chapter": 2,
+    "question": "Nhận định nào thể hiện đúng bản chất mối quan hệ giữa Đảng Cộng sản với giai cấp công nhân và toàn thể dân tộc?",
+    "options": {
+      "A": "Đảng Cộng sản tách rời giai cấp công nhân và chỉ bảo vệ lợi ích của riêng một bộ phận nhỏ.",
+      "B": "Đảng Cộng sản và giai cấp công nhân hoàn toàn đồng nhất nhau về mặt số lượng thành viên.",
+      "C": "Đảng Cộng sản là đội tiên phong, bộ tham mưu chiến đấu mang bản chất GCCN, đại biểu trung thành cho lợi ích của GCCN, dân tộc và xã hội.",
+      "D": "Đảng Cộng sản chỉ đóng vai trò tư vấn kinh tế, không giữ vai trò lãnh đạo cuộc cách mạng."
+    },
+    "answer": "C",
+    "explanation": "Đảng Cộng sản mang bản chất giai cấp công nhân, là đội tiên phong, bộ tham mưu chiến đấu của giai cấp và đại biểu trung thành cho lợi ích của giai cấp công nhân, của dân tộc và xã hội."
+  },
+  {
+    "id": "c2_94",
+    "chapter": 2,
+    "question": "Trong bối cảnh toàn cầu hóa mang đậm tính chất tư bản chủ nghĩa hiện nay, tác động nào đang thúc đẩy cuộc đấu tranh của giai cấp công nhân trên phạm vi thế giới?",
+    "options": {
+      "A": "Sự xóa bỏ hoàn toàn tình trạng bất công và phân hóa giàu nghèo giữa các quốc gia.",
+      "B": "Sự chấm dứt hoàn toàn tình trạng bóc lột giá trị thặng dư trong các tập đoàn đa quốc gia.",
+      "C": "Sự suy giảm nhu cầu về dân sinh, dân chủ và tiến bộ xã hội của nhân dân lao động.",
+      "D": "Những bất công, bất bình đẳng xã hội và mâu thuẫn lợi ích công nhân - tư sản ngày càng sâu sắc thúc đẩy đấu tranh lập trật tự công bằng, bình đẳng."
+    },
+    "answer": "D",
+    "explanation": "Toàn cầu hóa mang đậm tính chất TBCN với những bất công và bất bình đẳng xã hội làm sâu sắc thêm mâu thuẫn lợi ích, thúc đẩy cuộc đấu tranh chống bóc lột giá trị thặng dư và lập trật tự xã hội công bằng, bình đẳng."
+  },
+  {
+    "id": "c2_95",
+    "chapter": 2,
+    "question": "Việc giải quyết việc làm, giảm tối đa công nhân thiếu việc làm và thực hiện tốt các chế độ bảo hiểm (BHXH, BHYT, BHTN) thể hiện bản chất nào của chế độ XHCN ở Việt Nam?",
+    "options": {
+      "A": "Bản chất ưu việt chăm lo đời sống vật chất, tinh thần và bảo vệ quyền lợi chính đáng của người lao động — chủ thể phát triển đất nước.",
+      "B": "Sự quay trở lại cơ chế bao cấp bình quân không gắn với hiệu quả lao động sản xuất.",
+      "C": "Biện pháp tạm thời chỉ áp dụng cho công nhân khu vực kinh tế nhà nước khi có khủng hoảng.",
+      "D": "Sự can thiệp hành chính làm triệt tiêu động lực cạnh tranh của các doanh nghiệp."
+    },
+    "answer": "A",
+    "explanation": "Các chính sách việc làm, tiền lương, BHXH, BHYT, BHTN, bảo hộ lao động thể hiện sự chăm lo toàn diện đời sống vật chất, tinh thần và bảo vệ quyền lợi chính đáng cho giai cấp công nhân Việt Nam."
+  },
+  {
+    "id": "c2_96",
+    "chapter": 2,
+    "question": "Trên mặt trận tư tưởng - lý luận ở Việt Nam hiện nay, giai cấp công nhân cần thực hiện nhiệm vụ quan trọng nào để giữ vững định hướng XHCN?",
+    "options": {
+      "A": "Tránh tham gia vào các cuộc tranh luận tư tưởng để chỉ tập trung tăng ca sản xuất.",
+      "B": "Đấu tranh bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, chống quan điểm sai trái và xuyên tạc của thế lực thù địch.",
+      "C": "Chấp nhận đa nguyên tư tưởng nhằm dung hòa hệ tư tưởng vô sản với hệ tư tưởng tư sản.",
+      "D": "Chỉ bảo vệ truyền thống văn hóa cũ mà không cần đấu tranh bảo vệ nền tảng tư tưởng của Đảng."
+    },
+    "answer": "B",
+    "explanation": "Về văn hóa tư tưởng, GCCN Việt Nam tham gia đấu tranh trên lĩnh vực tư tưởng lý luận để bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh, chống quan điểm sai trái, kiên định mục tiêu độc lập dân tộc và CNXH."
+  },
+  {
+    "id": "c2_97",
+    "chapter": 2,
+    "question": "Vì sao việc ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống và 'tự diễn biến', 'tự chuyển hóa' lại gắn mật thiết với SMLS của GCCN Việt Nam?",
+    "options": {
+      "A": "Vì hiện tượng này chỉ xảy ra ở các nước tư bản phát triển chứ không xuất hiện ở trong nước.",
+      "B": "Vì đây là nhiệm vụ riêng của cơ quan tòa án, không liên quan đến cán bộ đảng viên trong GCCN.",
+      "C": "Vì nó trực tiếp bảo vệ sự trong sạch, vững mạnh và bản chất giai cấp công nhân của Đảng — nhân tố quyết định thắng lợi của SMLS.",
+      "D": "Vì nó giúp giảm thiểu chi phí sản xuất trực tiếp trong các nhà máy công nghiệp nhẹ."
+    },
+    "answer": "C",
+    "explanation": "Ngăn chặn suy thoái, 'tự diễn biến', 'tự chuyển hóa' trong nội bộ giúp Đảng thực sự trong sạch, vững mạnh, giữ vững bản chất GCCN và năng lực lãnh đạo thực hiện SMLS."
+  },
+  {
+    "id": "c2_98",
+    "chapter": 2,
+    "question": "Mối quan hệ giữa tăng trưởng kinh tế với tiến bộ và công bằng xã hội trong sứ mệnh kinh tế của GCCN Việt Nam hiện nay được hiểu đúng là gì?",
+    "options": {
+      "A": "Tăng trưởng kinh tế phải đạt mức cao nhất trước, sau đó mới bắt đầu quan tâm đến công bằng xã hội.",
+      "B": "Hy sinh hoàn toàn tăng trưởng kinh tế để thực hiện phân phối bình quân ngay lập tức.",
+      "C": "Tăng trưởng kinh tế và công bằng xã hội là hai mục tiêu đối lập không thể kết hợp cùng lúc.",
+      "D": "Đảm bảo tăng trưởng kinh tế đi đôi với thực hiện tiến bộ, công bằng xã hội và hài hòa lợi ích cá nhân - tập thể - xã hội."
+    },
+    "answer": "D",
+    "explanation": "Về kinh tế, GCCN Việt Nam tham gia phát triển KTTT hiện đại định hướng XHCN, bảo đảm tăng trưởng kinh tế đi đôi với tiến bộ và công bằng xã hội, hài hòa lợi ích cá nhân - tập thể - xã hội."
+  },
+  {
+    "id": "c2_99",
+    "chapter": 2,
+    "question": "Sự tương đồng giữa các giá trị tiến bộ nhân loại hướng tới (lao động, sáng tạo, công bằng, dân chủ, bình đẳng, tự do) với mục tiêu của giai cấp công nhân chứng minh điều gì?",
+    "options": {
+      "A": "Tính khoa học, nhân văn và sức sống định hướng lâu dài của lý tưởng xã hội chủ nghĩa và sứ mệnh lịch sử giai cấp công nhân.",
+      "B": "Chủ nghĩa tư bản đã hoàn thành triệt để mọi giá trị công bằng và bình đẳng cho toàn nhân loại.",
+      "C": "Giai cấp công nhân không cần tiến hành đấu tranh ý thức hệ trên lĩnh vực văn hóa - tư tưởng.",
+      "D": "Các giá trị của chủ nghĩa xã hội chỉ phù hợp với bối cảnh thế kỷ XIX, không còn phù hợp ngày nay."
+    },
+    "answer": "A",
+    "explanation": "Các giá trị nhân loại thừa nhận và phấn đấu thực hiện đều tương đồng với lý tưởng, mục tiêu của GCCN, khẳng định bản chất khoa học, nhân văn và vai trò định hướng của CNXH."
+  },
+  {
+    "id": "c2_100",
+    "chapter": 2,
+    "question": "Cách tiếp cận đúng nhất khi đánh giá giai cấp công nhân Việt Nam hiện nay trong cơ cấu xã hội là gì?",
+    "options": {
+      "A": "Chỉ nhìn nhận những hạn chế còn tồn tại mà phủ nhận vai trò lãnh đạo của giai cấp công nhân.",
+      "B": "Coi giai cấp công nhân Việt Nam đã hoàn toàn phát triển hoàn thiện không cần tiếp tục đào tạo, tri thức hóa.",
+      "C": "Khẳng định sự phát triển nhanh về số lượng, chất lượng, đa dạng cơ cấu và vai trò đi đầu CNH-HĐH, đồng thời đẩy mạnh tri thức hóa và chăm lo toàn diện.",
+      "D": "Đồng nhất giai cấp công nhân Việt Nam hiện nay hoàn toàn giống hệt giai cấp công nhân thời kỳ thuộc địa đầu thế kỷ XX."
+    },
+    "answer": "C",
+    "explanation": "Đánh giá khách quan, toàn diện: GCCN Việt Nam đã tăng nhanh về số lượng, chất lượng, đa dạng cơ cấu, đi đầu CNH-HĐH, song cần tiếp tục đẩy mạnh tri thức hóa, phát triển công nhân trẻ và chăm lo toàn diện."
+  }
+]

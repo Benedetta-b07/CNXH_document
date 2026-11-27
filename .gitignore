@@ -1,0 +1,7 @@
+# Secrets & local AI config
+.env
+data/config.js
+
+# Python cache
+__pycache__/
+*.pyc

@@ -1,0 +1,272 @@
+/* ==========================================================================
+   Stylesheet bổ trợ & fallback offline cho Web Ôn tập CNXHKH
+   ========================================================================== */
+
+:root {
+  --accent: #4f46e5;
+  --accent-soft: #eef2ff;
+  --highlight-bg: #fef08a;
+  --highlight-text: #713f12;
+  --border-light: #e2e8f0;
+  --border-dark: #1e293b;
+}
+
+.dark {
+  --accent: #818cf8;
+  --accent-soft: rgba(99, 102, 241, 0.16);
+  --highlight-bg: #ca8a04;
+  --highlight-text: #ffffff;
+}
+
+/* Ẩn thanh cuộn ngang cho nav tabs trên mobile */
+.nav-tabs {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.nav-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+/* Trạng thái Tab Navigation */
+.tab-btn {
+  color: #475569;
+  background-color: transparent;
+}
+.tab-btn:hover {
+  color: #0f172a;
+  background-color: #f1f5f9;
+}
+.tab-btn.active {
+  color: #4338ca;
+  background-color: #eef2ff;
+  font-weight: 600;
+}
+
+.dark .tab-btn {
+  color: #94a3b8;
+}
+.dark .tab-btn:hover {
+  color: #f8fafc;
+  background-color: #1e293b;
+}
+.dark .tab-btn.active {
+  color: #a5b4fc;
+  background-color: rgba(99, 102, 241, 0.2);
+}
+
+/* Badge số câu hay sai */
+.wrong-badge {
+  background-color: #e2e8f0;
+  color: #475569;
+}
+.dark .wrong-badge {
+  background-color: #334155;
+  color: #cbd5e1;
+}
+.wrong-badge.has-items {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+.dark .wrong-badge.has-items {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+/* Accordion mượt mà */
+.accordion-chevron {
+  transition: transform 0.2s ease;
+}
+.accordion-open > .accordion-header .accordion-chevron {
+  transform: rotate(180deg);
+}
+
+/* Nội dung lý thuyết định dạng sạch sẽ, dễ đọc tiếng Việt */
+.theory-prose {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #334155;
+}
+.dark .theory-prose {
+  color: #cbd5e1;
+}
+
+.theory-prose p {
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+}
+.theory-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.theory-prose ul {
+  margin: 0.5rem 0 0.9rem 1.25rem;
+  padding: 0;
+  list-style-type: disc;
+}
+.theory-prose li {
+  margin-bottom: 0.45rem;
+}
+
+.theory-prose strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+.dark .theory-prose strong {
+  color: #f8fafc;
+}
+
+.theory-prose em {
+  color: #475569;
+}
+.dark .theory-prose em {
+  color: #94a3b8;
+}
+
+/* Highlight từ khóa tìm kiếm */
+mark.search-highlight {
+  background-color: var(--highlight-bg);
+  color: var(--highlight-text);
+  padding: 0.05em 0.2em;
+  border-radius: 0.25rem;
+  font-weight: 600;
+}
+
+/* Fallback cơ bản khi mở hoàn toàn offline không có CDN Tailwind */
+.hidden {
+  display: none;
+}
+
+/* ==========================================================================
+   Quiz Option States & Question Navigator
+   ========================================================================== */
+
+.quiz-option {
+  border: 1.5px solid #e2e8f0;
+  background-color: #ffffff;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+}
+.quiz-option:hover:not(:disabled) {
+  border-color: #818cf8;
+  background-color: #f8fafc;
+}
+.dark .quiz-option {
+  border-color: #334155;
+  background-color: #0f172a;
+}
+.dark .quiz-option:hover:not(:disabled) {
+  border-color: #6366f1;
+  background-color: #1e293b;
+}
+
+.quiz-option.is-selected {
+  border-color: #4f46e5;
+  background-color: #eef2ff;
+}
+.dark .quiz-option.is-selected {
+  border-color: #818cf8;
+  background-color: rgba(99, 102, 241, 0.2);
+}
+
+.quiz-option.is-correct {
+  border-color: #10b981 !important;
+  background-color: #ecfdf5 !important;
+  color: #065f46;
+}
+.dark .quiz-option.is-correct {
+  border-color: #34d399 !important;
+  background-color: rgba(16, 185, 129, 0.18) !important;
+  color: #a7f3d0;
+}
+
+.quiz-option.is-wrong {
+  border-color: #ef4444 !important;
+  background-color: #fef2f2 !important;
+  color: #991b1b;
+}
+.dark .quiz-option.is-wrong {
+  border-color: #f87171 !important;
+  background-color: rgba(239, 68, 68, 0.18) !important;
+  color: #fecaca;
+}
+
+/* Ô điều hướng câu hỏi (Bảng câu hỏi) */
+.nav-cell {
+  border: 1.5px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #475569;
+  transition: all 0.15s ease;
+}
+.dark .nav-cell {
+  border-color: #334155;
+  background-color: #0f172a;
+  color: #94a3b8;
+}
+.nav-cell.is-answered {
+  border-color: #4f46e5;
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+.dark .nav-cell.is-answered {
+  border-color: #6366f1;
+  background-color: #6366f1;
+  color: #ffffff;
+}
+.nav-cell.is-correct-cell {
+  border-color: #10b981;
+  background-color: #10b981;
+  color: #ffffff;
+}
+.nav-cell.is-wrong-cell {
+  border-color: #ef4444;
+  background-color: #ef4444;
+  color: #ffffff;
+}
+.nav-cell.is-flagged {
+  border-color: #f59e0b;
+  background-color: #fef3c7;
+  color: #92400e;
+}
+.dark .nav-cell.is-flagged {
+  border-color: #f59e0b;
+  background-color: rgba(245, 158, 11, 0.25);
+  color: #fcd34d;
+}
+.nav-cell.is-answered.is-flagged {
+  border-color: #f59e0b;
+  box-shadow: inset 0 0 0 2px #f59e0b;
+}
+.nav-cell.is-current {
+  box-shadow: 0 0 0 2.5px rgba(79, 70, 229, 0.45);
+  transform: scale(1.04);
+}
+
+/* Toggle Switch nhỏ gọn */
+.toggle-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 2.5rem;
+  height: 1.35rem;
+  border-radius: 9999px;
+  background-color: #cbd5e1;
+  transition: background-color 0.2s ease;
+}
+.dark .toggle-pill {
+  background-color: #334155;
+}
+input:checked + .toggle-pill {
+  background-color: #4f46e5;
+}
+.toggle-pill::after {
+  content: "";
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  transform: translateX(0.18rem);
+  transition: transform 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+input:checked + .toggle-pill::after {
+  transform: translateX(1.3rem);
+}

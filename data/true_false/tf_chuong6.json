@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tf_c6_01",
+    "chapter": 6,
+    "statement": "Theo nghĩa rộng (quốc gia dân tộc - nation), đặc trưng quan trọng nhất của dân tộc là có chung phương thức sinh hoạt kinh tế.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì chung phương thức sinh hoạt kinh tế là cơ sở liên kết các bộ phận, các thành viên của dân tộc và tạo nên nền tảng vững chắc của quốc gia dân tộc.",
+    "keywords": ["quốc gia dân tộc", "phương thức sinh hoạt kinh tế", "đặc trưng quan trọng nhất"]
+  },
+  {
+    "id": "tf_c6_02",
+    "chapter": 6,
+    "statement": "Theo nghĩa hẹp (dân tộc - tộc người), cộng đồng về ngôn ngữ là tiêu chí quan trọng nhất và có vị trí quyết định sự tồn tại của tộc người.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì ngôn ngữ là tiêu chí cơ bản để phân biệt các tộc người, còn Ý THỨC TỰ GIÁC TỘC NGƯỜI mới là tiêu chí quan trọng nhất để phân định và quyết định sự tồn tại, phát triển của mỗi tộc người.",
+    "keywords": ["ý thức tự giác tộc người", "tiêu chí quan trọng nhất", "tộc người"]
+  },
+  {
+    "id": "tf_c6_03",
+    "chapter": 6,
+    "statement": "Trong một quốc gia đa tộc người, việc phân chia thành 'tộc người đa số' và 'tộc người thiểu số' căn cứ vào trình độ phát triển kinh tế - văn hóa.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì cách gọi tộc người đa số và tộc người thiểu số chỉ căn cứ vào SỐ LƯỢNG dân cư của mỗi cộng đồng, không căn cứ vào trình độ phát triển.",
+    "keywords": ["số lượng dân cư", "không căn cứ trình độ", "đa số và thiểu số"]
+  },
+  {
+    "id": "tf_c6_04",
+    "chapter": 6,
+    "statement": "Hai xu hướng khách quan của sự phát triển quan hệ dân tộc theo V.I.Lênin là: cộng đồng dân cư muốn tách ra lập dân tộc độc lập và các dân tộc muốn liên hiệp lại với nhau.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là hai xu hướng khách quan phổ biến, ngày nay thể hiện sinh động qua phong trào giải phóng dân tộc và các liên minh khu vực như ASEAN, EU.",
+    "keywords": ["hai xu hướng khách quan", "tách ra độc lập", "liên hiệp lại với nhau"]
+  },
+  {
+    "id": "tf_c6_05",
+    "chapter": 6,
+    "statement": "Quyền dân tộc tự quyết trong Cương lĩnh dân tộc của V.I.Lênin đồng nhất với quyền phân lập, ly khai thành quốc gia độc lập của các tộc người thiểu số.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì quyền dân tộc tự quyết không đồng nhất với quyền phân lập của các tộc người thiểu số trong quốc gia đa tộc người; cần kiên quyết chống thế lực thù địch lợi dụng chiêu bài 'tự quyết' để kích động ly khai.",
+    "keywords": ["quyền dân tộc tự quyết", "không đồng nhất ly khai", "chống kích động ly khai"]
+  },
+  {
+    "id": "tf_c6_06",
+    "chapter": 6,
+    "statement": "Liên hiệp công nhân tất cả các dân tộc vừa là nội dung chủ yếu, vừa là giải pháp quan trọng trong Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì nội dung này phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp, gắn bó chủ nghĩa yêu nước với chủ nghĩa quốc tế chân chính.",
+    "keywords": ["liên hiệp công nhân", "nội dung chủ yếu", "giải phóng dân tộc và giai cấp"]
+  },
+  {
+    "id": "tf_c6_07",
+    "chapter": 6,
+    "statement": "Ở Việt Nam, mỗi dân tộc thiểu số đều cư trú tập trung trên một vùng lãnh thổ tộc người riêng biệt, không xen kẽ với dân tộc khác.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì một trong 6 đặc điểm nổi bật của dân tộc Việt Nam là các dân tộc cư trú xen kẽ nhau, không có lãnh thổ tộc người riêng và không có dân tộc nào cư trú duy nhất trên một địa bàn.",
+    "keywords": ["cư trú xen kẽ", "không có lãnh thổ tộc người riêng", "54 dân tộc"]
+  },
+  {
+    "id": "tf_c6_08",
+    "chapter": 6,
+    "statement": "Mặc dù chỉ chiếm 14,3% dân số cả nước nhưng 53 dân tộc thiểu số ở Việt Nam cư trú chủ yếu ở các địa bàn có vị trí chiến lược quan trọng về kinh tế, an ninh, quốc phòng.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đồng bào các dân tộc thiểu số sinh sống chủ yếu ở vùng biên giới, hải đảo, vùng sâu vùng xa — những địa bàn chiến lược trọng yếu của quốc gia.",
+    "keywords": ["14,3% dân số", "địa bàn chiến lược", "biên giới, hải đảo, vùng sâu"]
+  },
+  {
+    "id": "tf_c6_09",
+    "chapter": 6,
+    "statement": "Vấn đề dân tộc và đoàn kết dân tộc là vấn đề chiến lược cơ bản, lâu dài, đồng thời cũng là vấn đề cấp bách hiện nay của cách mạng Việt Nam.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là quan điểm nhất quán của Đảng ta; công tác dân tộc là nhiệm vụ của toàn Đảng, toàn dân, toàn quân và cả hệ thống chính trị.",
+    "keywords": ["chiến lược cơ bản, lâu dài", "cấp bách hiện nay", "đoàn kết dân tộc"]
+  },
+  {
+    "id": "tf_c6_10",
+    "chapter": 6,
+    "statement": "Theo chủ nghĩa Mác - Lênin, tôn giáo là một hình thái ý thức xã hội phản ánh chính xác, khoa học các quy luật khách quan của tự nhiên và xã hội.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì chủ nghĩa Mác - Lênin chỉ rõ tôn giáo là một hình thái ý thức xã hội phản ánh HƯ ẢO hiện thực khách quan, mang thế giới quan duy tâm, biến lực lượng trần thế thành siêu trần thế.",
+    "keywords": ["phản ánh hư ảo", "thế giới quan duy tâm", "hình thái ý thức xã hội"]
+  },
+  {
+    "id": "tf_c6_11",
+    "chapter": 6,
+    "statement": "Tính chất chính trị của tôn giáo chỉ xuất hiện khi xã hội đã phân chia giai cấp và có sự đối kháng về lợi ích giai cấp.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì khi xã hội chưa có giai cấp, tôn giáo chỉ phản ánh nhận thức hồn nhiên của con người nên chưa mang tính chính trị; tính chính trị chỉ xuất hiện khi có giai cấp đối kháng.",
+    "keywords": ["tính chính trị của tôn giáo", "phân chia giai cấp", "đối kháng lợi ích"]
+  },
+  {
+    "id": "tf_c6_12",
+    "chapter": 6,
+    "statement": "Để xóa bỏ nhanh chóng tôn giáo trong thời kỳ quá độ lên CNXH, nhà nước xã hội chủ nghĩa cần dùng biện pháp hành chính cấm đoán hoạt động tôn giáo.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì đó là sai lầm chủ quan tả khuynh; nguyên tắc của chủ nghĩa Mác - Lênin và Đảng ta là tôn trọng, bảo đảm quyền tự do tín ngưỡng, không tín ngưỡng và khắc phục ảnh hưởng tiêu cực gắn với xây dựng xã hội mới.",
+    "keywords": ["tả khuynh", "tự do tín ngưỡng", "không dùng biện pháp hành chính"]
+  },
+  {
+    "id": "tf_c6_13",
+    "chapter": 6,
+    "statement": "Trong giải quyết vấn đề tôn giáo, mặt chính trị phản ánh mâu thuẫn đối kháng, còn mặt tư tưởng phản ánh mâu thuẫn không mang tính đối kháng.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì mặt chính trị phản ánh mâu thuẫn đối kháng giai cấp và thế lực lợi dụng tôn giáo chống cách mạng; mặt tư tưởng phản ánh sự khác biệt niềm tin tín ngưỡng không đối kháng.",
+    "keywords": ["mặt chính trị đối kháng", "mặt tư tưởng không đối kháng", "phân biệt hai mặt"]
+  },
+  {
+    "id": "tf_c6_14",
+    "chapter": 6,
+    "statement": "Ở Việt Nam, các tôn giáo đa dạng, đan xen, chung sống hòa bình và chưa từng xảy ra xung đột hay chiến tranh tôn giáo.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là đặc điểm nổi bật thứ hai của tôn giáo ở Việt Nam; các tôn giáo du nhập vào Việt Nam đều hòa hợp và mang dấu ấn bản sắc văn hóa Việt Nam.",
+    "keywords": ["chung sống hòa bình", "không có chiến tranh tôn giáo", "bản sắc văn hóa Việt Nam"]
+  },
+  {
+    "id": "tf_c6_15",
+    "chapter": 6,
+    "statement": "Ở Việt Nam, chỉ có các tôn giáo ngoại nhập như Công giáo, Phật giáo mới có quan hệ với nước ngoài, còn các tôn giáo nội sinh như Cao Đài, Hòa Hảo thì không.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì đặc điểm thứ năm nêu rõ: không chỉ các tôn giáo ngoại nhập mà CẢ các tôn giáo nội sinh ở Việt Nam đều có quan hệ với các tổ chức, cá nhân tôn giáo ở nước ngoài.",
+    "keywords": ["tôn giáo nội sinh", "tôn giáo ngoại nhập", "quan hệ quốc tế"]
+  },
+  {
+    "id": "tf_c6_16",
+    "chapter": 6,
+    "statement": "Nội dung cốt lõi của công tác tôn giáo ở Việt Nam là công tác vận động quần chúng nhằm động viên đồng bào nêu cao tinh thần yêu nước, bảo vệ độc lập và thống nhất đất nước.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì vận động quần chúng thông qua phát triển KT-XH, nâng cao đời sống vật chất tinh thần vùng đồng bào tôn giáo là nội dung cốt lõi của công tác tôn giáo.",
+    "keywords": ["nội dung cốt lõi", "vận động quần chúng", "tinh thần yêu nước"]
+  },
+  {
+    "id": "tf_c6_17",
+    "chapter": 6,
+    "statement": "Quan hệ dân tộc và tôn giáo ở Việt Nam hoàn toàn không chịu sự chi phối của các tín ngưỡng truyền thống như thờ cúng tổ tiên, thờ Thành hoàng làng hay thờ Vua Hùng.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì chính tín ngưỡng truyền thống ở 3 cấp độ (gia đình - làng xã - quốc gia) chi phối rất mạnh mẽ và làm nên nét đặc thù trong quan hệ dân tộc và tôn giáo ở Việt Nam.",
+    "keywords": ["tín ngưỡng truyền thống", "thờ cúng tổ tiên", "Thành hoàng làng", "Vua Hùng"]
+  },
+  {
+    "id": "tf_c6_18",
+    "chapter": 6,
+    "statement": "Trong giải quyết mối quan hệ dân tộc và tôn giáo ở Việt Nam hiện nay, phải tuân thủ nguyên tắc giải quyết vấn đề tôn giáo trên cơ sở vấn đề dân tộc, kiên quyết chống âm mưu 'tôn giáo hóa dân tộc'.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì phải đặt quan hệ dân tộc và tôn giáo trong cộng đồng quốc gia - dân tộc thống nhất theo định hướng XHCN, tuyệt đối không để lợi dụng tôn giáo đòi ly khai hay 'tôn giáo hóa dân tộc'.",
+    "keywords": ["trên cơ sở vấn đề dân tộc", "tôn giáo hóa dân tộc", "quốc gia - dân tộc thống nhất"]
+  }
+]

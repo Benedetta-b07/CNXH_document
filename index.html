@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập Chủ nghĩa xã hội khoa học</title>
+
+  <!-- Khởi tạo Dark/Light mode sớm để tránh nháy giao diện -->
+  <script>
+    (function () {
+      const saved = localStorage.getItem("cnxhkh_theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (saved === "dark" || (!saved && prefersDark)) {
+        document.documentElement.classList.add("dark");
+      }
+    })();
+  </script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (typeof tailwind !== "undefined") {
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Inter"', "system-ui", "-apple-system", '"Segoe UI"', "Roboto", "sans-serif"],
+            },
+          },
+        },
+      };
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
+  <!-- Header & Navigation -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <!-- Top bar -->
+      <div class="h-16 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-sm shrink-0 shadow-sm">
+            CN
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight truncate">
+              Ôn tập CNXHKH
+            </h1>
+            <p class="text-xs text-slate-500 dark:text-slate-400 truncate hidden sm:block">
+              Chủ nghĩa xã hội khoa học &bull; Học &amp; Luyện thi offline
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <span
+            id="header-stats-pill"
+            class="hidden md:inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300"
+          >
+            Đang nạp dữ liệu...
+          </span>
+
+          <!-- AI Settings Button -->
+          <button
+            id="ai-settings-btn"
+            type="button"
+            aria-label="Cài đặt AI"
+            title="Cài đặt AI (Gemini API Key & Model)"
+            class="inline-flex items-center justify-center gap-1.5 h-9 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition text-sm font-medium cursor-pointer"
+          >
+            <svg class="w-4 h-4 text-indigo-600 dark:text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span class="hidden sm:inline text-xs">Cài đặt AI</span>
+          </button>
+
+          <!-- Dark / Light Mode Toggle -->
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Chuyển chế độ Sáng/Tối"
+            title="Chuyển chế độ Sáng/Tối"
+            class="inline-flex items-center justify-center gap-1.5 h-9 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition text-sm font-medium cursor-pointer"
+          >
+            <!-- Sun icon (shown in dark mode) -->
+            <svg id="icon-sun" class="w-4 h-4 hidden dark:block text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364 6.364l-1.414-1.414M7.05 7.05L5.636 5.636m12.728 0l-1.414 1.414M7.05 16.95l-1.414 1.414M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <!-- Moon icon (shown in light mode) -->
+            <svg id="icon-moon" class="w-4 h-4 block dark:hidden text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z" />
+            </svg>
+            <span class="hidden sm:inline text-xs" id="theme-toggle-label">Tối</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 4-Tab Navigation Bar -->
+      <nav aria-label="Điều hướng chính" class="nav-tabs flex items-center gap-1 overflow-x-auto pb-2.5 -mx-1 px-1">
+        <button
+          type="button"
+          data-tab="theory"
+          class="tab-btn active inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-medium whitespace-nowrap transition cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          <span>Tổng ôn kiến thức</span>
+        </button>
+
+        <button
+          type="button"
+          data-tab="chapter-quiz"
+          class="tab-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-medium whitespace-nowrap transition cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+          </svg>
+          <span>Trắc nghiệm theo chương</span>
+        </button>
+
+        <button
+          type="button"
+          data-tab="mock-exam"
+          class="tab-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-medium whitespace-nowrap transition cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Thi thử cả môn</span>
+        </button>
+
+        <button
+          type="button"
+          data-tab="wrong-review"
+          class="tab-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-medium whitespace-nowrap transition cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
+          </svg>
+          <span>Ôn câu hay sai</span>
+          <span
+            id="wrong-count-badge"
+            class="wrong-badge inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-xs font-semibold"
+          >
+            0
+          </span>
+        </button>
+
+        <button
+          type="button"
+          data-tab="true-false"
+          class="tab-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-sm font-medium whitespace-nowrap transition cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+          </svg>
+          <span>Đúng/Sai tự luận</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+    <!-- TAB 1: TỔNG ÔN KIẾN THỨC -->
+    <section id="panel-theory" class="tab-panel" role="tabpanel">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Tổng ôn kiến thức</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+            Tra cứu nhanh lý thuyết theo từng chương, mục lớn và tìm kiếm từ khóa tức thì.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="btn-expand-all"
+            type="button"
+            class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition cursor-pointer"
+          >
+            Mở tất cả
+          </button>
+          <button
+            id="btn-collapse-all"
+            type="button"
+            class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition cursor-pointer"
+          >
+            Thu gọn tất cả
+          </button>
+        </div>
+      </div>
+
+      <!-- Search bar -->
+      <div class="sticky top-[116px] z-30 mb-6 bg-slate-50/95 dark:bg-slate-950/95 py-2 backdrop-blur-sm">
+        <div class="relative">
+          <svg
+            class="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+          <input
+            id="theory-search"
+            type="search"
+            autocomplete="off"
+            placeholder="Tìm kiếm từ khóa trong toàn bộ 7 chương (vd: giai cấp công nhân, Lênin, dân chủ, gia đình...)"
+            class="w-full pl-11 pr-24 py-3 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm sm:text-base placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500 shadow-sm transition"
+          />
+          <button
+            id="theory-search-clear"
+            type="button"
+            class="hidden absolute right-3 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer"
+          >
+            Xóa
+          </button>
+        </div>
+        <div id="theory-search-meta" class="mt-2 text-xs text-slate-500 dark:text-slate-400 hidden"></div>
+      </div>
+
+      <!-- Accordion Container -->
+      <div id="theory-accordion" class="space-y-3.5"></div>
+    </section>
+
+    <!-- TAB 2: TRẮC NGHIỆM THEO CHƯƠNG -->
+    <section id="panel-chapter-quiz" class="tab-panel hidden" role="tabpanel">
+      <div id="chapter-quiz-root"></div>
+    </section>
+
+    <!-- TAB 3: THI THỬ CẢ MÔN -->
+    <section id="panel-mock-exam" class="tab-panel hidden" role="tabpanel">
+      <div id="mock-exam-root"></div>
+    </section>
+
+    <!-- TAB 4: ÔN CÂU HAY SAI -->
+    <section id="panel-wrong-review" class="tab-panel hidden" role="tabpanel">
+      <div id="wrong-review-root"></div>
+    </section>
+
+    <!-- TAB 5: ĐÚNG/SAI TỰ LUẬN -->
+    <section id="panel-true-false" class="tab-panel hidden" role="tabpanel">
+      <div id="true-false-root"></div>
+    </section>
+  </main>
+
+  <!-- Modal Cài đặt AI -->
+  <div
+    id="ai-settings-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-xs p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="ai-modal-title"
+  >
+    <div class="w-full max-w-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl overflow-hidden">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-slate-200 dark:border-slate-800">
+        <h3 id="ai-modal-title" class="text-base font-bold flex items-center gap-2">
+          <svg class="w-5 h-5 text-indigo-600 dark:text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span>Cài đặt AI (Gemini)</span>
+        </h3>
+        <button
+          id="ai-modal-close"
+          type="button"
+          aria-label="Đóng"
+          class="w-8 h-8 rounded-lg flex items-center justify-center text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+        >
+          &times;
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4">
+        <!-- Trạng thái nguồn Key -->
+        <div id="ai-key-source-note" class="text-xs rounded-xl px-3.5 py-2.5 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"></div>
+
+        <!-- Ô nhập Gemini API Key -->
+        <div>
+          <label for="ai-api-key-input" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">
+            Gemini API Key (dự phòng trong localStorage)
+          </label>
+          <div class="relative">
+            <input
+              id="ai-api-key-input"
+              type="password"
+              autocomplete="off"
+              placeholder="AIzaSy..."
+              class="w-full px-3.5 py-2.5 pr-16 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500"
+            />
+            <button
+              id="ai-key-toggle-vis"
+              type="button"
+              class="absolute right-2.5 top-1/2 -translate-y-1/2 px-2 py-1 rounded-lg text-xs font-medium text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 cursor-pointer"
+            >
+              Hiện
+            </button>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1.5">
+            Ưu tiên dùng <code>APP_CONFIG.GEMINI_API_KEY</code> (trong <code>data/config.js</code>) nếu hợp lệ; nếu chưa cấu hình sẽ dùng key lưu tại đây.
+          </p>
+        </div>
+
+        <!-- Dropdown chọn Model -->
+        <div>
+          <label for="ai-model-select" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">
+            Chọn mô hình AI
+          </label>
+          <select
+            id="ai-model-select"
+            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500 cursor-pointer"
+          >
+            <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (nhanh, miễn phí)</option>
+            <option value="gemini-4-hydrogen">gemini-4-hydrogen (chấm sâu hơn) 🔒</option>
+          </select>
+          <div
+            id="ai-model-lock-alert"
+            class="hidden mt-2.5 rounded-xl px-3.5 py-2.5 bg-rose-50 dark:bg-rose-500/15 border border-rose-200 dark:border-rose-500/30 text-xs sm:text-sm font-semibold text-rose-700 dark:text-rose-300"
+          ></div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-2 px-5 py-3.5 bg-slate-50 dark:bg-slate-950/60 border-t border-slate-200 dark:border-slate-800">
+        <button
+          id="ai-settings-clear"
+          type="button"
+          class="px-3.5 py-2 rounded-xl text-xs font-medium text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-500/10 transition cursor-pointer"
+        >
+          Xóa key lưu tạm
+        </button>
+        <button
+          id="ai-settings-save"
+          type="button"
+          class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition cursor-pointer"
+        >
+          Lưu cài đặt
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-5 text-center text-xs text-slate-500 dark:text-slate-400">
+    <div class="max-w-5xl mx-auto px-4">
+      Web ôn tập Chủ nghĩa xã hội khoa học &bull; Chạy hoàn toàn offline từ tệp HTML cục bộ
+    </div>
+  </footer>
+
+  <!-- Offline Data Scripts -->
+  <script src="data/config.js"></script>
+  <script src="data/theory.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="data/true_false.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

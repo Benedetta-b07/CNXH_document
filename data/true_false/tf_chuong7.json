@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tf_c7_01",
+    "chapter": 7,
+    "statement": "Cơ sở hình thành gia đình là hai mối quan hệ cơ bản: quan hệ hôn nhân (vợ và chồng) và quan hệ huyết thống (cha mẹ và con cái...).",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì hôn nhân là cơ sở nền tảng, cơ sở pháp lý của gia đình; huyết thống là yếu tố tự nhiên gắn kết mạnh mẽ nhất; từ đó nảy sinh quan hệ nuôi dưỡng.",
+    "keywords": ["quan hệ hôn nhân", "quan hệ huyết thống", "quan hệ nuôi dưỡng"]
+  },
+  {
+    "id": "tf_c7_02",
+    "chapter": 7,
+    "statement": "Trong xã hội hiện đại, hoạt động chăm sóc và nuôi dưỡng của các tổ chức xã hội có thể thay thế hoàn toàn sự chăm sóc, nuôi dưỡng của gia đình.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì trong xã hội hiện đại, hoạt động nuôi dưỡng, chăm sóc của gia đình được xã hội quan tâm chia sẻ nhưng KHÔNG thể thay thế hoàn toàn sự chăm sóc, nuôi dưỡng của gia đình.",
+    "keywords": ["quan hệ nuôi dưỡng", "không thể thay thế hoàn toàn", "xã hội chia sẻ"]
+  },
+  {
+    "id": "tf_c7_03",
+    "chapter": 7,
+    "statement": "Chức năng tái sản xuất ra con người là chức năng đặc thù của gia đình mà không một cộng đồng nào khác có thể thay thế được.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì chức năng này vừa đáp ứng nhu cầu tự nhiên, duy trì nòi giống gia đình vừa cung cấp sức lao động, quyết định mật độ dân cư và sự trường tồn của xã hội.",
+    "keywords": ["tái sản xuất ra con người", "chức năng đặc thù", "không thể thay thế"]
+  },
+  {
+    "id": "tf_c7_04",
+    "chapter": 7,
+    "statement": "Giáo dục gia đình ngày nay có thể tách rời khỏi giáo dục xã hội vì mỗi cá nhân chỉ cần hoàn thiện nhân cách bên trong gia đình.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì giáo dục gia đình phải gắn liền với giáo dục xã hội (giáo dục gia đình làm nền tảng cho giáo dục xã hội); cần tránh coi trọng giáo dục gia đình mà hạ thấp giáo dục xã hội hoặc ngược lại.",
+    "keywords": ["giáo dục gia đình", "giáo dục xã hội", "gắn liền làm nền tảng"]
+  },
+  {
+    "id": "tf_c7_05",
+    "chapter": 7,
+    "statement": "Điểm đặc thù trong chức năng kinh tế của gia đình là gia đình là đơn vị duy nhất tham gia vào quá trình sản xuất và tái sản xuất ra sức lao động cho xã hội.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì ngoài sản xuất TLSX, tư liệu tiêu dùng và tổ chức tiêu dùng, gia đình là đơn vị duy nhất sản xuất và tái sản xuất ra sức lao động cho xã hội.",
+    "keywords": ["chức năng kinh tế", "đơn vị duy nhất", "tái sản xuất sức lao động"]
+  },
+  {
+    "id": "tf_c7_06",
+    "chapter": 7,
+    "statement": "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình là chức năng thường xuyên, có ý nghĩa quyết định đến sự ổn định và phát triển của xã hội.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì gia đình là chỗ dựa tình cảm, tinh thần cho mỗi cá nhân; khi quan hệ tình cảm gia đình rạn nứt, quan hệ tình cảm trong xã hội cũng có nguy cơ bị phá vỡ.",
+    "keywords": ["chức năng thường xuyên", "tâm sinh lý, tình cảm", "ổn định xã hội"]
+  },
+  {
+    "id": "tf_c7_07",
+    "chapter": 7,
+    "statement": "Cốt lõi của cơ sở kinh tế - xã hội để xây dựng gia đình trong thời kỳ quá độ lên CNXH là củng cố vững chắc chế độ sở hữu tư nhân về tư liệu sản xuất.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì cốt lõi của cơ sở KT-XH là từng bước hình thành, củng cố chế độ sở hữu xã hội chủ nghĩa về TLSX thay thế chế độ tư hữu — qua đó xóa bỏ nguồn gốc sự thống trị của đàn ông và giải phóng phụ nữ.",
+    "keywords": ["sở hữu XHCN về TLSX", "xóa bỏ chế độ tư hữu", "giải phóng phụ nữ"]
+  },
+  {
+    "id": "tf_c7_08",
+    "chapter": 7,
+    "statement": "Chế độ hôn nhân tự nguyện bác bỏ hoàn toàn việc cha mẹ quan tâm, hướng dẫn và giúp đỡ con cái trong việc kết hôn.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì hôn nhân tự nguyện không chấp nhận sự áp đặt của cha mẹ, nhưng KHÔNG bác bỏ việc cha mẹ quan tâm, hướng dẫn giúp đỡ con cái có nhận thức đúng và trách nhiệm khi kết hôn.",
+    "keywords": ["hôn nhân tự nguyện", "không áp đặt", "cha mẹ hướng dẫn"]
+  },
+  {
+    "id": "tf_c7_09",
+    "chapter": 7,
+    "statement": "Chế độ hôn nhân tiến bộ thừa nhận quyền tự do ly hôn khi tình yêu không còn nhưng không khuyến khích việc ly hôn.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì ly hôn để lại nhiều hậu quả cho xã hội, vợ chồng và đặc biệt là con cái; nên cần ngăn chặn các trường hợp ly hôn nông nổi, ích kỷ hoặc vụ lợi.",
+    "keywords": ["tự do ly hôn", "không khuyến khích ly hôn", "hậu quả cho con cái"]
+  },
+  {
+    "id": "tf_c7_10",
+    "chapter": 7,
+    "statement": "Chế độ hôn nhân một vợ một chồng chỉ mới xuất hiện lần đầu tiên trong thời kỳ quá độ lên chủ nghĩa xã hội ở thế kỷ XX.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì hôn nhân một vợ một chồng đã xuất hiện từ rất sớm trong lịch sử xã hội loài người, khi có sự thắng lợi của chế độ tư hữu đối với chế độ công hữu nguyên thủy.",
+    "keywords": ["hôn nhân một vợ một chồng", "xuất hiện từ sớm", "chế độ tư hữu"]
+  },
+  {
+    "id": "tf_c7_11",
+    "chapter": 7,
+    "statement": "Thực hiện thủ tục pháp lý trong hôn nhân không ngăn cản quyền tự do kết hôn và ly hôn chính đáng, mà là cơ sở để thực hiện những quyền đó một cách đầy đủ nhất.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì khi kết hôn là đưa quan hệ riêng bước vào quan hệ xã hội nên cần sự thừa nhận pháp lý nhằm thể hiện trách nhiệm, bảo vệ hạnh phúc gia đình và ngăn chặn hành vi lợi dụng tự do kết hôn, ly hôn.",
+    "keywords": ["đảm bảo về pháp lý", "quan hệ xã hội", "bảo vệ hạnh phúc gia đình"]
+  },
+  {
+    "id": "tf_c7_12",
+    "chapter": 7,
+    "statement": "Gia đình Việt Nam hiện nay có xu hướng mở rộng quy mô lớn với 3 đến 4 thế hệ cùng chung sống là mô hình phổ biến nhất.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì quy mô gia đình Việt Nam hiện nay có xu hướng thu nhỏ lại; mô hình phổ biến nhất ở cả đô thị và nông thôn là gia đình đơn (gia đình hạt nhân) gồm 2 thế hệ: cha mẹ và con cái.",
+    "keywords": ["thu nhỏ quy mô", "gia đình hạt nhân", "hai thế hệ"]
+  },
+  {
+    "id": "tf_c7_13",
+    "chapter": 7,
+    "statement": "Trong gia đình Việt Nam hiện nay, chức năng tái sản xuất ra con người biến đổi theo hướng giảm mức sinh, giảm số con mong muốn và giảm nhu cầu nhất thiết phải có con trai.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì khác với gia đình truyền thống (phải có con, càng đông càng tốt, nhất thiết có con trai), gia đình hiện đại đề cao yếu tố tâm lý, tình cảm, kinh tế và bình đẳng giới.",
+    "keywords": ["giảm mức sinh", "giảm số con", "giảm nhu cầu có con trai"]
+  },
+  {
+    "id": "tf_c7_14",
+    "chapter": 7,
+    "statement": "Kinh tế gia đình ở Việt Nam hiện nay rất dễ dàng chuyển sang sản xuất hàng hóa chuyên sâu toàn cầu vì hầu hết các hộ đều có quy mô lớn và nguồn nhân lực dồi dào.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì kinh tế gia đình Việt Nam gặp rất nhiều khó khăn, trở ngại khi chuyển sang sản xuất hàng hóa chuyên sâu do phần lớn có quy mô nhỏ, lao động ít và tự sản xuất là chính.",
+    "keywords": ["quy mô nhỏ", "lao động ít", "khó khăn hội nhập"]
+  },
+  {
+    "id": "tf_c7_15",
+    "chapter": 7,
+    "statement": "Nhu cầu thỏa mãn tâm lý - tình cảm trong gia đình Việt Nam hiện nay tăng lên do gia đình có xu hướng chuyển đổi từ chủ yếu là đơn vị kinh tế sang chủ yếu là đơn vị tình cảm.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì trong xã hội hiện đại, độ bền vững của gia đình chịu sự chi phối mạnh mẽ bởi sự hòa hợp tình cảm và bảo đảm hạnh phúc cá nhân chính đáng của từng thành viên.",
+    "keywords": ["đơn vị kinh tế", "đơn vị tình cảm", "hòa hợp tình cảm"]
+  },
+  {
+    "id": "tf_c7_16",
+    "chapter": 7,
+    "statement": "Trong gia đình Việt Nam hiện nay vẫn chỉ tồn tại duy nhất một mô hình là người đàn ông (người chồng) làm chủ gia đình.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì hiện nay ngoài mô hình người chồng làm chủ gia đình còn tồn tại ít nhất hai mô hình khác: người vợ làm chủ gia đình và cả hai vợ chồng cùng làm chủ gia đình.",
+    "keywords": ["ba mô hình làm chủ", "vợ làm chủ", "cả hai vợ chồng cùng làm chủ"]
+  },
+  {
+    "id": "tf_c7_17",
+    "chapter": 7,
+    "statement": "Thách thức lớn nhất trong sự biến đổi quan hệ gia đình Việt Nam hiện nay là mâu thuẫn giữa các thế hệ do khác biệt tuổi tác, quan niệm sống; gia đình càng nhiều thế hệ mâu thuẫn càng lớn.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì người già thường hướng về giá trị truyền thống trong khi người trẻ hướng tới giá trị hiện đại; đồng thời người cao tuổi trong gia đình thu nhỏ còn đối mặt sự cô đơn, thiếu tình cảm.",
+    "keywords": ["mâu thuẫn giữa các thế hệ", "thách thức lớn nhất", "truyền thống và hiện đại"]
+  },
+  {
+    "id": "tf_c7_18",
+    "chapter": 7,
+    "statement": "Trong phong trào xây dựng gia đình văn hóa ở Việt Nam hiện nay, cần phấn đấu đạt tỷ lệ danh hiệu càng cao càng tốt kể cả chạy theo thành tích hình thức.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì phương hướng thứ tư nhấn mạnh phải nâng cao chất lượng thực chất phong trào xây dựng gia đình văn hóa và đặc biệt tránh xu hướng chạy theo thành tích, phản ánh không thực chất.",
+    "keywords": ["gia đình văn hóa", "tránh chạy theo thành tích", "chất lượng thực chất"]
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tf_c2_01",
+    "chapter": 2,
+    "statement": "Trong quan hệ sản xuất tư bản chủ nghĩa, giai cấp công nhân được gọi là những người lao động tự do vì họ tự do sở hữu các tư liệu sản xuất chủ yếu.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì họ không sở hữu tư liệu sản xuất chủ yếu của xã hội; 'tự do' ở đây mang nghĩa là tự do bán sức lao động của mình cho nhà tư bản để kiếm sống và bị bóc lột giá trị thặng dư.",
+    "keywords": ["không sở hữu TLSX", "tự do bán sức lao động", "bóc lột giá trị thặng dư"]
+  },
+  {
+    "id": "tf_c2_02",
+    "chapter": 2,
+    "statement": "Giai cấp công nhân là sản phẩm của bản thân nền đại công nghiệp và là đại biểu cho lực lượng sản xuất tiên tiến, phương thức sản xuất tiên tiến.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì giai cấp công nhân lao động bằng phương thức công nghiệp với máy móc hiện đại, xã hội hóa cao, là chủ thể sản xuất vật chất hiện đại quyết định sự tồn tại và phát triển của xã hội hiện đại.",
+    "keywords": ["nền đại công nghiệp", "lực lượng sản xuất tiên tiến", "phương thức sản xuất tiên tiến"]
+  },
+  {
+    "id": "tf_c2_03",
+    "chapter": 2,
+    "statement": "Ở các nước xã hội chủ nghĩa, giai cấp công nhân vẫn là những người không có tư liệu sản xuất và phải làm thuê cho nhà nước.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì ở các nước xã hội chủ nghĩa, giai cấp công nhân cùng nhân dân lao động làm chủ những tư liệu sản xuất chủ yếu và cùng nhau hợp tác lao động vì lợi ích chung của toàn xã hội.",
+    "keywords": ["nước xã hội chủ nghĩa", "làm chủ TLSX chủ yếu", "hợp tác lao động"]
+  },
+  {
+    "id": "tf_c2_04",
+    "chapter": 2,
+    "statement": "Sứ mệnh lịch sử của giai cấp công nhân không phải là thay thế chế độ sở hữu tư nhân này bằng chế độ sở hữu tư nhân khác mà là xóa bỏ triệt để chế độ tư hữu tư bản chủ nghĩa.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đối tượng xóa bỏ là sở hữu tư nhân tư bản chủ nghĩa — nguồn gốc sinh ra áp bức, bóc lột, bất công — để xây dựng xã hội mới dựa trên chế độ công hữu TLSX chủ yếu.",
+    "keywords": ["xóa bỏ triệt để chế độ tư hữu", "sở hữu tư nhân TBCN", "chế độ công hữu"]
+  },
+  {
+    "id": "tf_c2_05",
+    "chapter": 2,
+    "statement": "Thực hiện sứ mệnh lịch sử của giai cấp công nhân là sự nghiệp cách mạng chỉ mang lại lợi ích riêng cho giai cấp công nhân.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì đây là cuộc cách mạng của đại đa số mưu lợi ích cho tuyệt đại đa số nhân dân lao động, với mục tiêu cao nhất là giải phóng con người.",
+    "keywords": ["cách mạng của đại đa số", "lợi ích tuyệt đại đa số", "giải phóng con người"]
+  },
+  {
+    "id": "tf_c2_06",
+    "chapter": 2,
+    "statement": "Địa vị kinh tế và địa vị chính trị - xã hội của giai cấp công nhân là hai điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì địa vị kinh tế (chủ thể sản xuất vật chất hiện đại) và địa vị chính trị - xã hội (tính tổ chức, kỷ luật tự giác, đoàn kết, cách mạng triệt để) là hai điều kiện khách quan quy định SMLS của GCCN.",
+    "keywords": ["điều kiện khách quan", "địa vị kinh tế", "địa vị chính trị - xã hội"]
+  },
+  {
+    "id": "tf_c2_07",
+    "chapter": 2,
+    "statement": "Đảng Cộng sản là nhân tố chủ quan quan trọng nhất để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì Đảng Cộng sản là đội tiên phong, bộ tham mưu chiến đấu mang bản chất GCCN, đại biểu trung thành cho lợi ích của giai cấp công nhân, dân tộc và xã hội.",
+    "keywords": ["Đảng Cộng sản", "nhân tố chủ quan quan trọng nhất", "đội tiên phong"]
+  },
+  {
+    "id": "tf_c2_08",
+    "chapter": 2,
+    "statement": "Trong điều kiện chủ quan thực hiện sứ mệnh lịch sử, giai cấp công nhân chỉ cần tăng nhanh số lượng mà không cần quan tâm đến chất lượng chính trị và trình độ công nghệ.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì sự phát triển về số lượng phải gắn liền với chất lượng, đặc biệt là chất lượng (trưởng thành ý thức chính trị, giác ngộ chủ nghĩa Mác - Lênin và năng lực làm chủ khoa học, công nghệ hiện đại).",
+    "keywords": ["số lượng và chất lượng", "ý thức chính trị", "làm chủ KH-CN"]
+  },
+  {
+    "id": "tf_c2_09",
+    "chapter": 2,
+    "statement": "Ngày nay, do xu hướng trí tuệ hóa và cách mạng công nghiệp 4.0, giai cấp công nhân ở các nước tư bản chủ nghĩa không còn bị giai cấp tư sản bóc lột giá trị thặng dư nữa.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì ở các nước TBCN, chế độ sở hữu tư nhân TBCN vẫn tồn tại nên công nhân hiện nay vẫn bị giai cấp tư sản bóc lột giá trị thặng dư; xung đột lợi ích cơ bản giữa hai giai cấp vẫn là nguyên nhân sâu xa của đấu tranh giai cấp.",
+    "keywords": ["trí tuệ hóa", "bóc lột giá trị thặng dư", "sở hữu tư nhân TBCN"]
+  },
+  {
+    "id": "tf_c2_10",
+    "chapter": 2,
+    "statement": "Công nhân hiện đại có xu hướng trí tuệ hóa gắn với kinh tế tri thức và sản xuất công nghiệp mở rộng thành 'chuỗi giá trị toàn cầu'.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì đây là những biến đổi nổi bật của giai cấp công nhân hiện nay: xu hướng trí tuệ hóa trở thành nguồn vốn xã hội quan trọng nhất và tính xã hội hóa lao động mở rộng thành chuỗi giá trị toàn cầu.",
+    "keywords": ["trí tuệ hóa", "kinh tế tri thức", "chuỗi giá trị toàn cầu"]
+  },
+  {
+    "id": "tf_c2_11",
+    "chapter": 2,
+    "statement": "Trên lĩnh vực văn hóa, tư tưởng hiện nay, thực hiện sứ mệnh lịch sử của giai cấp công nhân trên thế giới trước hết là cuộc đấu tranh ý thức hệ giữa chủ nghĩa xã hội với chủ nghĩa tư bản.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì cuộc đấu tranh ý thức hệ này đang diễn ra phức tạp và quyết liệt, đòi hỏi bảo vệ nền tảng tư tưởng của Đảng Cộng sản, củng cố niềm tin khoa học và các giá trị lao động, công bằng, dân chủ, bình đẳng, tự do.",
+    "keywords": ["đấu tranh ý thức hệ", "CNXH và CNTB", "văn hóa - tư tưởng"]
+  },
+  {
+    "id": "tf_c2_12",
+    "chapter": 2,
+    "statement": "Giai cấp công nhân Việt Nam ra đời sau giai cấp tư sản Việt Nam và phát triển rất nhanh chóng ngay từ đầu thế kỷ XX.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì giai cấp công nhân Việt Nam ra đời TRƯỚC giai cấp tư sản vào đầu thế kỷ XX (gắn với khai thác thuộc địa Pháp) và phát triển chậm vì sinh ra ở nước thuộc địa, nửa phong kiến.",
+    "keywords": ["ra đời trước giai cấp tư sản", "khai thác thuộc địa", "phát triển chậm"]
+  },
+  {
+    "id": "tf_c2_13",
+    "chapter": 2,
+    "statement": "Ở Việt Nam hiện nay, giai cấp công nhân có mặt trong mọi thành phần kinh tế nhưng đội ngũ công nhân trong khu vực kinh tế nhà nước là tiêu biểu, đóng vai trò nòng cốt, chủ đạo.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì sau hơn 30 năm đổi mới, GCCN Việt Nam đa dạng cơ cấu nghề nghiệp ở mọi thành phần kinh tế, trong đó công nhân khu vực kinh tế nhà nước là tiêu biểu, giữ vai trò nòng cốt, chủ đạo.",
+    "keywords": ["mọi thành phần kinh tế", "kinh tế nhà nước", "nòng cốt, chủ đạo"]
+  },
+  {
+    "id": "tf_c2_14",
+    "chapter": 2,
+    "statement": "Vấn đề nổi bật nhất về kinh tế đối với việc thực hiện sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay là đi đầu trong sự nghiệp đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì về kinh tế, GCCN là nguồn nhân lực chủ yếu phát triển KTTT định hướng XHCN, đi đầu trong CNH, HĐH đất nước và thực hiện khối liên minh công - nông - trí thức.",
+    "keywords": ["đi đầu CNH, HĐH", "vấn đề nổi bật nhất", "nội dung kinh tế"]
+  },
+  {
+    "id": "tf_c2_15",
+    "chapter": 2,
+    "statement": "Nội dung cốt lõi về văn hóa - tư tưởng trong sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay chỉ là nâng cao tay nghề kỹ thuật mà không liên quan đến đấu tranh bảo vệ nền tảng tư tưởng của Đảng.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì cốt lõi về văn hóa - tư tưởng là xây dựng nền văn hóa tiên tiến đậm đà bản sắc dân tộc, xây dựng con người mới XHCN và tham gia đấu tranh bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh.",
+    "keywords": ["văn hóa tiên tiến", "con người mới XHCN", "chủ nghĩa Mác - Lênin", "tư tưởng Hồ Chí Minh"]
+  },
+  {
+    "id": "tf_c2_16",
+    "chapter": 2,
+    "statement": "Hội nghị Trung ương 6 khóa X đã ban hành nghị quyết chuyên đề về tiếp tục xây dựng giai cấp công nhân Việt Nam thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước.",
+    "isTrue": true,
+    "modelAnswer": "Đúng. Vì Hội nghị TW 6 khóa X nhấn mạnh xây dựng GCCN lớn mạnh, có bản lĩnh chính trị vững vàng, ngày càng được tri thức hóa, làm chủ KH-CN hiện đại và có tác phong công nghiệp, kỷ luật cao.",
+    "keywords": ["Hội nghị TW 6 khóa X", "tri thức hóa", "công nghiệp hóa, hiện đại hóa"]
+  },
+  {
+    "id": "tf_c2_17",
+    "chapter": 2,
+    "statement": "Theo Đại hội X, tổ chức công đoàn và nghiệp đoàn chỉ cần xây dựng ở các doanh nghiệp nhà nước, không cần phát triển ở các thành phần kinh tế khác.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì Đại hội X xác định phải xây dựng tổ chức, phát triển đoàn viên công đoàn, nghiệp đoàn đều khắp ở các cơ sở sản xuất kinh doanh thuộc TẤT CẢ các thành phần kinh tế.",
+    "keywords": ["Đại hội X", "công đoàn", "đều khắp", "các thành phần kinh tế"]
+  },
+  {
+    "id": "tf_c2_18",
+    "chapter": 2,
+    "statement": "Xây dựng giai cấp công nhân Việt Nam lớn mạnh chỉ là trách nhiệm riêng của tổ chức Công đoàn và bản thân người công nhân.",
+    "isTrue": false,
+    "modelAnswer": "Sai. Vì theo giải pháp thứ năm, xây dựng giai cấp công nhân lớn mạnh là trách nhiệm của cả hệ thống chính trị, của toàn xã hội, sự nỗ lực của bản thân mỗi công nhân và sự đóng góp tích cực của người sử dụng lao động.",
+    "keywords": ["cả hệ thống chính trị", "toàn xã hội", "người sử dụng lao động"]
+  }
+]
