@@ -1302,6 +1302,136 @@ const QUESTION_BANK = [
     "explanation": "Về mặt lý luận, nghiên cứu học tập CNXHKH góp phần định hướng chính trị - xã hội cho hoạt động thực tiễn của Đảng Cộng sản, Nhà nước XHCN và nhân dân trong cách mạng XHCN, xây dựng và bảo vệ Tổ quốc XHCN."
   },
   {
+    "id": "c1_101",
+    "chapter": 1,
+    "question": "Theo giáo trình, nhà khoa học tự nhiên nào đầu thế kỷ XIX là tác giả của 'Học thuyết Tiến hóa'?",
+    "options": {
+      "A": "Charles Robert Darwin.",
+      "B": "Matthias Jakob Schleiden.",
+      "C": "Mikhail Vasilyevich Lomonosov.",
+      "D": "Adam Smith."
+    },
+    "answer": "A",
+    "explanation": "Giáo trình nêu 3 phát minh khoa học tự nhiên đầu thế kỷ XIX: Học thuyết Tiến hóa của Charles Robert Darwin, Định luật Bảo toàn và chuyển hóa năng lượng của M.V.Lomonosov và Học thuyết tế bào của M.J.Schleiden."
+  },
+  {
+    "id": "c1_102",
+    "chapter": 1,
+    "question": "Hai đại biểu tiêu biểu của Triết học cổ điển Đức (tiền đề tư tưởng lý luận của CNXHKH) và niên đại sống của họ được ghi trong giáo trình là gì?",
+    "options": {
+      "A": "A.Smith (1723 - 1790) và D.Ricardo (1772 - 1823).",
+      "B": "Ph.Hêghen (1770 - 1831) và L.Phoiơbắc (1804 - 1872).",
+      "C": "Xanh Ximông (1760 - 1825) và S.Phuriê (1772 - 1837).",
+      "D": "S.Phuriê (1772 - 1837) và R.O-oen (1771 - 1858)."
+    },
+    "answer": "B",
+    "explanation": "Mục 1.1.2 ghi rõ tiền đề Triết học cổ điển Đức gồm Ph.Hêghen (1770 - 1831) và L.Phoiơbắc (1804 - 1872)."
+  },
+  {
+    "id": "c1_103",
+    "chapter": 1,
+    "question": "Trong ba đại biểu của chủ nghĩa xã hội không tưởng phê phán đầu thế kỷ XIX, nhà tư tưởng nào sống trong giai đoạn 1771 - 1858?",
+    "options": {
+      "A": "Xanh Ximông.",
+      "B": "S.Phuriê.",
+      "C": "R.O-oen.",
+      "D": "D.Ricardo."
+    },
+    "answer": "C",
+    "explanation": "Theo giáo trình, ba đại biểu chủ nghĩa xã hội không tưởng phê phán là Xanh Ximông (1760 - 1825), S.Phuriê (1772 - 1837) và R.O-oen (1771 - 1858)."
+  },
+  {
+    "id": "c1_104",
+    "chapter": 1,
+    "question": "Tác phẩm 'Góp phần phê phán triết học pháp quyền của Hêghen - Lời nói đầu (1844)' được C.Mác viết trong khoảng thời gian nào?",
+    "options": {
+      "A": "Từ năm 1831 đến năm 1834.",
+      "B": "Từ năm 1836 đến năm 1848.",
+      "C": "Từ năm 1848 đến năm 1852.",
+      "D": "Từ cuối năm 1843 đến tháng 4 năm 1844."
+    },
+    "answer": "D",
+    "explanation": "Giáo trình nêu: Với C.Mác, từ cuối năm 1843 đến 4/1844, thông qua tác phẩm 'Góp phần phê phán triết học pháp quyền của Hêghen - Lời nói đầu (1844)' đã thể hiện rõ sự chuyển biến lập trường triết học và chính trị."
+  },
+  {
+    "id": "c1_105",
+    "chapter": 1,
+    "question": "Hai tác phẩm 'Tình cảnh nước Anh' và 'Lược khảo khoa kinh tế - chính trị' thể hiện sự chuyển biến lập trường của Ph.Ăngghen bắt đầu từ năm nào?",
+    "options": {
+      "A": "Từ năm 1843.",
+      "B": "Từ năm 1848.",
+      "C": "Từ năm 1864.",
+      "D": "Từ năm 1867."
+    },
+    "answer": "A",
+    "explanation": "Giáo trình ghi: Đối với Ph.Ăngghen, từ năm 1843 với tác phẩm 'Tình cảnh nước Anh' và 'Lược khảo khoa kinh tế - chính trị' đã thể hiện rõ sự chuyển biến từ duy tâm sang duy vật, từ dân chủ cách mạng sang cộng sản chủ nghĩa."
+  },
+  {
+    "id": "c1_106",
+    "chapter": 1,
+    "question": "Thời kỳ thứ hai C.Mác và Ph.Ăngghen tiếp tục phát triển toàn diện Chủ nghĩa xã hội khoa học (trên cơ sở tổng kết kinh nghiệm Công xã Pari) kéo dài trong mốc thời gian nào?",
+    "options": {
+      "A": "Từ năm 1843 đến năm 1848.",
+      "B": "Từ sau Công xã Pari (1871) đến năm 1895.",
+      "C": "Từ năm 1848 đến năm 1871.",
+      "D": "Từ năm 1895 đến năm 1917."
+    },
+    "answer": "B",
+    "explanation": "Mục 2.1 chia giai đoạn phát triển của C.Mác và Ph.Ăngghen thành 2 thời kỳ: từ 1848 đến Công xã Pari (1871) và thời kỳ sau Công xã Pari đến năm 1895."
+  },
+  {
+    "id": "c1_107",
+    "chapter": 1,
+    "question": "Giai đoạn J.Xtalin trực tiếp vận dụng và phát triển Chủ nghĩa xã hội khoa học sau khi V.I.Lênin qua đời kéo dài trong khoảng thời gian nào?",
+    "options": {
+      "A": "Từ năm 1917 đến năm 1924.",
+      "B": "Từ năm 1939 đến năm 1945.",
+      "C": "Từ năm 1924 đến năm 1953.",
+      "D": "Từ năm 1953 đến năm 1960."
+    },
+    "answer": "C",
+    "explanation": "Mục 2.3 nêu rõ: Từ năm 1924 đến năm 1953, J.Xtalin trực tiếp vận dụng và phát triển chủ nghĩa xã hội khoa học và là người ảnh hưởng lớn nhất đối với Quốc tế III cho đến năm 1943."
+  },
+  {
+    "id": "c1_108",
+    "chapter": 1,
+    "question": "Theo mục 2.3 của giáo trình, vào năm 1943 nhân vật nào giữ cương vị Chủ tịch Quốc tế III?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "Ph.Ăngghen.",
+      "C": "J.Xtalin.",
+      "D": "G.Đi-mi-Trốp."
+    },
+    "answer": "D",
+    "explanation": "Giáo trình ghi rõ: J.Xtalin kế tục là người lãnh đạo cao nhất của Đảng và ảnh hưởng lớn nhất với Quốc tế III cho đến năm 1943, khi G.Đi-mi-Trốp là Chủ tịch Quốc tế III."
+  },
+  {
+    "id": "c1_109",
+    "chapter": 1,
+    "question": "Theo Đại hội XVI (năm 2002) của Đảng Cộng sản Trung Quốc, công cuộc cải cách mở cửa ở Trung Quốc chính thức bắt đầu từ hội nghị và mốc thời gian nào?",
+    "options": {
+      "A": "Hội nghị Trung ương 3 khóa XI vào cuối năm 1978.",
+      "B": "Đại hội lần thứ I thành lập Đảng ngày 1 tháng 7 năm 1921.",
+      "C": "Đại hội lần thứ XVI của Đảng Cộng sản Trung Quốc năm 2002.",
+      "D": "Đại hội lần thứ XIX của Đảng Cộng sản Trung Quốc năm 2017."
+    },
+    "answer": "A",
+    "explanation": "Văn kiện Đại hội XVI (2002) của ĐCSTQ nêu rõ công cuộc cải cách mở cửa và phát triển kinh tế thị trường XHCN bắt đầu từ Hội nghị Trung ương 3 khóa XI cuối năm 1978."
+  },
+  {
+    "id": "c1_110",
+    "chapter": 1,
+    "question": "Chủ đề 'Quyết thắng xây dựng toàn diện xã hội khá giả, giành thắng lợi vĩ đại chủ nghĩa xã hội đặc sắc Trung Quốc thời đại mới' thuộc văn kiện Đại hội nào của Đảng Cộng sản Trung Quốc?",
+    "options": {
+      "A": "Đại hội XVI (năm 2002).",
+      "B": "Đại hội XVII (năm 2007).",
+      "C": "Đại hội XIX (năm 2017).",
+      "D": "Hội nghị Trung ương 3 khóa XI (năm 1978)."
+    },
+    "answer": "C",
+    "explanation": "Mục 2.3 nêu rõ: Đại hội XIX (2017) của ĐCSTQ có chủ đề 'Quyết thắng xây dựng toàn diện xã hội khá giả, giành thắng lợi vĩ đại chủ nghĩa xã hội đặc sắc Trung Quốc thời đại mới', hướng tới mục tiêu năm 2050."
+  },
+  {
     "id": "c2_01",
     "chapter": 2,
     "question": "Các nhà kinh điển của chủ nghĩa Mác - Lênin xác định giai cấp công nhân trên hai phương diện cơ bản nào?",
@@ -2600,6 +2730,136 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "Đánh giá khách quan, toàn diện: GCCN Việt Nam đã tăng nhanh về số lượng, chất lượng, đa dạng cơ cấu, đi đầu CNH-HĐH, song cần tiếp tục đẩy mạnh tri thức hóa, phát triển công nhân trẻ và chăm lo toàn diện."
+  },
+  {
+    "id": "c2_101",
+    "chapter": 2,
+    "question": "Theo mục 3.1, giai cấp công nhân Việt Nam ra đời vào mốc thời gian nào và gắn liền với sự kiện lịch sử nào?",
+    "options": {
+      "A": "Giữa thế kỷ XIX, gắn với cuộc cách mạng công nghiệp cơ khí tự phát trong nước.",
+      "B": "Đầu thế kỷ XX, gắn với chính sách khai thác thuộc địa của thực dân Pháp ở Việt Nam.",
+      "C": "Sau năm 1945, gắn với thắng lợi của Cách mạng Tháng Tám lập ra nước Việt Nam mới.",
+      "D": "Từ năm 1986, gắn với đường lối đổi mới và mở cửa thu hút vốn đầu tư nước ngoài."
+    },
+    "answer": "B",
+    "explanation": "Mục 3.1 nêu rõ: Giai cấp công nhân Việt Nam ra đời trước giai cấp tư sản vào đầu thế kỷ XX, gắn liền với chính sách khai thác thuộc địa của thực dân Pháp ở Việt Nam."
+  },
+  {
+    "id": "c2_102",
+    "chapter": 2,
+    "question": "Hai nhà kinh điển nào đã sử dụng nhiều thuật ngữ như 'giai cấp vô sản hiện đại', 'giai cấp công nhân đại công nghiệp' để xác định GCCN trên hai phương diện KT-XH và CT-XH?",
+    "options": {
+      "A": "C.Mác và Ph.Ăngghen.",
+      "B": "Ph.Hêghen và L.Phoiơbắc.",
+      "C": "A.Smith và D.Ricardo.",
+      "D": "Xanh Ximông và S.Phuriê."
+    },
+    "answer": "A",
+    "explanation": "Mục 1.2 nêu rõ: C.Mác và Ph.Ăngghen đã sử dụng nhiều thuật ngữ khác nhau để chỉ giai cấp công nhân và xác định trên hai phương diện cơ bản là kinh tế - xã hội và chính trị - xã hội."
+  },
+  {
+    "id": "c2_103",
+    "chapter": 2,
+    "question": "Giáo trình so sánh sự biến đổi của giai cấp công nhân hiện nay với giai cấp công nhân truyền thống ở mốc thế kỷ nào?",
+    "options": {
+      "A": "Thế kỷ XVII.",
+      "B": "Thế kỷ XVIII.",
+      "C": "Thế kỷ XIX.",
+      "D": "Thế kỷ XXI."
+    },
+    "answer": "C",
+    "explanation": "Mục 2.1 nêu: So với giai cấp công nhân truyền thống ở thế kỷ XIX thì giai cấp công nhân hiện nay vừa có những điểm tương đồng vừa có những điểm khác biệt, biến đổi mới."
+  },
+  {
+    "id": "c2_104",
+    "chapter": 2,
+    "question": "Cuộc cách mạng công nghiệp thế hệ mới nào được nhắc tới trong mục 2.1 cùng với toàn cầu hóa làm công nhân hiện đại tăng nhanh về số lượng và thay đổi lớn về cơ cấu?",
+    "options": {
+      "A": "Cách mạng công nghiệp lần thứ nhất (1.0).",
+      "B": "Cách mạng công nghiệp lần thứ hai (2.0).",
+      "C": "Cách mạng công nghiệp lần thứ ba (3.0).",
+      "D": "Cách mạng công nghiệp thế hệ mới (4.0)."
+    },
+    "answer": "D",
+    "explanation": "Mục 2.1 ghi rõ: Trong bối cảnh mới của toàn cầu hóa, hội nhập quốc tế và cách mạng công nghiệp thế hệ mới (4.0), công nhân hiện đại tăng nhanh về số lượng, thay đổi lớn về cơ cấu."
+  },
+  {
+    "id": "c2_105",
+    "chapter": 2,
+    "question": "Những biến đổi lớn của giai cấp công nhân Việt Nam (tăng nhanh số lượng, đa dạng cơ cấu nghề nghiệp, công nhân tri thức làm chủ đạo) được tổng kết qua mốc thời gian nào?",
+    "options": {
+      "A": "Trong hơn 30 năm đổi mới vừa qua.",
+      "B": "Trong giai đoạn 10 năm đầu khai thác thuộc địa của thực dân Pháp.",
+      "C": "Trong giai đoạn 5 năm ngay sau Cách mạng Tháng Tám.",
+      "D": "Trong giai đoạn trước khi Đảng Cộng sản Việt Nam ra đời."
+    },
+    "answer": "A",
+    "explanation": "Mục 3.1 nêu rõ: Trong hơn 30 năm đổi mới vừa qua, đặc điểm của giai cấp công nhân Việt Nam đã có những biến đổi rõ nét về số lượng, chất lượng, cơ cấu nghề nghiệp và đội ngũ công nhân tri thức."
+  },
+  {
+    "id": "c2_106",
+    "chapter": 2,
+    "question": "Hai đạo luật nào được nhắc đích danh trong văn kiện Đại hội X của Đảng về thực hiện tốt chính sách, pháp luật đối với công nhân và người lao động?",
+    "options": {
+      "A": "Luật Đất đai và Luật Thương mại.",
+      "B": "Luật Lao động và Luật Công đoàn.",
+      "C": "Luật Hôn nhân và Gia đình và Luật Tín ngưỡng.",
+      "D": "Luật Doanh nghiệp và Luật Đầu tư quốc tế."
+    },
+    "answer": "B",
+    "explanation": "Văn kiện Đại hội X được trích dẫn ở mục 3.3.1 nêu rõ: 'Thực hiện tốt chính sách và pháp luật đối với công nhân và lao động, như Luật Lao động, Luật Công đoàn, chính sách tiền lương, bảo hiểm...'."
+  },
+  {
+    "id": "c2_107",
+    "chapter": 2,
+    "question": "Tên gọi chính xác của Nghị quyết do Hội nghị lần thứ sáu Ban Chấp hành Trung ương khóa X ban hành về giai cấp công nhân là gì?",
+    "options": {
+      "A": "Chiến lược phát triển kinh tế tư nhân và doanh nhân Việt Nam thời kỳ hội nhập.",
+      "B": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội.",
+      "C": "Tiếp tục xây dựng giai cấp công nhân Việt Nam thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước.",
+      "D": "Đổi mới căn bản và toàn diện giáo dục đào tạo phục vụ công nghiệp hóa."
+    },
+    "answer": "C",
+    "explanation": "Mục 3.3.1 ghi rõ: Hội nghị lần thứ sáu Ban Chấp hành Trung ương khóa X đề ra nghị quyết về 'Tiếp tục xây dựng giai cấp công nhân Việt Nam thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước'."
+  },
+  {
+    "id": "c2_108",
+    "chapter": 2,
+    "question": "Luận điểm 'Coi trọng giữ vững bản chất giai cấp công nhân và các nguyên tắc sinh hoạt của Đảng' được trích dẫn từ văn kiện Đại hội nào của Đảng ta?",
+    "options": {
+      "A": "Đại hội đại biểu toàn quốc lần thứ VI.",
+      "B": "Đại hội đại biểu toàn quốc lần thứ VII.",
+      "C": "Đại hội đại biểu toàn quốc lần thứ X.",
+      "D": "Đại hội đại biểu toàn quốc lần thứ XII."
+    },
+    "answer": "D",
+    "explanation": "Mục 3.3.1 nêu rõ: Đại hội đại biểu toàn quốc lần thứ XII khẳng định 'Coi trọng giữ vững bản chất giai cấp công nhân và các nguyên tắc sinh hoạt của Đảng'."
+  },
+  {
+    "id": "c2_109",
+    "chapter": 2,
+    "question": "Theo mục 2.2.2, mục tiêu lâu dài giành chính quyền về tay giai cấp công nhân và nhân dân lao động ở các nước tư bản chủ nghĩa hiện nay được nêu rõ trong văn kiện nào?",
+    "options": {
+      "A": "Trong Cương lĩnh chính trị của các Đảng Cộng sản trong các nước tư bản chủ nghĩa.",
+      "B": "Trong Hiến chương thương mại tự do của các tập đoàn đa quốc gia.",
+      "C": "Trong nghị quyết cải cách hành chính của các nghị viện tư sản đương thời.",
+      "D": "Trong hiệp ước bảo hộ lao động của các chủ doanh nghiệp tư nhân."
+    },
+    "answer": "A",
+    "explanation": "Mục 2.2.2 ghi: Ở các nước TBCN, mục tiêu trực tiếp là chống bất công, bất bình đẳng; mục tiêu lâu dài là giành chính quyền về tay GCCN và nhân dân lao động, được nêu rõ trong Cương lĩnh chính trị của các Đảng Cộng sản ở các nước TBCN."
+  },
+  {
+    "id": "c2_110",
+    "chapter": 2,
+    "question": "Trong nội dung văn hóa - tư tưởng của sứ mệnh lịch sử GCCN Việt Nam hiện nay (mục 3.2), GCCN tham gia đấu tranh tư tưởng lý luận để bảo vệ sự trong sáng của hai hệ thống tư tưởng nào?",
+    "options": {
+      "A": "Triết học cổ điển Đức và Kinh tế chính trị học cổ điển Anh.",
+      "B": "Chủ nghĩa xã hội không tưởng Pháp và chủ nghĩa nhân văn Phục hưng.",
+      "C": "Chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh.",
+      "D": "Chủ nghĩa dân tộc cổ điển và học thuyết kinh tế thị trường tự do."
+    },
+    "answer": "C",
+    "explanation": "Mục 3.2 nêu rõ: Tham gia vào cuộc đấu tranh trên lĩnh vực tư tưởng lý luận để bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh, kiên định độc lập dân tộc và CNXH."
   },
   {
     "id": "c3_01",
@@ -3902,6 +4162,136 @@ const QUESTION_BANK = [
     "explanation": "Xã hội thời kỳ quá độ tất yếu có sự đan xen giữa tàn dư kinh tế, đạo đức, tinh thần của xã hội cũ với yếu tố mới XHCN; nhận thức đúng bản chất này giúp kiên trì cải tạo cái cũ và vun đắp cái mới."
   },
   {
+    "id": "c3_101",
+    "chapter": 3,
+    "question": "Ai là tác giả câu nói được trích dẫn ở mục 1.1: 'Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội này sang xã hội kia... nhà nước của thời kỳ ấy không thể là cái gì khác hơn là nền chuyên chính cách mạng của giai cấp vô sản'?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "V.I.Lênin.",
+      "C": "Hồ Chí Minh.",
+      "D": "J.Xtalin."
+    },
+    "answer": "A",
+    "explanation": "Mục 1.1 trích dẫn trực tiếp C.Mác khẳng định giữa xã hội TBCN và xã hội CSCN là một thời kỳ cải biến cách mạng, thích ứng với nó là thời kỳ quá độ chính trị và nhà nước chuyên chính cách mạng của giai cấp vô sản."
+  },
+  {
+    "id": "c3_102",
+    "chapter": 3,
+    "question": "Câu nói 'Về lý luận, không thể nghi ngờ gì được rằng giữa chủ nghĩa tư bản và chủ nghĩa cộng sản, có một thời kỳ quá độ nhất định' là của nhà kinh điển nào?",
+    "options": {
+      "A": "Ph.Ăngghen.",
+      "B": "V.I.Lênin.",
+      "C": "C.Mác.",
+      "D": "G.Đi-mi-Trốp."
+    },
+    "answer": "B",
+    "explanation": "Mục 1.1 trích dẫn V.I.Lênin: 'Về lý luận, không thể nghi ngờ gì được rằng giữa chủ nghĩa tư bản và chủ nghĩa cộng sản, có một thời kỳ quá độ nhất định'."
+  },
+  {
+    "id": "c3_103",
+    "chapter": 3,
+    "question": "Theo mục 1.3, luận điểm 'bắc những chiếc cầu nhỏ vững chắc' xuyên qua CNTB nhà nước và 'Dùng cả hai tay mà lấy những cái tốt của nước ngoài' là của tác giả nào?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "Ph.Ăngghen.",
+      "C": "V.I.Lênin.",
+      "D": "Hồ Chí Minh."
+    },
+    "answer": "C",
+    "explanation": "Mục 1.3 (đặc trưng thứ ba) trích dẫn V.I.Lênin chỉ ra đối với nước chưa qua CNTB đi lên CNXH phải 'bắc những chiếc cầu nhỏ vững chắc' xuyên qua CNTB nhà nước và 'Dùng cả hai tay mà lấy những cái tốt của nước ngoài'."
+  },
+  {
+    "id": "c3_104",
+    "chapter": 3,
+    "question": "Trong đặc trưng thứ sáu của chủ nghĩa xã hội (mục 1.3), nguyên tắc 'Các dân tộc hoàn toàn bình đẳng; các dân tộc được quyền tự quyết; liên hiệp công nhân tất cả các dân tộc lại' được trích từ văn kiện nào?",
+    "options": {
+      "A": "Tuyên ngôn của Đảng Cộng sản (1848).",
+      "B": "Bộ Tư bản tập I (1867).",
+      "C": "Cương lĩnh xây dựng đất nước năm 1991.",
+      "D": "Cương lĩnh về vấn đề dân tộc trong chủ nghĩa xã hội của V.I.Lênin."
+    },
+    "answer": "D",
+    "explanation": "Mục 1.3 nêu rõ: V.I.Lênin trong Cương lĩnh về vấn đề dân tộc trong chủ nghĩa xã hội đã chỉ ra ba nội dung có tính nguyên tắc trên."
+  },
+  {
+    "id": "c3_105",
+    "chapter": 3,
+    "question": "Trong mục 2.2 (lĩnh vực kinh tế của thời kỳ quá độ), nhà kinh điển nào đã đặt câu hỏi 'Vậy thì danh từ quá độ có ý nghĩa là gì? Vận dụng vào kinh tế...' và chỉ ra 5 thành phần kinh tế ở nước Nga?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "C.Mác.",
+      "C": "Ph.Ăngghen.",
+      "D": "J.Xtalin."
+    },
+    "answer": "A",
+    "explanation": "Mục 2.2 trích dẫn V.I.Lênin lý giải ý nghĩa danh từ 'quá độ' trong kinh tế (có những mảnh của cả CNTB lẫn CNXH) và nêu 5 thành phần kinh tế tương ứng với nước Nga."
+  },
+  {
+    "id": "c3_106",
+    "chapter": 3,
+    "question": "Mốc thời gian Đại hội IV của Đảng Cộng sản Việt Nam — thời điểm nhận thức của Đảng về CNXH mới dừng ở mức độ định hướng — diễn ra vào năm nào?",
+    "options": {
+      "A": "Năm 1975.",
+      "B": "Năm 1976.",
+      "C": "Năm 1986.",
+      "D": "Năm 1991."
+    },
+    "answer": "B",
+    "explanation": "Mục 3.2.1 ghi rõ: Đại hội IV (1976), nhận thức của Đảng ta về chủ nghĩa xã hội và con đường phát triển của cách mạng nước ta mới dừng ở mức độ định hướng."
+  },
+  {
+    "id": "c3_107",
+    "chapter": 3,
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội đầu tiên của Đảng ta (xác định 6 đặc trưng và 7 phương hướng) được thông qua tại Đại hội và năm nào?",
+    "options": {
+      "A": "Đại hội IV (năm 1976).",
+      "B": "Đại hội VI (năm 1986).",
+      "C": "Đại hội VII (năm 1991).",
+      "D": "Đại hội XI (năm 2011)."
+    },
+    "answer": "C",
+    "explanation": "Mục 3.2.1 và 3.2.2 nêu rõ: Tại Đại hội VII, Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (1991) đã xác định mô hình CNXH với 6 đặc trưng và 7 phương hướng cơ bản."
+  },
+  {
+    "id": "c3_108",
+    "chapter": 3,
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) được thông qua tại kỳ Đại hội nào của Đảng Cộng sản Việt Nam?",
+    "options": {
+      "A": "Đại hội VII.",
+      "B": "Đại hội IX.",
+      "C": "Đại hội X.",
+      "D": "Đại hội XI."
+    },
+    "answer": "D",
+    "explanation": "Mục 3.2.1 nêu rõ: Đại hội XI, trên cơ sở tổng kết 25 năm đổi mới, đã thông qua Cương lĩnh bổ sung, phát triển năm 2011 với 8 đặc trưng và 8 phương hướng."
+  },
+  {
+    "id": "c3_109",
+    "chapter": 3,
+    "question": "Đại hội XII của Đảng Cộng sản Việt Nam (tổng kết 30 năm đổi mới, đề ra 12 nhiệm vụ cơ bản và 9 mối quan hệ lớn) diễn ra vào năm nào?",
+    "options": {
+      "A": "Năm 2016.",
+      "B": "Năm 2011.",
+      "C": "Năm 2015.",
+      "D": "Năm 2021."
+    },
+    "answer": "A",
+    "explanation": "Mục 3.2.2 ghi rõ: Tổng kết 30 năm đổi mới, Đại hội XII của Đảng Cộng sản Việt Nam (2016) xác định mục tiêu đến giữa thế kỷ XXI, 12 nhiệm vụ cơ bản và 9 mối quan hệ lớn."
+  },
+  {
+    "id": "c3_110",
+    "chapter": 3,
+    "question": "Trong mục 3.2.2, Đại hội XII của Đảng (2016) xác định mục tiêu 'sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại' gắn với mốc tầm nhìn nào?",
+    "options": {
+      "A": "Đến năm 2020.",
+      "B": "Từ nay đến giữa thế kỷ XXI.",
+      "C": "Đến cuối thế kỷ XX.",
+      "D": "Đến cuối thế kỷ XXII."
+    },
+    "answer": "B",
+    "explanation": "Mục 3.2.2 ghi rõ: Đại hội XII (2016) đã xác định mục tiêu từ nay đến giữa thế kỷ XXI toàn Đảng, toàn dân ra sức đẩy mạnh đổi mới, phấn đấu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại."
+  },
+  {
     "id": "c4_01",
     "chapter": 4,
     "question": "Thuật ngữ 'dân chủ' (demokratos) ra đời vào thời gian nào và mang nghĩa gốc ban đầu là gì?",
@@ -5200,6 +5590,136 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "Giải pháp thứ tư khẳng định đấu tranh phòng, chống tham nhũng, lãng phí và thực hành tiết kiệm là nhiệm vụ cấp bách, lâu dài, cần kết hợp hoàn thiện thể chế, chế tài nghiêm và động viên toàn Đảng, toàn dân thực hành tiết kiệm."
+  },
+  {
+    "id": "c4_101",
+    "chapter": 4,
+    "question": "Theo mục 1.1.1, thuật ngữ 'demokratos' (dân chủ) của các nhà tư tưởng Hy Lạp cổ đại ra đời vào khoảng thế kỷ nào?",
+    "options": {
+      "A": "Khoảng thế kỷ VII - VI trước Công nguyên.",
+      "B": "Khoảng thế kỷ III - II trước Công nguyên.",
+      "C": "Khoảng thế kỷ I - II sau Công nguyên.",
+      "D": "Khoảng thế kỷ V - VI sau Công nguyên."
+    },
+    "answer": "A",
+    "explanation": "Mục 1.1.1 ghi rõ: Thuật ngữ dân chủ ra đời vào khoảng thế kỷ thứ VII - VI trước Công nguyên, các nhà tư tưởng Hy Lạp cổ đại dùng cụm từ 'demokratos'."
+  },
+  {
+    "id": "c4_102",
+    "chapter": 4,
+    "question": "Nhà kinh điển nào đã gọi hình thức manh nha của dân chủ trong chế độ cộng sản nguyên thủy là 'dân chủ nguyên thủy' hay 'dân chủ quân sự'?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "Ph.Ăngghen.",
+      "C": "V.I.Lênin.",
+      "D": "Hồ Chí Minh."
+    },
+    "answer": "B",
+    "explanation": "Mục 1.1.2 nêu rõ: Trong chế độ cộng sản nguyên thủy đã xuất hiện hình thức manh nha của dân chủ mà Ph.Ăngghen gọi là 'dân chủ nguyên thủy' hay còn gọi là 'dân chủ quân sự'."
+  },
+  {
+    "id": "c4_103",
+    "chapter": 4,
+    "question": "Câu nói 'Chế độ ta là chế độ dân chủ, tức là nhân dân là người chủ, mà Chính phủ là người đầy tớ trung thành của nhân dân' là quan điểm của ai?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "Ph.Ăngghen.",
+      "C": "Chủ tịch Hồ Chí Minh.",
+      "D": "V.I.Lênin."
+    },
+    "answer": "C",
+    "explanation": "Mục 1.1.1 trích dẫn trực tiếp quan điểm của Chủ tịch Hồ Chí Minh khi coi dân chủ là một thể chế chính trị, một chế độ xã hội."
+  },
+  {
+    "id": "c4_104",
+    "chapter": 4,
+    "question": "Sự kiện lịch sử năm 1871 nào được giáo trình xác định là mốc 'phôi thai' của nền dân chủ xã hội chủ nghĩa?",
+    "options": {
+      "A": "Cách mạng dân chủ tư sản ở Tây Âu.",
+      "B": "Sự thành lập Quốc tế I.",
+      "C": "Cách mạng Tháng Mười Nga.",
+      "D": "Thực tiễn đấu tranh giai cấp ở Pháp và Công xã Pari năm 1871."
+    },
+    "answer": "D",
+    "explanation": "Mục 1.2.1 ghi rõ: Dân chủ XHCN đã được phôi thai từ thực tiễn đấu tranh giai cấp ở Pháp và Công xã Pari năm 1871, nhưng chỉ đến Cách mạng Tháng Mười Nga (1917) mới chính thức được xác lập."
+  },
+  {
+    "id": "c4_105",
+    "chapter": 4,
+    "question": "Theo mục 3.1.1, tên nước ta chính thức được đổi thành 'Cộng hòa xã hội chủ nghĩa Việt Nam' vào năm nào?",
+    "options": {
+      "A": "Năm 1976.",
+      "B": "Năm 1945.",
+      "C": "Năm 1975.",
+      "D": "Năm 1986."
+    },
+    "answer": "A",
+    "explanation": "Mục 3.1.1 ghi: Chế độ dân chủ nhân dân xác lập sau Cách mạng Tháng Tám 1945; đến năm 1976, tên nước được đổi thành Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  {
+    "id": "c4_106",
+    "chapter": 4,
+    "question": "Bài học 'cách mạng là sự nghiệp của quần chúng' và tư tưởng 'lấy dân làm gốc, xây dựng và phát huy quyền làm chủ của nhân dân lao động' được nhấn mạnh tại Đại hội nào của Đảng?",
+    "options": {
+      "A": "Đại hội IV (năm 1976).",
+      "B": "Đại hội VI (năm 1986).",
+      "C": "Đại hội VII (năm 1991).",
+      "D": "Đại hội XI (năm 2011)."
+    },
+    "answer": "B",
+    "explanation": "Mục 3.1.1 nêu rõ: Đại hội VI của Đảng (năm 1986) đề ra đường lối đổi mới toàn diện, nhấn mạnh phát huy dân chủ, quán triệt tư tưởng 'lấy dân làm gốc' và bài học 'cách mạng là sự nghiệp của quần chúng'."
+  },
+  {
+    "id": "c4_107",
+    "chapter": 4,
+    "question": "Theo mục 3.1.2, Quốc hội nước ta — cơ quan quyền lực nhà nước cao nhất do nhân dân trực tiếp bầu ra — hoạt động theo nhiệm kỳ bao nhiêu năm?",
+    "options": {
+      "A": "Nhiệm kỳ 3 năm.",
+      "B": "Nhiệm kỳ 4 năm.",
+      "C": "Nhiệm kỳ 5 năm.",
+      "D": "Nhiệm kỳ 6 năm."
+    },
+    "answer": "C",
+    "explanation": "Mục 3.1.2 ghi rõ: Nhân dân bầu ra Quốc hội; Quốc hội là cơ quan quyền lực nhà nước cao nhất hoạt động theo nhiệm kỳ 5 năm."
+  },
+  {
+    "id": "c4_108",
+    "chapter": 4,
+    "question": "Văn kiện nào của Đảng Cộng sản Việt Nam được mục 3.2.1 trích dẫn đã khái quát các nội dung cơ bản về Nhà nước pháp quyền (đề cao Hiến pháp, pháp luật, bảo đảm quyền con người, phân công phân cấp)?",
+    "options": {
+      "A": "Luật Công đoàn Việt Nam.",
+      "B": "Nghị quyết Hội nghị Trung ương 6 khóa X.",
+      "C": "Tuyên ngôn của Đảng Cộng sản.",
+      "D": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội."
+    },
+    "answer": "D",
+    "explanation": "Mục 3.2.1 ghi rõ: Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội của Đảng Cộng sản Việt Nam đã đưa ra những nội dung khái quát liên quan đến nhà nước pháp quyền."
+  },
+  {
+    "id": "c4_109",
+    "chapter": 4,
+    "question": "Sự kiện Cách mạng xã hội chủ nghĩa Tháng Mười Nga thắng lợi mở ra thời đại quá độ lên CNXH và chính thức xác lập nền dân chủ XHCN diễn ra vào năm nào?",
+    "options": {
+      "A": "Năm 1917.",
+      "B": "Năm 1871.",
+      "C": "Năm 1924.",
+      "D": "Năm 1945."
+    },
+    "answer": "A",
+    "explanation": "Mục 1.1.2 và 1.2.1 đều khẳng định: Cách mạng Tháng Mười Nga thắng lợi năm 1917 với sự ra đời của Nhà nước công - nông đầu tiên đã chính thức xác lập nền dân chủ XHCN."
+  },
+  {
+    "id": "c4_110",
+    "chapter": 4,
+    "question": "Trong Nhà nước pháp quyền XHCN Việt Nam (mục 3.2.2), toàn bộ tổ chức và hoạt động của Nhà nước phải dựa trên cơ sở văn bản pháp lý tối thượng nào?",
+    "options": {
+      "A": "Hương ước truyền thống và tập quán địa phương.",
+      "B": "Quy chế nội bộ của từng doanh nghiệp sản xuất.",
+      "C": "Hiến pháp và pháp luật (đặt ở vị trí tối thượng để điều chỉnh các quan hệ xã hội).",
+      "D": "Các văn bản chỉ đạo hành chính cá nhân của người đứng đầu địa phương."
+    },
+    "answer": "C",
+    "explanation": "Đặc điểm thứ hai của Nhà nước pháp quyền XHCN ở Việt Nam (mục 3.2.2) khẳng định: Nhà nước được tổ chức và hoạt động dựa trên cơ sở Hiến pháp và pháp luật; pháp luật đặt ở vị trí tối thượng."
   },
   {
     "id": "c5_01",
@@ -6502,6 +7022,136 @@ const QUESTION_BANK = [
     "explanation": "Đội ngũ thanh niên, sinh viên là rường cột, lực lượng xung kích; cần rèn luyện lý tưởng, đạo đức, lối sống văn hóa, ý thức pháp luật và làm chủ KH-CN hiện đại để góp sức vào CNH, HĐH và bảo vệ Tổ quốc."
   },
   {
+    "id": "c5_101",
+    "chapter": 5,
+    "question": "Hai nhà kinh điển nào đã khái quát lý luận về liên minh công - nông thành vấn đề mang tính nguyên tắc và gọi giai cấp nông dân là 'người bạn đồng minh tự nhiên' của giai cấp công nhân?",
+    "options": {
+      "A": "C.Mác và Ph.Ăngghen.",
+      "B": "A.Smith và D.Ricardo.",
+      "C": "Ph.Hêghen và L.Phoiơbắc.",
+      "D": "Xanh Ximông và S.Phuriê."
+    },
+    "answer": "A",
+    "explanation": "Mục 2 nêu rõ: C.Mác và Ph.Ăngghen đã khái quát lý luận liên minh công, nông và các tầng lớp lao động thành vấn đề mang tính nguyên tắc, gọi giai cấp nông dân là 'người bạn đồng minh tự nhiên' của công nhân."
+  },
+  {
+    "id": "c5_102",
+    "chapter": 5,
+    "question": "Nhà kinh điển nào đã khẳng định: 'Nguyên tắc cao nhất của chuyên chính là duy trì khối liên minh giữa giai cấp vô sản và nông dân để giai cấp vô sản có thể giữ được vai trò lãnh đạo và chính quyền nhà nước'?",
+    "options": {
+      "A": "Ph.Ăngghen.",
+      "B": "V.I.Lênin.",
+      "C": "C.Mác.",
+      "D": "J.Xtalin."
+    },
+    "answer": "B",
+    "explanation": "Mục 2 trích dẫn V.I.Lênin khẳng định liên minh công - nông là vấn đề mang tính nguyên tắc và là 'nguyên tắc cao nhất của chuyên chính'."
+  },
+  {
+    "id": "c5_103",
+    "chapter": 5,
+    "question": "Trong mục 2, ai là tác giả câu nói nổi tiếng đề cao vai trò của đội ngũ trí thức trong khối liên minh: 'Trước sự liên minh của các đại biểu khoa học, giai cấp vô sản và giới kỹ thuật, không một thế lực đen tối nào đứng vững được'?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "Ph.Ăngghen.",
+      "C": "V.I.Lênin.",
+      "D": "Hồ Chí Minh."
+    },
+    "answer": "C",
+    "explanation": "Mục 2 ghi rõ: Khẳng định vai trò của trí thức trong khối liên minh, V.I.Lênin viết 'Trước sự liên minh của các đại biểu khoa học, giai cấp vô sản và giới kỹ thuật, không một thế lực đen tối nào đứng vững được'."
+  },
+  {
+    "id": "c5_104",
+    "chapter": 5,
+    "question": "Theo mục 3.1, cả nước Việt Nam bước vào thời kỳ quá độ lên chủ nghĩa xã hội sau sự kiện lịch sử trọng đại nào?",
+    "options": {
+      "A": "Sau sự ra đời của giai cấp công nhân Việt Nam đầu thế kỷ XX.",
+      "B": "Sau Hội nghị đại biểu các Đảng Cộng sản tại Matxcơva năm 1957.",
+      "C": "Sau khi Việt Nam gia nhập liên minh khu vực ASEAN.",
+      "D": "Sau thắng lợi của cuộc cách mạng dân tộc dân chủ nhân dân, đánh đuổi thực dân đế quốc và thống nhất đất nước."
+    },
+    "answer": "D",
+    "explanation": "Mục 3.1 mở đầu: Sau thắng lợi của cuộc cách mạng dân tộc dân chủ nhân dân, đánh đuổi thực dân đế quốc và thống nhất đất nước, cả nước bước vào thời kỳ quá độ lên chủ nghĩa xã hội."
+  },
+  {
+    "id": "c5_105",
+    "chapter": 5,
+    "question": "Mốc Đại hội và năm nào đánh dấu sự chuyển mạnh của Việt Nam sang cơ chế thị trường, phát triển kinh tế nhiều thành phần định hướng XHCN — làm cơ cấu XH-GC trở nên đa dạng?",
+    "options": {
+      "A": "Đại hội VI (năm 1986).",
+      "B": "Đại hội IV (năm 1976).",
+      "C": "Đại hội VII (năm 1991).",
+      "D": "Đại hội XII (năm 2016)."
+    },
+    "answer": "A",
+    "explanation": "Mục 3.1 ghi rõ: Từ Đại hội VI (1986), dưới sự lãnh đạo của Đảng, Việt Nam chuyển mạnh sang cơ chế thị trường phát triển kinh tế nhiều thành phần định hướng XHCN, thay thế cơ cấu xã hội đơn giản trước đổi mới."
+  },
+  {
+    "id": "c5_106",
+    "chapter": 5,
+    "question": "Cuộc cách mạng công nghiệp nào được mục 3.1 và 3.2.2 nhắc đích danh là bối cảnh làm tăng mạnh vai trò đội ngũ trí thức và cần ứng dụng thành tựu vào nông nghiệp, công nghiệp, dịch vụ?",
+    "options": {
+      "A": "Cách mạng công nghiệp lần thứ nhất.",
+      "B": "Cách mạng công nghiệp lần thứ tư.",
+      "C": "Cách mạng công nghiệp lần thứ hai.",
+      "D": "Cách mạng công nghiệp lần thứ ba."
+    },
+    "answer": "B",
+    "explanation": "Mục 3.1 (về đội ngũ trí thức) và phương hướng thứ tư mục 3.2.2 đều nhấn mạnh điều kiện Cách mạng công nghiệp lần thứ tư đang phát triển mạnh mẽ và cần đẩy mạnh ứng dụng thành tựu mới của nó."
+  },
+  {
+    "id": "c5_107",
+    "chapter": 5,
+    "question": "Theo phương hướng thứ năm (mục 3.2.2), tổ chức đại diện nào của giới khoa học - công nghệ được nêu đích danh cần phối hợp chặt chẽ với Mặt trận Tổ quốc Việt Nam?",
+    "options": {
+      "A": "Viện Hàn lâm Nghệ thuật Quốc tế.",
+      "B": "Hội đồng Thương mại Thế giới.",
+      "C": "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam.",
+      "D": "Hiệp hội Nông sản Xuất khẩu châu Á."
+    },
+    "answer": "C",
+    "explanation": "Phương hướng thứ năm nêu rõ Mặt trận Tổ quốc thường xuyên phối hợp chặt chẽ với Công đoàn, Hội Nông dân, Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam, đội ngũ doanh nhân..."
+  },
+  {
+    "id": "c5_108",
+    "chapter": 5,
+    "question": "Tổ chức chính trị - xã hội nào của thanh niên được nêu đích danh ở phương hướng thứ năm cùng Hội Liên hiệp Thanh niên Việt Nam để hướng dẫn phong trào thi đua yêu nước?",
+    "options": {
+      "A": "Hội Liên hiệp Phụ nữ Việt Nam.",
+      "B": "Hội Cựu chiến binh Việt Nam.",
+      "C": "Tổng Liên đoàn Lao động Việt Nam.",
+      "D": "Đoàn Thanh niên Cộng sản Hồ Chí Minh."
+    },
+    "answer": "D",
+    "explanation": "Phương hướng thứ năm nêu: Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam cần chủ động hướng dẫn các hình thức hoạt động, phong trào thi đua yêu nước của tuổi trẻ."
+  },
+  {
+    "id": "c5_109",
+    "chapter": 5,
+    "question": "Trong chính sách đối với thế hệ trẻ ở phương hướng thứ hai (mục 3.2.2), thanh niên cần được giáo dục ý thức tôn trọng và nghiêm chỉnh chấp hành những văn bản pháp lý nền tảng nào?",
+    "options": {
+      "A": "Hiến pháp và pháp luật.",
+      "B": "Hương ước cổ truyền và lệ làng.",
+      "C": "Điều lệ riêng của các hiệp hội thương mại tư nhân.",
+      "D": "Quy ước tự phát của từng nhóm nghề nghiệp."
+    },
+    "answer": "A",
+    "explanation": "Chính sách đối với thế hệ trẻ nhấn mạnh giáo dục chính trị tư tưởng, bồi dưỡng lý tưởng cách mạng, đạo đức, lối sống lành mạnh, ý thức tôn trọng và nghiêm chỉnh chấp hành Hiến pháp và pháp luật."
+  },
+  {
+    "id": "c5_110",
+    "chapter": 5,
+    "question": "Trong chính sách xã hội tổng thể đối với giai cấp công nhân (mục 3.2.2), các chế độ bảo hiểm nào được nêu đích danh cần sửa đổi, bổ sung chính sách pháp luật để bảo vệ quyền lợi công nhân?",
+    "options": {
+      "A": "Bảo hiểm nhân thọ tư nhân và bảo hiểm tài sản doanh nghiệp.",
+      "B": "Bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp.",
+      "C": "Bảo hiểm hàng hải quốc tế và bảo hiểm nông sản xuất khẩu.",
+      "D": "Bảo hiểm tín dụng thương mại và bảo hiểm đầu tư cổ phiếu."
+    },
+    "answer": "B",
+    "explanation": "Phương hướng thứ hai (đối với GCCN) nêu rõ: sửa đổi bổ sung các chính sách, pháp luật về tiền lương, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp... để bảo vệ quyền lợi công nhân."
+  },
+  {
     "id": "c6_01",
     "chapter": 6,
     "question": "Theo nghĩa rộng (quốc gia dân tộc - nation), đặc trưng nào được xác định là quan trọng nhất, tạo nên cơ sở liên kết và nền tảng vững chắc của dân tộc?",
@@ -7802,6 +8452,136 @@ const QUESTION_BANK = [
     "explanation": "Mỗi công dân, sinh viên cần tôn trọng bình đẳng giữa các dân tộc, tôn trọng quyền tự do tín ngưỡng, giữ gìn đoàn kết, bài trừ mê tín dị đoan và cảnh giác đấu tranh chống mọi âm mưu chia rẽ."
   },
   {
+    "id": "c6_101",
+    "chapter": 6,
+    "question": "Theo mục 1.1.2, nhà kinh điển nào đã khái quát hai xu hướng khách quan trong sự phát triển của quan hệ dân tộc?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "Ph.Hêghen.",
+      "C": "A.Smith.",
+      "D": "R.O-oen."
+    },
+    "answer": "A",
+    "explanation": "Mục 1.1.2 nêu rõ: Nghiên cứu vấn đề dân tộc, V.I.Lênin đã khái quát hai xu hướng khách quan trong sự phát triển quan hệ dân tộc (tách ra độc lập và liên hiệp lại với nhau)."
+  },
+  {
+    "id": "c6_102",
+    "chapter": 6,
+    "question": "Theo mục 1.1.2, phong trào đấu tranh giải phóng dân tộc (biểu hiện của xu hướng thứ nhất) diễn ra mạnh mẽ vào giai đoạn nào với khoảng 100 quốc gia giành độc lập?",
+    "options": {
+      "A": "Những năm 20 của thế kỷ XX.",
+      "B": "Những năm 60 của thế kỷ XX.",
+      "C": "Những năm 90 của thế kỷ XIX.",
+      "D": "Những năm đầu của thế kỷ XXI."
+    },
+    "answer": "B",
+    "explanation": "Mục 1.1.2 ghi rõ: Phong trào đấu tranh giải phóng dân tộc diễn ra mạnh mẽ vào những năm 60 của thế kỷ XX và kết quả là khoảng 100 quốc gia đã giành được độc lập dân tộc."
+  },
+  {
+    "id": "c6_103",
+    "chapter": 6,
+    "question": "Hai tổ chức liên minh khu vực nào được mục 1.1.2 nêu làm ví dụ tiêu biểu cho xu hướng thứ hai (các dân tộc xích lại gần nhau, liên hiệp lại) trong thời đại ngày nay?",
+    "options": {
+      "A": "Quốc tế I và Quốc tế III.",
+      "B": "Hội Quốc Liên và khối Đồng minh chống phát xít.",
+      "C": "Liên minh khu vực ASEAN và EU.",
+      "D": "Tổ chức Y tế Thế giới và Ngân hàng Thế giới."
+    },
+    "answer": "C",
+    "explanation": "Mục 1.1.2 nêu: Xu hướng xích lại gần nhau thể hiện ở sự liên minh của các dân tộc trên cơ sở lợi ích chung, hình thành các liên minh đa dạng như liên minh khu vực ASEAN, EU..."
+  },
+  {
+    "id": "c6_104",
+    "chapter": 6,
+    "question": "Theo số liệu trong mục 1.3.1 về cơ cấu 54 dân tộc ở Việt Nam, dân tộc Kinh và 53 dân tộc thiểu số chiếm tỷ lệ dân số lần lượt là bao nhiêu?",
+    "options": {
+      "A": "Dân tộc Kinh 75,3%; 53 dân tộc thiểu số 24,7%.",
+      "B": "Dân tộc Kinh 80,5%; 53 dân tộc thiểu số 19,5%.",
+      "C": "Dân tộc Kinh 90,2%; 53 dân tộc thiểu số 9,8%.",
+      "D": "Dân tộc Kinh 85,7% (73.594.341 người); 53 dân tộc thiểu số 14,3% (12.252.656 người)."
+    },
+    "answer": "D",
+    "explanation": "Mục 1.3.1 ghi chính xác số liệu: Việt Nam có 54 dân tộc, trong đó người Kinh có 73.594.341 người (85,7%), 53 dân tộc thiểu số có 12.252.656 người (14,3%)."
+  },
+  {
+    "id": "c6_105",
+    "chapter": 6,
+    "question": "Luận điểm 'Đoàn kết các dân tộc có vị trí chiến lược trong sự nghiệp cách mạng của nước ta... Chống kỳ thị dân tộc, nghiêm trị những âm mưu hành động chia rẽ...' được trích từ văn kiện Đại hội nào?",
+    "options": {
+      "A": "Đại hội XII của Đảng.",
+      "B": "Đại hội IV của Đảng.",
+      "C": "Đại hội VI của Đảng.",
+      "D": "Đại hội VII của Đảng."
+    },
+    "answer": "A",
+    "explanation": "Mục 1.3.2 trích dẫn trực tiếp văn kiện Đại hội XII khẳng định vị trí chiến lược của đoàn kết các dân tộc, tăng cường kiểm tra giám sát chính sách dân tộc và chống kỳ thị, chia rẽ."
+  },
+  {
+    "id": "c6_106",
+    "chapter": 6,
+    "question": "Ai là tác giả câu trích dẫn ở mục 2.1.1: '... tất cả mọi tôn giáo chẳng qua chỉ là sự phản ánh hư ảo - vào trong đầu óc của con người - của những lực lượng ở bên ngoài chi phối cuộc sống hàng ngày của họ'?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "Ph.Ăngghen.",
+      "C": "L.Phoiơbắc.",
+      "D": "Hồ Chí Minh."
+    },
+    "answer": "B",
+    "explanation": "Mục 2.1.1 (Bản chất của tôn giáo) trích dẫn trực tiếp câu nói kinh điển này của Ph.Ăngghen."
+  },
+  {
+    "id": "c6_107",
+    "chapter": 6,
+    "question": "Theo số liệu trong mục 2.2.1 về đặc điểm tôn giáo ở Việt Nam, số lượng chức sắc, chức việc và cơ sở thờ tự của các tôn giáo ở nước ta được ghi nhận là bao nhiêu?",
+    "options": {
+      "A": "Khoảng 15.000 chức sắc, 30.000 chức việc và hơn 5.000 cơ sở thờ tự.",
+      "B": "Khoảng 50.000 chức sắc, 100.000 chức việc và hơn 10.000 cơ sở thờ tự.",
+      "C": "Khoảng 95.000 chức sắc, 200.000 chức việc và hơn 23.250 cơ sở thờ tự.",
+      "D": "Khoảng 200.000 chức sắc, 500.000 chức việc và hơn 50.000 cơ sở thờ tự."
+    },
+    "answer": "C",
+    "explanation": "Mục 2.2.1 ghi rõ số liệu: 13 tôn giáo được công nhận tư cách pháp nhân, 40 tổ chức tôn giáo, khoảng 95.000 chức sắc, 200.000 chức việc và hơn 23.250 cơ sở thờ tự."
+  },
+  {
+    "id": "c6_108",
+    "chapter": 6,
+    "question": "Trong mục 2.2.1 (đặc điểm thứ năm về quan hệ quốc tế của các tôn giáo), giáo trình ghi nhận Nhà nước Việt Nam đã thiết lập quan hệ ngoại giao với khoảng bao nhiêu quốc gia và vùng lãnh thổ?",
+    "options": {
+      "A": "Khoảng 80 quốc gia và vùng lãnh thổ.",
+      "B": "Khoảng 120 quốc gia và vùng lãnh thổ.",
+      "C": "Khoảng 150 quốc gia và vùng lãnh thổ.",
+      "D": "Gần 200 quốc gia và vùng lãnh thổ trên toàn thế giới."
+    },
+    "answer": "D",
+    "explanation": "Mục 2.2.1 ghi: Đặc biệt trong giai đoạn hiện nay, Nhà nước Việt Nam đã thiết lập quan hệ ngoại giao với gần 200 quốc gia và vùng lãnh thổ trên toàn thế giới."
+  },
+  {
+    "id": "c6_109",
+    "chapter": 6,
+    "question": "Theo mục 2.1.1 (tính quần chúng của tôn giáo), số lượng tín đồ các tôn giáo trên toàn cầu chiếm khoảng bao nhiêu phần dân số thế giới?",
+    "options": {
+      "A": "Gần 3/4 dân số thế giới.",
+      "B": "Khoảng 1/4 dân số thế giới.",
+      "C": "Khoảng 1/3 dân số thế giới.",
+      "D": "Dưới 1/5 dân số thế giới."
+    },
+    "answer": "A",
+    "explanation": "Mục 2.1.1 ghi rõ: Tính quần chúng của tôn giáo biểu hiện ở số lượng tín đồ rất đông đảo (gần 3/4 dân số thế giới) và là nơi sinh hoạt văn hóa, tinh thần của quần chúng nhân dân."
+  },
+  {
+    "id": "c6_110",
+    "chapter": 6,
+    "question": "Ở cấp độ quốc gia trong tín ngưỡng truyền thống Việt Nam (mục 3.1), biểu tượng lịch sử nào là đỉnh cao hội tụ niềm tự hào con Lạc cháu Hồng và nghĩa 'đồng bào'?",
+    "options": {
+      "A": "Các vị Thành hoàng làng riêng lẻ của từng địa phương.",
+      "B": "Cội nguồn dân tộc chung — nơi các Vua Hùng đã có công dựng nước.",
+      "C": "Các tổ chức tôn giáo mới xuất hiện từ thời kỳ hội nhập quốc tế.",
+      "D": "Các hệ thống giáo hội quốc tế bên ngoài lãnh thổ Việt Nam."
+    },
+    "answer": "B",
+    "explanation": "Mục 3.1 nêu rõ: Ở cấp độ quốc gia, đỉnh cao hội tụ đoàn kết dân tộc là hướng về cội nguồn dân tộc chung — nơi các Vua Hùng đã có công dựng nước, thể hiện lòng tôn kính và nghĩa 'đồng bào'."
+  },
+  {
     "id": "c7_01",
     "chapter": 7,
     "question": "Hai mối quan hệ cơ bản làm cơ sở hình thành nên gia đình là gì?",
@@ -9100,5 +9880,135 @@ const QUESTION_BANK = [
     },
     "answer": "C",
     "explanation": "Xây dựng gia đình Việt Nam tiến bộ, hạnh phúc bắt đầu từ nhận thức và hành động đúng của thế hệ trẻ: trân trọng gia đình, rèn luyện đạo đức, tự chủ kinh tế và thực hành chế độ hôn nhân tự nguyện, bình đẳng, trách nhiệm pháp lý."
+  },
+  {
+    "id": "c7_101",
+    "chapter": 7,
+    "question": "Hai nhà kinh điển nào là tác giả câu nói ở mục 1.1: 'Quan hệ thứ ba tham dự ngay từ đầu vào quá trình phát triển lịch sử: hàng ngày tái tạo ra đời sống của bản thân mình, con người bắt đầu tạo ra những người khác... đó là gia đình'?",
+    "options": {
+      "A": "C.Mác và Ph.Ăngghen.",
+      "B": "V.I.Lênin và J.Xtalin.",
+      "C": "Ph.Hêghen và L.Phoiơbắc.",
+      "D": "Xanh Ximông và R.O-oen."
+    },
+    "answer": "A",
+    "explanation": "Mục 1.1 trích dẫn trực tiếp C.Mác và Ph.Ăngghen khi bàn về khái niệm gia đình và vai trò tái tạo đời sống con người ngay từ đầu tiến trình lịch sử."
+  },
+  {
+    "id": "c7_102",
+    "chapter": 7,
+    "question": "Nhà kinh điển nào được mục 1.2 trích dẫn khẳng định trật tự xã hội của một thời đại lịch sử do hai loại sản xuất quyết định: 'một mặt là do trình độ phát triển của lao động và mặt khác là do trình độ phát triển của gia đình'?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "Ph.Ăngghen.",
+      "C": "A.Smith.",
+      "D": "D.Ricardo."
+    },
+    "answer": "B",
+    "explanation": "Mục 1.2 (Gia đình là tế bào của xã hội) trích dẫn Ph.Ăngghen phân tích hai loại sản xuất trực tiếp (tư liệu sinh hoạt và bản thân con người) quyết định trật tự xã hội."
+  },
+  {
+    "id": "c7_103",
+    "chapter": 7,
+    "question": "Trong mục 2.1, ai là tác giả luận điểm: 'Tư liệu sản xuất chuyển thành tài sản chung, thì gia đình cá thể sẽ không còn là đơn vị kinh tế của xã hội nữa. Nền kinh tế tư nhân biến thành một ngành lao động xã hội'?",
+    "options": {
+      "A": "V.I.Lênin.",
+      "B": "Hồ Chí Minh.",
+      "C": "Ph.Ăngghen.",
+      "D": "S.Phuriê."
+    },
+    "answer": "C",
+    "explanation": "Mục 2.1 (Cơ sở kinh tế - xã hội) trích dẫn trực tiếp Ph.Ăngghen nhấn mạnh vai trò của việc chuyển tư liệu sản xuất thành tài sản chung đối với việc giải phóng phụ nữ và biến đổi chức năng kinh tế gia đình."
+  },
+  {
+    "id": "c7_104",
+    "chapter": 7,
+    "question": "Luận điểm 'thủ tiêu chế độ tư hữu về ruộng đất, công xưởng và nhà máy... mới mở được con đường giải phóng hoàn toàn và thật sự cho phụ nữ, mới thủ tiêu được chế độ nô lệ gia đình' là của ai?",
+    "options": {
+      "A": "C.Mác.",
+      "B": "Ph.Ăngghen.",
+      "C": "Hồ Chí Minh.",
+      "D": "V.I.Lênin."
+    },
+    "answer": "D",
+    "explanation": "Mục 2.1 trích dẫn trực tiếp V.I.Lênin nhấn mạnh bước chủ yếu để giải phóng hoàn toàn phụ nữ và thủ tiêu chế độ nô lệ gia đình là thủ tiêu chế độ tư hữu về ruộng đất, công xưởng, nhà máy."
+  },
+  {
+    "id": "c7_105",
+    "chapter": 7,
+    "question": "Đạo luật nào được nhắc đích danh trong mục 2.2 (Cơ sở chính trị - xã hội) nhằm thể hiện vai trò của Nhà nước XHCN trong bảo vệ quyền lợi công dân, bình đẳng giới và hạnh phúc gia đình?",
+    "options": {
+      "A": "Luật Hôn nhân và Gia đình.",
+      "B": "Luật Công đoàn.",
+      "C": "Luật Doanh nghiệp.",
+      "D": "Luật Thương mại quốc tế."
+    },
+    "answer": "A",
+    "explanation": "Mục 2.2 ghi rõ: Nhà nước XHCN là cơ sở xây dựng gia đình, thể hiện ở vai trò của hệ thống pháp luật, trong đó có Luật Hôn nhân và Gia đình cùng hệ thống chính sách xã hội."
+  },
+  {
+    "id": "c7_106",
+    "chapter": 7,
+    "question": "Trong mục 1.3 (chức năng chính trị của gia đình), ngoài chính sách và pháp luật của Nhà nước, loại quy chế cộng đồng nào ở làng xã được nhắc đến cùng gia đình thực hiện?",
+    "options": {
+      "A": "Điều lệ doanh nghiệp tư nhân.",
+      "B": "Quy chế (hương ước) của làng xã.",
+      "C": "Hiệp ước thương mại song phương.",
+      "D": "Giáo luật nội bộ của các tổ chức tôn giáo."
+    },
+    "answer": "B",
+    "explanation": "Mục 1.3 nêu: Với chức năng chính trị, gia đình là nơi tổ chức thực hiện chính sách, pháp luật của nhà nước và quy chế (hương ước) của làng xã và hưởng lợi từ đó."
+  },
+  {
+    "id": "c7_107",
+    "chapter": 7,
+    "question": "Theo mục 2.4, mốc chuyển biến lịch sử nào đã đánh dấu sự xuất hiện sớm của chế độ hôn nhân một vợ một chồng trong lịch sử xã hội loài người?",
+    "options": {
+      "A": "Khi Cách mạng công nghiệp lần thứ tư bùng nổ ở thế kỷ XXI.",
+      "B": "Khi chế độ công xã nguyên thủy mới hình thành và chưa có tư hữu.",
+      "C": "Khi có sự thắng lợi của chế độ tư hữu đối với chế độ công hữu nguyên thủy.",
+      "D": "Khi các nhà nước phong kiến phương Đông tan rã vào thế kỷ XIX."
+    },
+    "answer": "C",
+    "explanation": "Mục 2.4 ghi rõ: Hôn nhân một vợ một chồng đã xuất hiện từ sớm trong lịch sử xã hội loài người, khi có sự thắng lợi của chế độ tư hữu đối với chế độ công hữu nguyên thủy."
+  },
+  {
+    "id": "c7_108",
+    "chapter": 7,
+    "question": "Trong mục 3.1.1, quá trình biến đổi quy mô và kết cấu gia đình Việt Nam hiện nay ('gia đình quá độ') diễn ra gắn với bước chuyển lịch sử nào của xã hội?",
+    "options": {
+      "A": "Từ xã hội công nghiệp hiện đại chuyển về xã hội săn bắt hái lượm.",
+      "B": "Từ xã hội chiếm hữu nô lệ chuyển sang xã hội phong kiến phân quyền.",
+      "C": "Từ xã hội tư bản phát triển cao chuyển thẳng sang cộng sản chủ nghĩa.",
+      "D": "Từ xã hội nông nghiệp cổ truyền chuyển sang xã hội công nghiệp hiện đại."
+    },
+    "answer": "D",
+    "explanation": "Mục 3.1.1 nêu: Gia đình Việt Nam ngày nay được coi là 'gia đình quá độ' trong bước chuyển biến từ xã hội nông nghiệp cổ truyền sang xã hội công nghiệp hiện đại."
+  },
+  {
+    "id": "c7_109",
+    "chapter": 7,
+    "question": "Theo mục 3.2 (phương hướng thứ tư), phong trào xây dựng 'gia đình văn hóa' cần tiếp tục nghiên cứu, nhân rộng mô hình mới gắn với bối cảnh lịch sử nào của đất nước?",
+    "options": {
+      "A": "Thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa với những giá trị mới tiên tiến cần tiếp thu.",
+      "B": "Thời kỳ chiến tranh giải phóng dân tộc trước năm 1945.",
+      "C": "Thời kỳ duy trì cơ chế kinh tế tự cung tự túc khép kín trước năm 1986.",
+      "D": "Thời kỳ xã hội phong kiến nông nghiệp cổ truyền."
+    },
+    "answer": "A",
+    "explanation": "Phương hướng thứ tư (mục 3.2) nêu: Cần tiếp tục nghiên cứu, nhân rộng xây dựng các mô hình gia đình văn hóa trong thời kỳ công nghiệp hóa, hiện đại hóa với những giá trị mới tiên tiến và dự báo biến đổi."
+  },
+  {
+    "id": "c7_110",
+    "chapter": 7,
+    "question": "Trong mục 3.2 (phương hướng thứ nhất), cấp ủy và chính quyền các cấp được yêu cầu đưa mục tiêu xây dựng, phát triển gia đình vào những văn kiện hoạch định nào?",
+    "options": {
+      "A": "Chỉ đưa vào quy chế sinh hoạt riêng của các câu lạc bộ văn hóa tư nhân.",
+      "B": "Vào chiến lược phát triển kinh tế - xã hội và chương trình kế hoạch công tác hàng năm của các bộ, ngành, địa phương.",
+      "C": "Chỉ đưa vào chương trình ngoại khóa tự chọn tại các trường đại học.",
+      "D": "Chỉ ghi nhận trong các bản báo cáo tổng kết không mang tính kế hoạch."
+    },
+    "answer": "B",
+    "explanation": "Phương hướng thứ nhất (mục 3.2) yêu cầu cấp ủy và chính quyền các cấp phải đưa nội dung, mục tiêu công tác xây dựng và phát triển gia đình vào chiến lược phát triển KT-XH và chương trình kế hoạch công tác hàng năm."
   }
 ];

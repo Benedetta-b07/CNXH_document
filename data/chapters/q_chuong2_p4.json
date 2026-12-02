@@ -1,0 +1,132 @@
+[
+  {
+    "id": "c2_101",
+    "chapter": 2,
+    "question": "Theo mục 3.1, giai cấp công nhân Việt Nam ra đời vào mốc thời gian nào và gắn liền với sự kiện lịch sử nào?",
+    "options": {
+      "A": "Giữa thế kỷ XIX, gắn với cuộc cách mạng công nghiệp cơ khí tự phát trong nước.",
+      "B": "Đầu thế kỷ XX, gắn với chính sách khai thác thuộc địa của thực dân Pháp ở Việt Nam.",
+      "C": "Sau năm 1945, gắn với thắng lợi của Cách mạng Tháng Tám lập ra nước Việt Nam mới.",
+      "D": "Từ năm 1986, gắn với đường lối đổi mới và mở cửa thu hút vốn đầu tư nước ngoài."
+    },
+    "answer": "B",
+    "explanation": "Mục 3.1 nêu rõ: Giai cấp công nhân Việt Nam ra đời trước giai cấp tư sản vào đầu thế kỷ XX, gắn liền với chính sách khai thác thuộc địa của thực dân Pháp ở Việt Nam."
+  },
+  {
+    "id": "c2_102",
+    "chapter": 2,
+    "question": "Hai nhà kinh điển nào đã sử dụng nhiều thuật ngữ như 'giai cấp vô sản hiện đại', 'giai cấp công nhân đại công nghiệp' để xác định GCCN trên hai phương diện KT-XH và CT-XH?",
+    "options": {
+      "A": "C.Mác và Ph.Ăngghen.",
+      "B": "Ph.Hêghen và L.Phoiơbắc.",
+      "C": "A.Smith và D.Ricardo.",
+      "D": "Xanh Ximông và S.Phuriê."
+    },
+    "answer": "A",
+    "explanation": "Mục 1.2 nêu rõ: C.Mác và Ph.Ăngghen đã sử dụng nhiều thuật ngữ khác nhau để chỉ giai cấp công nhân và xác định trên hai phương diện cơ bản là kinh tế - xã hội và chính trị - xã hội."
+  },
+  {
+    "id": "c2_103",
+    "chapter": 2,
+    "question": "Giáo trình so sánh sự biến đổi của giai cấp công nhân hiện nay với giai cấp công nhân truyền thống ở mốc thế kỷ nào?",
+    "options": {
+      "A": "Thế kỷ XVII.",
+      "B": "Thế kỷ XVIII.",
+      "C": "Thế kỷ XIX.",
+      "D": "Thế kỷ XXI."
+    },
+    "answer": "C",
+    "explanation": "Mục 2.1 nêu: So với giai cấp công nhân truyền thống ở thế kỷ XIX thì giai cấp công nhân hiện nay vừa có những điểm tương đồng vừa có những điểm khác biệt, biến đổi mới."
+  },
+  {
+    "id": "c2_104",
+    "chapter": 2,
+    "question": "Cuộc cách mạng công nghiệp thế hệ mới nào được nhắc tới trong mục 2.1 cùng với toàn cầu hóa làm công nhân hiện đại tăng nhanh về số lượng và thay đổi lớn về cơ cấu?",
+    "options": {
+      "A": "Cách mạng công nghiệp lần thứ nhất (1.0).",
+      "B": "Cách mạng công nghiệp lần thứ hai (2.0).",
+      "C": "Cách mạng công nghiệp lần thứ ba (3.0).",
+      "D": "Cách mạng công nghiệp thế hệ mới (4.0)."
+    },
+    "answer": "D",
+    "explanation": "Mục 2.1 ghi rõ: Trong bối cảnh mới của toàn cầu hóa, hội nhập quốc tế và cách mạng công nghiệp thế hệ mới (4.0), công nhân hiện đại tăng nhanh về số lượng, thay đổi lớn về cơ cấu."
+  },
+  {
+    "id": "c2_105",
+    "chapter": 2,
+    "question": "Những biến đổi lớn của giai cấp công nhân Việt Nam (tăng nhanh số lượng, đa dạng cơ cấu nghề nghiệp, công nhân tri thức làm chủ đạo) được tổng kết qua mốc thời gian nào?",
+    "options": {
+      "A": "Trong hơn 30 năm đổi mới vừa qua.",
+      "B": "Trong giai đoạn 10 năm đầu khai thác thuộc địa của thực dân Pháp.",
+      "C": "Trong giai đoạn 5 năm ngay sau Cách mạng Tháng Tám.",
+      "D": "Trong giai đoạn trước khi Đảng Cộng sản Việt Nam ra đời."
+    },
+    "answer": "A",
+    "explanation": "Mục 3.1 nêu rõ: Trong hơn 30 năm đổi mới vừa qua, đặc điểm của giai cấp công nhân Việt Nam đã có những biến đổi rõ nét về số lượng, chất lượng, cơ cấu nghề nghiệp và đội ngũ công nhân tri thức."
+  },
+  {
+    "id": "c2_106",
+    "chapter": 2,
+    "question": "Hai đạo luật nào được nhắc đích danh trong văn kiện Đại hội X của Đảng về thực hiện tốt chính sách, pháp luật đối với công nhân và người lao động?",
+    "options": {
+      "A": "Luật Đất đai và Luật Thương mại.",
+      "B": "Luật Lao động và Luật Công đoàn.",
+      "C": "Luật Hôn nhân và Gia đình và Luật Tín ngưỡng.",
+      "D": "Luật Doanh nghiệp và Luật Đầu tư quốc tế."
+    },
+    "answer": "B",
+    "explanation": "Văn kiện Đại hội X được trích dẫn ở mục 3.3.1 nêu rõ: 'Thực hiện tốt chính sách và pháp luật đối với công nhân và lao động, như Luật Lao động, Luật Công đoàn, chính sách tiền lương, bảo hiểm...'."
+  },
+  {
+    "id": "c2_107",
+    "chapter": 2,
+    "question": "Tên gọi chính xác của Nghị quyết do Hội nghị lần thứ sáu Ban Chấp hành Trung ương khóa X ban hành về giai cấp công nhân là gì?",
+    "options": {
+      "A": "Chiến lược phát triển kinh tế tư nhân và doanh nhân Việt Nam thời kỳ hội nhập.",
+      "B": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội.",
+      "C": "Tiếp tục xây dựng giai cấp công nhân Việt Nam thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước.",
+      "D": "Đổi mới căn bản và toàn diện giáo dục đào tạo phục vụ công nghiệp hóa."
+    },
+    "answer": "C",
+    "explanation": "Mục 3.3.1 ghi rõ: Hội nghị lần thứ sáu Ban Chấp hành Trung ương khóa X đề ra nghị quyết về 'Tiếp tục xây dựng giai cấp công nhân Việt Nam thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước'."
+  },
+  {
+    "id": "c2_108",
+    "chapter": 2,
+    "question": "Luận điểm 'Coi trọng giữ vững bản chất giai cấp công nhân và các nguyên tắc sinh hoạt của Đảng' được trích dẫn từ văn kiện Đại hội nào của Đảng ta?",
+    "options": {
+      "A": "Đại hội đại biểu toàn quốc lần thứ VI.",
+      "B": "Đại hội đại biểu toàn quốc lần thứ VII.",
+      "C": "Đại hội đại biểu toàn quốc lần thứ X.",
+      "D": "Đại hội đại biểu toàn quốc lần thứ XII."
+    },
+    "answer": "D",
+    "explanation": "Mục 3.3.1 nêu rõ: Đại hội đại biểu toàn quốc lần thứ XII khẳng định 'Coi trọng giữ vững bản chất giai cấp công nhân và các nguyên tắc sinh hoạt của Đảng'."
+  },
+  {
+    "id": "c2_109",
+    "chapter": 2,
+    "question": "Theo mục 2.2.2, mục tiêu lâu dài giành chính quyền về tay giai cấp công nhân và nhân dân lao động ở các nước tư bản chủ nghĩa hiện nay được nêu rõ trong văn kiện nào?",
+    "options": {
+      "A": "Trong Cương lĩnh chính trị của các Đảng Cộng sản trong các nước tư bản chủ nghĩa.",
+      "B": "Trong Hiến chương thương mại tự do của các tập đoàn đa quốc gia.",
+      "C": "Trong nghị quyết cải cách hành chính của các nghị viện tư sản đương thời.",
+      "D": "Trong hiệp ước bảo hộ lao động của các chủ doanh nghiệp tư nhân."
+    },
+    "answer": "A",
+    "explanation": "Mục 2.2.2 ghi: Ở các nước TBCN, mục tiêu trực tiếp là chống bất công, bất bình đẳng; mục tiêu lâu dài là giành chính quyền về tay GCCN và nhân dân lao động, được nêu rõ trong Cương lĩnh chính trị của các Đảng Cộng sản ở các nước TBCN."
+  },
+  {
+    "id": "c2_110",
+    "chapter": 2,
+    "question": "Trong nội dung văn hóa - tư tưởng của sứ mệnh lịch sử GCCN Việt Nam hiện nay (mục 3.2), GCCN tham gia đấu tranh tư tưởng lý luận để bảo vệ sự trong sáng của hai hệ thống tư tưởng nào?",
+    "options": {
+      "A": "Triết học cổ điển Đức và Kinh tế chính trị học cổ điển Anh.",
+      "B": "Chủ nghĩa xã hội không tưởng Pháp và chủ nghĩa nhân văn Phục hưng.",
+      "C": "Chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh.",
+      "D": "Chủ nghĩa dân tộc cổ điển và học thuyết kinh tế thị trường tự do."
+    },
+    "answer": "C",
+    "explanation": "Mục 3.2 nêu rõ: Tham gia vào cuộc đấu tranh trên lĩnh vực tư tưởng lý luận để bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh, kiên định độc lập dân tộc và CNXH."
+  }
+]
