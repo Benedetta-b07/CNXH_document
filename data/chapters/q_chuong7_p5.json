@@ -1,0 +1,67 @@
+[
+  {
+    "id": "c7_111",
+    "chapter": 7,
+    "question": "Điền cụm từ còn thiếu vào nhận định trong giáo trình (mục 1.3): \"Sự quan tâm, chăm sóc lẫn nhau giữa các thành viên trong gia đình vừa là nhu cầu tình cảm vừa là ... của mỗi người.\"",
+    "options": {
+      "A": "trách nhiệm, đạo lý, lương tâm",
+      "B": "nghĩa vụ kinh tế, quyền lợi chung",
+      "C": "quy định hành chính, chế tài luật",
+      "D": "tập quán dòng họ, quy ước làng xã"
+    },
+    "answer": "A",
+    "explanation": "Giáo trình CNXHKH (mục 1.3) và Bài giảng CNXHKH PTIT (mục 7.1.3.d) khẳng định: \"Sự quan tâm, chăm sóc lẫn nhau giữa các thành viên trong gia đình vừa là nhu cầu tình cảm vừa là trách nhiệm, đạo lý, lương tâm của mỗi người.\""
+  },
+  {
+    "id": "c7_112",
+    "chapter": 7,
+    "question": "Điền cụm từ còn thiếu vào đặc điểm của giáo dục gia đình trong Bài giảng CNXHKH (mục 7.1.3): \"Giáo dục gia đình diễn ra ở mọi nơi, mọi lúc, đặc biệt thể hiện qua ... của ông bà, cha mẹ, anh chị,...\"",
+    "options": {
+      "A": "sự giám sát chặt",
+      "B": "tấm gương sống",
+      "C": "quy ước gia tộc",
+      "D": "kỷ luật nghiêm"
+    },
+    "answer": "B",
+    "explanation": "Bài giảng CNXHKH PTIT (mục 7.1.3.b - Chức năng nuôi dưỡng, giáo dục) nêu rõ: giáo dục gia đình diễn ra ở mọi nơi, mọi lúc, đặc biệt thể hiện qua tấm gương sống của ông bà, cha mẹ, anh chị..."
+  },
+  {
+    "id": "c7_113",
+    "chapter": 7,
+    "question": "Theo Bài giảng CNXHKH (mục 7.3.2), những hạn chế nào thuộc về yếu tố truyền thống của xã hội cũ vẫn đang tác động tiêu cực đến sự phát triển của gia đình Việt Nam hiện nay?",
+    "options": {
+      "A": "Xu hướng sống thử trước hôn nhân, gia tăng hộ độc thân và sự lạm dụng công nghệ số trong gia đình.",
+      "B": "Sự tuyệt đối hóa chức năng kinh tế, nạn buôn bán người và hôn nhân xuyên biên giới biến tướng.",
+      "C": "Tư tưởng gia trưởng, thiếu dân chủ và tình trạng quan hệ dòng họ chi phối đến gia đình.",
+      "D": "Áp lực công việc căng thẳng, phân hóa giàu nghèo sâu sắc và sự cô lập thông tin trên mạng xã hội."
+    },
+    "answer": "C",
+    "explanation": "Bài giảng CNXHKH PTIT (mục 7.3.2 - Tác động của các yếu tố truyền thống) chỉ rõ: bên cạnh mặt tích cực, nhiều phong tục, tâm lý, lối sống của xã hội cũ còn hạn chế và tác động tiêu cực đến gia đình như gia trưởng, thiếu dân chủ, quan hệ dòng họ chi phối đến gia đình."
+  },
+  {
+    "id": "c7_114",
+    "chapter": 7,
+    "question": "Theo Bài giảng CNXHKH (mục 7.3.2), mặt trái của toàn cầu hóa, công nghiệp hóa, đô thị hóa và kinh tế thị trường đang làm nảy sinh những vấn đề tiêu cực nào đối với gia đình Việt Nam hiện nay?",
+    "options": {
+      "A": "Làm gia đình khép kín hoàn toàn trong biên giới quốc gia, cản trở quá trình giao lưu văn hóa với thế giới.",
+      "B": "Củng cố trở lại mô hình kinh tế hộ gia đình tự cấp tự túc và làm phục hồi tuyệt đối chế độ đại gia đình xưa.",
+      "C": "Triệt tiêu nhu cầu tiếp thu các giá trị tiến bộ của nhân loại và làm giảm tính năng động, tự do của gia đình.",
+      "D": "Tuyệt đối hóa chức năng kinh tế, xem nhẹ các chức năng khác; hôn nhân xuyên biên giới biến tướng; mất cân bằng giới tính."
+    },
+    "answer": "D",
+    "explanation": "Bài giảng CNXHKH PTIT (mục 7.3.2) nêu mặt trái của toàn cầu hóa, CNH, đô thị hóa, kinh tế thị trường: tuyệt đối hóa chức năng kinh tế, xem nhẹ các chức năng khác; nạn buôn bán phụ nữ và trẻ em; hôn nhân xuyên biên giới biến tướng; mất cân bằng giới tính; giới trẻ ngại kết hôn, sinh con; gia tăng độc thân và sống thử."
+  },
+  {
+    "id": "c7_115",
+    "chapter": 7,
+    "question": "Theo Bài giảng CNXHKH (mục 7.3.2), bên cạnh cơ hội tiếp thu tri thức mới, khoa học công nghệ — nhất là công nghệ số — đang đặt ra những thách thức lớn nào cho gia đình Việt Nam hiện nay?",
+    "options": {
+      "A": "Cản trở gia đình tiếp cận các thành tựu giáo dục hiện đại, thu hẹp cơ hội giao lưu văn hóa quốc tế và làm suy giảm năng lực thích ứng với kinh tế thị trường.",
+      "B": "Khó kiểm soát thông tin độc hại trên mạng; quan hệ gia đình lỏng lẻo vì thế giới ảo; gia tăng lạm dụng công nghệ lựa chọn giới tính khi sinh.",
+      "C": "Tăng cường sự khép kín của các giá trị truyền thống trong phạm vi làng xã, hạn chế quyền tự do cá nhân và làm phục hồi tư tưởng gia trưởng cổ hủ trong nhà.",
+      "D": "Xóa bỏ hoàn toàn nhu cầu sinh hoạt văn hóa trực tiếp giữa các thế hệ, khiến gia đình mất hết chức năng tái sản xuất con người và chức năng kinh tế hộ gia đình."
+    },
+    "answer": "B",
+    "explanation": "Bài giảng CNXHKH PTIT (mục 7.3.2 - Tác động của khoa học và công nghệ, nhất là công nghệ số) chỉ rõ các thách thức lớn: khó quản lý, kiểm soát luồng thông tin trái chiều, độc hại trên mạng; quan hệ gia đình lỏng lẻo do dành nhiều thời gian trong thế giới ảo; gia tăng lạm dụng công nghệ vào chức năng sinh sản, lựa chọn giới tính khi sinh."
+  }
+]

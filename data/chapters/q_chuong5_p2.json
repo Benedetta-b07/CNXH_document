@@ -2,15 +2,15 @@
   {
     "id": "c5_41",
     "chapter": 5,
-    "question": "Đâu KHÔNG phải là một trong các loại hình cơ cấu xã hội phổ biến được liệt kê trong giáo trình?",
+    "question": "Theo Bài giảng Chủ nghĩa xã hội khoa học, cơ cấu xã hội - dân cư và cơ cấu xã hội - nghề nghiệp được xác định thông qua những đặc trưng biểu hiện nào?",
     "options": {
-      "A": "Cơ cấu xã hội - địa chất khoáng sản.",
-      "B": "Cơ cấu xã hội - dân cư và cơ cấu xã hội - nghề nghiệp.",
-      "C": "Cơ cấu xã hội - giai cấp và cơ cấu xã hội - dân cư.",
-      "D": "Cơ cấu xã hội - dân tộc và cơ cấu xã hội - tôn giáo."
+      "A": "Dân cư biểu hiện ở mức sinh, mức tử, di dân, đô thị hóa, giới tính, độ tuổi; nghề nghiệp hình thành do phân công lao động xã hội.",
+      "B": "Dân cư biểu hiện ở quyền sở hữu tư liệu sản xuất và địa vị chính trị; nghề nghiệp hình thành do đức tin, giáo lý và lễ nghi tôn giáo.",
+      "C": "Dân cư biểu hiện ở sự gắn kết lãnh thổ, văn hóa và ngôn ngữ lâu dài; nghề nghiệp hình thành do quan hệ phân phối thu nhập và đảng phái.",
+      "D": "Dân cư biểu hiện ở hệ thống tổ chức quản lý quá trình sản xuất công nghiệp; nghề nghiệp hình thành do biến động dân số cơ học, tự nhiên."
     },
     "answer": "A",
-    "explanation": "Giáo trình liệt kê các loại cơ cấu xã hội như: cơ cấu xã hội - dân cư, nghề nghiệp, giai cấp, dân tộc, tôn giáo... (không có cơ cấu xã hội - địa chất khoáng sản)."
+    "explanation": "Bài giảng PTIT (mục 5.1.1a) nêu rõ: cơ cấu xã hội - dân cư biểu hiện ở mức sinh, mức tử, biến động dân số cơ học, tự nhiên, di dân, đô thị hóa, tỉ lệ giới tính, cơ cấu độ tuổi, thế hệ; cơ cấu xã hội - nghề nghiệp hình thành theo nghề nghiệp do phân công lao động xã hội quy định."
   },
   {
     "id": "c5_42",
@@ -28,15 +28,15 @@
   {
     "id": "c5_43",
     "chapter": 5,
-    "question": "Đâu KHÔNG phải là lý do khiến cơ cấu xã hội - giai cấp giữ vị trí quan trọng hàng đầu và chi phối các loại hình cơ cấu xã hội khác?",
+    "question": "Điền cụm từ còn thiếu vào luận điểm của Ph.Ăngghen được trích dẫn trong Bài giảng: \"Trong mọi thời đại lịch sử, sản xuất kinh tế và ... — cơ cấu này tất yếu phải do ... mà ra, cả hai cái đó cấu thành cơ sở của lịch sử chính trị và lịch sử tư tưởng của thời đại ấy\".",
     "options": {
-      "A": "Liên quan trực tiếp đến đảng phái chính trị, nhà nước, quyền sở hữu TLSX, quản lý lao động và phân phối thu nhập.",
-      "B": "Sự biến đổi của nó tất yếu ảnh hưởng đến sự biến đổi của các cơ cấu xã hội khác và toàn bộ cơ cấu xã hội.",
-      "C": "Vì nó có thể thay thế hoàn toàn các cơ cấu khác nên cần xóa bỏ ngay các giai cấp theo ý muốn chủ quan.",
-      "D": "Là căn cứ cơ bản để xây dựng chính sách phát triển kinh tế, văn hóa, xã hội trong từng giai đoạn lịch sử."
+      "A": "\"cơ cấu hành chính / ý chí chính trị\"",
+      "B": "\"cơ cấu nhà nước / quan hệ pháp luật\"",
+      "C": "\"cơ cấu xã hội / sản xuất kinh tế\"",
+      "D": "\"cơ cấu tư tưởng / phân công dân cư\""
     },
     "answer": "C",
-    "explanation": "Giáo trình cảnh báo ngược lại: không được tuyệt đối hóa cơ cấu XH-GC hay xem nhẹ các cơ cấu khác dẫn đến tùy tiện muốn xóa bỏ nhanh các giai cấp theo ý muốn chủ quan."
+    "explanation": "Bài giảng PTIT (mục 5.1.2) trích dẫn Ph.Ăngghen: \"Trong mọi thời đại lịch sử, sản xuất kinh tế và cơ cấu xã hội — cơ cấu này tất yếu phải do sản xuất kinh tế mà ra, cả hai cái đó cấu thành cơ sở của lịch sử chính trị và lịch sử tư tưởng của thời đại ấy...\""
   },
   {
     "id": "c5_44",
@@ -93,15 +93,15 @@
   {
     "id": "c5_48",
     "chapter": 5,
-    "question": "Ai là tác giả của nhận định: 'Nếu không liên minh với nông dân thì không thể có được chính quyền của giai cấp vô sản, không thể nghĩ được đến việc duy trì chính quyền đó'?",
+    "question": "Điền cụm từ còn thiếu vào luận điểm của V.I.Lênin trong Bài giảng: \"Chuyên chính vô sản là ... giữa giai cấp vô sản, đội tiền phong của những người lao động, với đông đảo những tầng lớp lao động không phải vô sản (tiểu tư sản, tiểu chủ, nông dân, trí thức, v.v...) nhằm thiết lập và củng cố vĩnh viễn chủ nghĩa xã hội\".",
     "options": {
-      "A": "C.Mác.",
-      "B": "Ph.Ăngghen.",
-      "C": "Hồ Chí Minh.",
-      "D": "V.I.Lênin."
+      "A": "\"một cơ chế quản lý hành chính đặc thù về kinh tế\"",
+      "B": "\"một thỏa ước chính trị tạm thời trong giai đoạn đầu\"",
+      "C": "\"một thiết chế trấn áp thuần túy bằng bạo lực vũ trang\"",
+      "D": "\"một hình thức đặc biệt của liên minh giai cấp\""
     },
     "answer": "D",
-    "explanation": "V.I.Lênin khẳng định liên minh công - nông là vấn đề mang tính nguyên tắc: nếu không liên minh với nông dân thì không thể có được chính quyền của giai cấp vô sản và không thể duy trì chính quyền đó."
+    "explanation": "Bài giảng PTIT (mục 5.2.1) trích V.I.Lênin: \"Chuyên chính vô sản là một hình thức đặc biệt của liên minh giai cấp giữa giai cấp vô sản... với đông đảo những tầng lớp lao động không phải vô sản... nhằm thiết lập và củng cố vĩnh viễn CNXH\"."
   },
   {
     "id": "c5_49",
@@ -132,15 +132,15 @@
   {
     "id": "c5_51",
     "chapter": 5,
-    "question": "Đâu KHÔNG phải là một trong các giai cấp, tầng lớp, lực lượng cơ bản trong cơ cấu xã hội - giai cấp Việt Nam thời kỳ quá độ được phân tích chi tiết ở mục 3.1?",
+    "question": "Theo Bài giảng Chủ nghĩa xã hội khoa học, quá trình thực hiện liên minh giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội cần chú ý đảm bảo những nguyên tắc cơ bản nào?",
     "options": {
-      "A": "Giai cấp công nhân và giai cấp nông dân trong quá trình CNH, HĐH.",
-      "B": "Đội ngũ trí thức và đội ngũ doanh nhân trong nền kinh tế thị trường.",
-      "C": "Tầng lớp quý tộc phong kiến và địa chủ đại điền trang.",
-      "D": "Phụ nữ và đội ngũ thanh niên trong sự nghiệp xây dựng đất nước."
+      "A": "Phân phối bình quân tuyệt đối lợi ích kinh tế; thực hiện chế độ đa đảng cầm quyền; áp dụng biện pháp hành chính bắt buộc.",
+      "B": "Ưu tiên lợi ích riêng của giai cấp công nhân; mở rộng cơ chế tự quản tách rời sự lãnh đạo của Đảng; tự do cạnh tranh tuyệt đối.",
+      "C": "Kết hợp đúng đắn lợi ích của các chủ thể; đảm bảo sự lãnh đạo của Đảng Cộng sản; đảm bảo nguyên tắc tự nguyện khi liên minh.",
+      "D": "Thống nhất hóa ngay mọi sở hữu tư liệu sản xuất; điều hành khối liên minh bằng mệnh lệnh pháp chế; hạn chế các tầng lớp mới."
     },
     "answer": "C",
-    "explanation": "Mục 3.1 phân tích 6 lực lượng cơ bản trong cơ cấu XH-GC Việt Nam: giai cấp công nhân, giai cấp nông dân, đội ngũ trí thức, đội ngũ doanh nhân, phụ nữ và đội ngũ thanh niên."
+    "explanation": "Bài giảng PTIT (mục 5.2.2) nêu rõ 3 nguyên tắc thực hiện liên minh giai cấp: (1) Kết hợp đúng đắn lợi ích của các chủ thể trong khối liên minh; (2) Đảm bảo sự lãnh đạo của Đảng Cộng sản; (3) Đảm bảo nguyên tắc tự nguyện khi thực hiện liên minh."
   },
   {
     "id": "c5_52",
@@ -171,28 +171,28 @@
   {
     "id": "c5_54",
     "chapter": 5,
-    "question": "Đâu KHÔNG phải là nội dung chính trị của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH ở Việt Nam?",
+    "question": "Trong cơ cấu xã hội - giai cấp Việt Nam thời kỳ quá độ lên chủ nghĩa xã hội, vai trò quan trọng đặc biệt của giai cấp công nhân được thể hiện tập trung ở phương diện nào?",
     "options": {
-      "A": "Giữ vững lập trường chính trị - tư tưởng của GCCN và vai trò lãnh đạo của Đảng Cộng sản Việt Nam.",
-      "B": "Thực hiện đa đảng đối lập để mỗi giai cấp thành lập một đảng cầm quyền riêng biệt.",
-      "C": "Phát huy dân chủ XHCN, quyền làm chủ nhân dân, củng cố đại đoàn kết và xây dựng Đảng trong sạch vững mạnh.",
-      "D": "Xây dựng Nhà nước pháp quyền XHCN và kiên quyết đấu tranh chống âm mưu 'diễn biến hòa bình'."
+      "A": "Là lực lượng chiếm tỷ trọng đa số tuyệt đối trên 70% dân số, trực tiếp giữ vai trò chủ thể duy nhất trong phát triển nông nghiệp nông thôn.",
+      "B": "Lãnh đạo cách mạng thông qua Đảng Cộng sản Việt Nam, đại diện phương thức sản xuất tiên tiến, đi đầu CNH-HĐH và nòng cốt khối liên minh.",
+      "C": "Là lực lượng lao động trí óc hàn lâm chuyên sâu, chủ yếu đảm nhiệm hoạt động nghiên cứu khoa học và trực tiếp nâng tầm trí tuệ dân tộc.",
+      "D": "Là tầng lớp xã hội mới hình thành sau năm 1986, trực tiếp điều hành các doanh nghiệp thuộc mọi thành phần kinh tế và giải quyết việc làm."
     },
     "answer": "B",
-    "explanation": "Nội dung chính trị của liên minh ở Việt Nam khẳng định giữ vững vai trò lãnh đạo của Đảng Cộng sản Việt Nam, không thực hiện đa đảng đối lập."
+    "explanation": "Giáo trình (mục 3.1) và Bài giảng PTIT (mục 5.3.1) khẳng định: GCCN Việt Nam lãnh đạo cách mạng thông qua đội tiền phong là Đảng Cộng sản Việt Nam, đại diện cho PTSX tiên tiến, đi đầu CNH-HĐH và là lực lượng nòng cốt trong liên minh công - nông - trí thức."
   },
   {
     "id": "c5_55",
     "chapter": 5,
-    "question": "Đâu KHÔNG phải là nội dung văn hóa - xã hội của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH ở Việt Nam?",
+    "question": "Điền các cụm từ còn thiếu vào yêu cầu của Đại hội XIII đối với đội ngũ doanh nhân trong Bài giảng: \"Phát triển đội ngũ doanh nhân lớn mạnh về số lượng, chất lượng, có ..., có chuẩn mực văn hóa, đạo đức tiến bộ và ...\".",
     "options": {
-      "A": "Gắn tăng trưởng kinh tế với phát triển văn hóa, xây dựng con người và thực hiện tiến bộ, công bằng xã hội.",
-      "B": "Nâng cao chất lượng nguồn nhân lực, xóa đói giảm nghèo, chăm sóc sức khỏe và thực hiện tốt an sinh xã hội.",
-      "C": "Cắt giảm đầu tư cho giáo dục và y tế cơ sở để tập trung toàn bộ vốn cho công nghiệp nặng.",
-      "D": "Xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, đồng thời tiếp thu tinh hoa nhân loại."
+      "A": "\"năng lực cạnh tranh tự do tuyệt đối / khả năng chi phối thị trường\"",
+      "B": "\"tư duy kinh doanh tối đa hóa lợi nhuận / quyền tự quyết về vốn đầu tư\"",
+      "C": "\"tinh thần cống hiến cho dân tộc / trình độ quản trị, kinh doanh giỏi\"",
+      "D": "\"kỹ năng điều hành tập trung / cơ chế độc quyền trong các ngành mũi nhọn\""
     },
     "answer": "C",
-    "explanation": "Nội dung văn hóa - xã hội nhấn mạnh nâng cao dân trí, chất lượng nguồn nhân lực, chăm sóc sức khỏe, xóa đói giảm nghèo và bảo đảm an sinh xã hội (không cắt giảm giáo dục, y tế)."
+    "explanation": "Bài giảng PTIT (mục 5.3.1) trích Văn kiện Đại hội XIII: \"phát triển đội ngũ doanh nhân lớn mạnh về số lượng, chất lượng, có tinh thần cống hiến cho dân tộc, có chuẩn mực văn hóa, đạo đức tiến bộ và trình độ quản trị, kinh doanh giỏi\"."
   },
   {
     "id": "c5_56",
@@ -249,15 +249,15 @@
   {
     "id": "c5_60",
     "chapter": 5,
-    "question": "Đâu KHÔNG phải là biểu hiện biến đổi của giai cấp nông dân Việt Nam trong thời kỳ quá độ lên CNXH được nêu ở mục 3.1?",
+    "question": "Theo Bài giảng Chủ nghĩa xã hội khoa học, xét về sự đa dạng cơ cấu của giai cấp công nhân Việt Nam hiện nay, nhận định nào sau đây phản ánh đúng thực tiễn?",
     "options": {
-      "A": "Có xu hướng giảm dần về số lượng và tỷ lệ trong cơ cấu xã hội - giai cấp.",
-      "B": "Một bộ phận chuyển sang lao động trong các khu công nghiệp, dịch vụ và trở thành công nhân.",
-      "C": "Xuất hiện những chủ trang trại lớn, đồng thời vẫn còn nông dân mất đất, làm thuê và phân hóa giàu nghèo.",
-      "D": "Tăng vọt tỷ lệ lên trên 90% dân số và hoàn toàn xóa sạch chênh lệch thu nhập trong nông thôn."
+      "A": "Đa dạng chủ yếu theo địa bàn nông thôn - miền núi, chưa hình thành bộ phận công nhân hiện đại và công nhân tri thức trong nền kinh tế.",
+      "B": "Chỉ phát triển trong khu vực doanh nghiệp nhà nước, chiếm hơn 60% tổng dân số cả nước và chưa có sự phân hóa về thu nhập hay ngành nghề.",
+      "C": "Đang thu hẹp dần về số lượng tuyệt đối do tác động của cách mạng công nghiệp 4.0, không còn phát triển đa dạng theo thành phần kinh tế.",
+      "D": "Đa dạng theo thành phần kinh tế và ngành nghề; công nhân hiện đại, công nhân tri thức lớn mạnh, chiếm khoảng 14% dân số cả nước."
     },
     "answer": "D",
-    "explanation": "Giai cấp nông dân có xu hướng giảm dần về số lượng và tỷ lệ (không tăng lên 90%), đồng thời sự phân hóa giàu nghèo trong nội bộ nông dân ngày càng rõ."
+    "explanation": "Bài giảng PTIT (mục 5.3.1) nêu rõ: GCCN Việt Nam đa dạng theo cả thành phần kinh tế và ngành nghề, công nhân hiện đại và công nhân tri thức (cổ cồn, cổ xanh, cổ vàng) ngày càng lớn mạnh, chiếm khoảng 14% số dân và 27% lực lượng lao động xã hội."
   },
   {
     "id": "c5_61",
@@ -301,28 +301,28 @@
   {
     "id": "c5_64",
     "chapter": 5,
-    "question": "Đâu KHÔNG phải là biện pháp cụ thể trong chính sách xã hội đối với đội ngũ trí thức được nêu ở phương hướng thứ hai?",
+    "question": "Theo Bài giảng Chủ nghĩa xã hội khoa học, yếu tố nào quyết định mối quan hệ hợp tác và gắn bó chặt chẽ giữa các giai cấp, tầng lớp trong cơ cấu xã hội - giai cấp thời kỳ quá độ lên CNXH?",
     "options": {
-      "A": "Tôn trọng và phát huy tự do tư tưởng trong hoạt động nghiên cứu, sáng tạo của đội ngũ trí thức.",
-      "B": "Trọng dụng trí thức trên cơ sở đánh giá đúng phẩm chất, năng lực và kết quả cống hiến.",
-      "C": "Bảo vệ quyền sở hữu trí tuệ, đãi ngộ xứng đáng và có cơ chế đặc biệt thu hút nhân tài.",
-      "D": "Áp đặt cơ chế hành chính cứng nhắc hạn chế tự do sáng tạo khoa học của trí thức."
+      "A": "Họ có cùng mức thu nhập bình quân hằng tháng và cùng đảm nhiệm một vị trí lao động như nhau trong các ngành sản xuất công nghiệp.",
+      "B": "Họ bị ràng buộc bởi các mệnh lệnh hành chính tập trung của nhà nước và không còn tồn tại bất kỳ sự khác biệt nào về sở hữu tài sản.",
+      "C": "Họ cùng chia sẻ chung một tôn giáo, một nguồn gốc huyết thống dân tộc và sinh sống tập trung trong cùng một vùng lãnh thổ đô thị.",
+      "D": "Họ cùng chung sức cải tạo xã hội cũ và xây dựng xã hội mới trên mọi lĩnh vực của đời sống xã hội dưới sự lãnh đạo của Đảng."
     },
     "answer": "D",
-    "explanation": "Chính sách đối với trí thức đề cao tôn trọng và phát huy tự do tư tưởng trong nghiên cứu, sáng tạo — trái ngược hoàn toàn với áp đặt hành chính cứng nhắc."
+    "explanation": "Bài giảng PTIT (mục 5.1.1a) nêu rõ: trong thời kỳ quá độ lên CNXH, yếu tố quyết định mối quan hệ hợp tác và gắn bó chặt chẽ giữa các giai cấp, tầng lớp là họ cùng chung sức cải tạo xã hội cũ và xây dựng xã hội mới trên mọi lĩnh vực dưới sự lãnh đạo của Đảng Cộng sản."
   },
   {
     "id": "c5_65",
     "chapter": 5,
-    "question": "Đâu KHÔNG phải là nội dung của chính sách xã hội đối với phụ nữ được trình bày ở phương hướng thứ hai?",
+    "question": "Trong ba nội dung của liên minh giai cấp, tầng lớp ở Việt Nam, nội dung văn hóa - xã hội được Bài giảng xác định có vị trí và vai trò đặc thù nào?",
     "options": {
-      "A": "Hạn chế phụ nữ tham gia vào cấp ủy Đảng và bộ máy quản lý các cấp.",
-      "B": "Nâng cao trình độ mọi mặt, đời sống vật chất tinh thần và thực hiện tốt bình đẳng giới.",
-      "C": "Nghiên cứu bổ sung, hoàn thiện luật pháp và chính sách đối với lao động nữ.",
-      "D": "Kiên quyết chống tệ nạn xã hội và xử lý nghiêm minh hành vi bạo lực, buôn bán, xâm hại nhân phẩm phụ nữ."
+      "A": "Là nội dung cơ bản, lâu dài tạo điều kiện cho liên minh phát triển bền vững, đưa văn hóa thành nền tảng tinh thần và sức mạnh nội sinh.",
+      "B": "Là nội dung cơ bản quyết định trực tiếp cơ sở vật chất - kỹ thuật và sự phân bổ nguồn lực đầu tư giữa các thành phần kinh tế quốc dân.",
+      "C": "Là nội dung mang tính bổ trợ ngắn hạn, chủ yếu tập trung vào việc bảo tồn các phong tục tập quán cũ mà chưa gắn với tăng trưởng kinh tế.",
+      "D": "Là nội dung có vai trò trực tiếp thay thế nội dung chính trị trong việc giữ vững vai trò lãnh đạo của Đảng và xây dựng Nhà nước pháp quyền."
     },
     "answer": "A",
-    "explanation": "Chính sách đối với phụ nữ nhấn mạnh tăng tỷ lệ phụ nữ tham gia vào cấp ủy và bộ máy quản lý các cấp (không phải hạn chế)."
+    "explanation": "Bài giảng PTIT (mục 5.3.2a) khẳng định: văn hóa thực sự trở thành nền tảng tinh thần vững chắc, là sức mạnh nội sinh quan trọng; nội dung văn hóa - xã hội là nội dung cơ bản, lâu dài tạo điều kiện cho liên minh phát triển bền vững."
   },
   {
     "id": "c5_66",
@@ -366,15 +366,15 @@
   {
     "id": "c5_69",
     "chapter": 5,
-    "question": "Đâu KHÔNG phải là một trong 3 quy luật biến đổi của cơ cấu xã hội - giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "question": "Theo chủ nghĩa Mác - Lênin được trình bày ở quy luật biến đổi thứ hai trong Bài giảng, vì sao trong thời kỳ quá độ lên chủ nghĩa xã hội tất yếu diễn ra sự tồn tại \"đan xen\" giữa yếu tố cũ và yếu tố mới?",
     "options": {
-      "A": "Cơ cấu xã hội - giai cấp tự động đồng nhất hoàn toàn thành một giai cấp duy nhất ngay khi giành chính quyền.",
-      "B": "Cơ cấu xã hội - giai cấp biến đổi gắn liền và bị quy định bởi cơ cấu kinh tế trong thời kỳ quá độ.",
-      "C": "Cơ cấu xã hội - giai cấp biến đổi phức tạp, đa dạng, làm xuất hiện thêm các tầng lớp xã hội mới.",
-      "D": "Cơ cấu xã hội - giai cấp biến đổi trong mối quan hệ vừa đấu tranh, vừa liên minh, dẫn đến xích lại gần nhau."
+      "A": "Vì hình thái KT-XH cộng sản chủ nghĩa được \"thai nghén\" từ trong lòng CNTB nên giai đoạn đầu vẫn còn \"dấu vết của xã hội cũ\" về mọi mặt.",
+      "B": "Vì giai cấp công nhân chủ trương duy trì nguyên vẹn toàn bộ quan hệ bóc lột và cơ cấu giai cấp đối kháng của chủ nghĩa tư bản trong lâu dài.",
+      "C": "Vì trong thời kỳ quá độ, nhà nước xã hội chủ nghĩa hoàn toàn không tiến hành xây dựng các yếu tố kinh tế và xã hội mới mà để phát triển tự phát.",
+      "D": "Vì nền kinh tế thời kỳ quá độ chỉ tồn tại duy nhất thành phần kinh tế nhà nước nhưng vẫn áp dụng cơ chế quản lý phân quyền theo mô hình cũ."
     },
     "answer": "A",
-    "explanation": "Trong TKQĐ, cơ cấu XH-GC không thể tự động đồng nhất ngay thành một giai cấp duy nhất mà biến đổi phức tạp, đa dạng gắn với cơ cấu kinh tế nhiều thành phần."
+    "explanation": "Bài giảng PTIT (mục 5.1.2) nêu rõ: hình thái KT-XH cộng sản chủ nghĩa được \"thai nghén\" từ trong lòng xã hội tư bản chủ nghĩa nên ở giai đoạn đầu vẫn còn những \"dấu vết của xã hội cũ\" về mọi phương diện kinh tế, đạo đức, tinh thần đan xen với yếu tố mới."
   },
   {
     "id": "c5_70",

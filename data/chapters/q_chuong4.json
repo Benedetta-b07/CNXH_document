@@ -210,15 +210,15 @@
   {
     "id": "c4_17",
     "chapter": 4,
-    "question": "Trong thực hiện các chức năng của nhà nước xã hội chủ nghĩa, lĩnh vực nào giữ vai trò then chốt, quyết định so với các nhà nước bóc lột trước đó?",
+    "question": "Điền cụm từ còn thiếu vào định nghĩa sau trong giáo trình: \"Nhà nước xã hội chủ nghĩa là một kiểu nhà nước mà ở đó, sự thống trị chính trị thuộc về (1)..., do cách mạng xã hội chủ nghĩa sản sinh ra và có sứ mệnh (2)..., đưa nhân dân lao động lên địa vị làm chủ trên tất cả các mặt của đời sống xã hội.\"",
     "options": {
-      "A": "Vấn đề quản lý và xây dựng kinh tế nhằm tạo năng suất cao hơn và mang lại cuộc sống tốt đẹp cho đa số nhân dân.",
-      "B": "Chức năng trấn áp bằng bạo lực chính trị nhằm nhanh chóng xóa bỏ mọi thành phần kinh tế ngoài quốc doanh trong xã hội.",
-      "C": "Chức năng đối ngoại và mở rộng ảnh hưởng quân sự nhằm bảo đảm an ninh tuyệt đối trước sự chống phá từ bên ngoài.",
-      "D": "Chức năng phân phối lại thu nhập theo hướng bình quân hóa nhằm thu hẹp ngay lập tức mọi chênh lệch giàu nghèo."
+      "A": "(1) giai cấp công nhân; (2) xây dựng thành công chủ nghĩa xã hội.",
+      "B": "(1) liên minh công - nông; (2) hoàn thiện chế độ phân phối công bằng.",
+      "C": "(1) toàn thể nhân dân lao động; (2) xóa bỏ ngay lập tức mọi giai cấp.",
+      "D": "(1) đội ngũ trí thức tiến bộ; (2) phát triển kinh tế thị trường tự do."
     },
     "answer": "A",
-    "explanation": "Trong nhà nước XHCN, dù vẫn còn chức năng trấn áp nhưng quan trọng hơn cả là tạo ra năng suất sản xuất cao hơn chế độ cũ, vì vậy vấn đề quản lý và xây dựng kinh tế là then chốt, quyết định."
+    "explanation": "Theo mục 2.1.1 giáo trình và mục 4.2.1 bài giảng Chương 4: Nhà nước XHCN là kiểu nhà nước mà ở đó sự thống trị chính trị thuộc về giai cấp công nhân, do cách mạng XHCN sản sinh ra và có sứ mệnh xây dựng thành công CNXH, đưa nhân dân lao động lên địa vị làm chủ trên tất cả các mặt của đời sống xã hội."
   },
   {
     "id": "c4_18",
@@ -340,15 +340,15 @@
   {
     "id": "c4_27",
     "chapter": 4,
-    "question": "Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam có mấy đặc điểm cơ bản được khái quát từ thực tiễn đổi mới?",
+    "question": "Theo giáo trình, khi xác định bản chất của nền dân chủ xã hội chủ nghĩa ở Việt Nam, nội dung nào phản ánh chính xác vai trò \"động lực\" của dân chủ đối với sự nghiệp xây dựng chủ nghĩa xã hội?",
     "options": {
-      "A": "Bốn đặc điểm cơ bản.",
-      "B": "Năm đặc điểm cơ bản.",
-      "C": "Sáu đặc điểm cơ bản.",
-      "D": "Bảy đặc điểm cơ bản."
+      "A": "Xác lập hệ mục tiêu tổng quát là dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+      "B": "Khẳng định bản chất chế độ xã hội chủ nghĩa do nhân dân làm chủ, quyền lực của dân.",
+      "C": "Phát huy sức mạnh của nhân dân, của toàn dân tộc để xây dựng chủ nghĩa xã hội.",
+      "D": "Đặt quyền làm chủ của nhân dân trong sự gắn kết chặt chẽ với kỷ luật, kỷ cương."
     },
     "answer": "C",
-    "explanation": "Từ thực tiễn nhận thức và xây dựng thời kỳ đổi mới, Nhà nước pháp quyền XHCN ở Việt Nam có 6 đặc điểm cơ bản."
+    "explanation": "Theo mục 3.1.2 giáo trình, bản chất dân chủ XHCN ở Việt Nam tách rõ: dân chủ là mục tiêu (dân giàu, nước mạnh, dân chủ, công bằng, văn minh); là bản chất (do nhân dân làm chủ, quyền lực thuộc về nhân dân); và là động lực (phát huy sức mạnh của nhân dân, của toàn dân tộc để xây dựng CNXH)."
   },
   {
     "id": "c4_28",

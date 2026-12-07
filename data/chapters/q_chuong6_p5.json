@@ -1,0 +1,67 @@
+[
+  {
+    "id": "c6_111",
+    "chapter": 6,
+    "question": "Điền cụm từ còn thiếu vào khái niệm trong Bài giảng: 'Dân tộc là một hình thức cộng đồng người ổn định, bền vững hợp thành nhân dân của một quốc gia, có ..., nền kinh tế thống nhất, quốc ngữ chung, có truyền thống văn hóa, truyền thống đấu tranh chung hình thành trong quá trình dựng nước và giữ nước dưới sự quản lý của ...'.",
+    "options": {
+      "A": "lãnh thổ chung / Nhà nước",
+      "B": "địa bàn riêng / chính quyền",
+      "C": "biên giới mở / hệ thống luật",
+      "D": "lãnh thổ rộng / tổ chức đảng"
+    },
+    "answer": "A",
+    "explanation": "Theo Bài giảng (mục 6.1.1 - Khái niệm dân tộc), dân tộc là một hình thức cộng đồng người ổn định, bền vững hợp thành nhân dân của một quốc gia, có lãnh thổ chung, nền kinh tế thống nhất, quốc ngữ chung, có truyền thống văn hóa, truyền thống đấu tranh chung hình thành trong quá trình dựng nước và giữ nước dưới sự quản lý của Nhà nước."
+  },
+  {
+    "id": "c6_112",
+    "chapter": 6,
+    "question": "Điền cụm từ còn thiếu vào luận điểm của chủ nghĩa Mác - Lênin về bản chất tôn giáo trong Giáo trình: 'Tôn giáo là một ... phản ánh ... hiện thực khách quan. Thông qua sự phản ánh đó, các lực lượng tự nhiên và xã hội trở thành siêu nhiên, thần bí'.",
+    "options": {
+      "A": "hệ thống tri thức xã hội / trực tiếp",
+      "B": "hình thái ý thức xã hội / hư ảo",
+      "C": "thiết chế văn hóa / trừu tượng",
+      "D": "phạm trù tâm lý xã hội / gián tiếp"
+    },
+    "answer": "B",
+    "explanation": "Theo Giáo trình (mục 2.1.1) và Bài giảng (mục 6.2.1.a), chủ nghĩa Mác - Lênin khẳng định: tôn giáo là một hình thái ý thức xã hội phản ánh hư ảo hiện thực khách quan; thông qua sự phản ánh đó, các lực lượng tự nhiên và xã hội trở thành siêu nhiên, thần bí."
+  },
+  {
+    "id": "c6_113",
+    "chapter": 6,
+    "question": "Điểm khác biệt cốt lõi giữa khái niệm 'dân tộc - quốc gia' (nation) và 'dân tộc - tộc người' (ethnies) xét về phương diện đặc trưng cấu thành là gì?",
+    "options": {
+      "A": "Quốc gia dân tộc chỉ gồm một tộc người đồng nhất ngôn ngữ; còn tộc người là liên minh của nhiều quốc gia cùng chung lợi ích kinh tế.",
+      "B": "Quốc gia dân tộc được phân định chủ yếu bằng ý thức tự giác tộc người; còn tộc người bắt buộc có nhà nước độc lập và lãnh thổ riêng.",
+      "C": "Quốc gia dân tộc có lãnh thổ chung, kinh tế thống nhất và nhà nước quản lý; còn tộc người phân định qua ngôn ngữ, văn hóa, ý thức tự giác.",
+      "D": "Quốc gia dân tộc chỉ hình thành tại các nước phương Đông cổ đại; còn tộc người chỉ xuất hiện khi phương thức sản xuất tư bản phát triển."
+    },
+    "answer": "C",
+    "explanation": "Theo Giáo trình (mục 1.2) và Bài giảng (mục 6.1.1), dân tộc theo nghĩa rộng (nation) là cộng đồng chính trị - xã hội với 5 đặc trưng (kinh tế, lãnh thổ ổn định, nhà nước độc lập, quốc ngữ chung, văn hóa - tâm lý); còn dân tộc - tộc người (ethnies) có 3 đặc trưng (ngôn ngữ, văn hóa, ý thức tự giác tộc người) và không nhất thiết có nhà nước hay lãnh thổ riêng."
+  },
+  {
+    "id": "c6_114",
+    "chapter": 6,
+    "question": "Vì sao Giáo trình khẳng định 'tôn giáo và tín ngưỡng không đồng nhất, nhưng có giao thoa nhất định'?",
+    "options": {
+      "A": "Vì tín ngưỡng chỉ tồn tại trong xã hội công xã nguyên thủy, còn tôn giáo chỉ ra đời khi xã hội đã xóa bỏ hoàn toàn chế độ tư hữu và giai cấp.",
+      "B": "Vì tín ngưỡng luôn mang bản chất mê tín dị đoan gây hại cho cộng đồng, còn tôn giáo luôn là hệ thống tri thức khoa học phản ánh quy luật tự nhiên.",
+      "C": "Vì cả tín ngưỡng và tôn giáo đều bắt buộc có đủ hệ thống giáo luật chặt chẽ, cơ sở thờ tự tập trung và đội ngũ chức sắc chuyên nghiệp điều hành việc đạo.",
+      "D": "Vì cùng chứa niềm tin vào lực lượng linh thiêng, song tôn giáo đòi hỏi đủ 5 tiêu chí thực thể xã hội còn tín ngưỡng không nhất thiết có đủ."
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình (mục 2.1.1) và Bài giảng (mục 6.2.1.a), tôn giáo với tư cách thực thể xã hội có 5 tiêu chí cơ bản (niềm tin đấng siêu nhiên, hệ thống giáo thuyết, cơ sở thờ tự, tổ chức nhân sự, hệ thống tín đồ); còn tín ngưỡng là hệ thống niềm tin, sự ngưỡng mộ và cách thức thể hiện trước lực lượng linh thiêng (như thờ cúng tổ tiên, thờ anh hùng dân tộc, thờ Mẫu), nên chúng không đồng nhất nhưng có giao thoa nhất định."
+  },
+  {
+    "id": "c6_115",
+    "chapter": 6,
+    "question": "Theo Giáo trình, 'quan hệ dân tộc và tôn giáo' được định nghĩa như thế nào và nguyên tắc giải quyết mối quan hệ này ở Việt Nam hiện nay đòi hỏi điều gì?",
+    "options": {
+      "A": "Là sự liên kết, tác động qua lại, chi phối lẫn nhau trên mọi lĩnh vực; ở Việt Nam phải giải quyết vấn đề tôn giáo trên cơ sở vấn đề dân tộc, bảo vệ lợi ích quốc gia.",
+      "B": "Là mối quan hệ tách biệt song song trong đời sống xã hội; ở Việt Nam cần giải quyết vấn đề dân tộc trên cơ sở lợi ích riêng của từng giáo hội tôn giáo để bảo đảm công bằng.",
+      "C": "Là sự đồng nhất giữa bản sắc tộc người với giáo lý tôn giáo; ở Việt Nam cần đặt quyền tự do truyền đạo của tổ chức tôn giáo lên trên nguyên tắc bảo vệ chủ quyền lãnh thổ.",
+      "D": "Là quan hệ chỉ phát sinh trong lĩnh vực văn hóa tâm linh; ở Việt Nam việc giải quyết chỉ thuộc trách nhiệm của cơ quan quản lý tôn giáo mà không gắn với nhiệm vụ quốc phòng."
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình (mục 3.1 và 3.2), quan hệ dân tộc và tôn giáo là sự liên kết, tác động qua lại, chi phối lẫn nhau giữa dân tộc với tôn giáo trên mọi lĩnh vực đời sống xã hội; ở Việt Nam phải tuân thủ nguyên tắc giải quyết vấn đề tôn giáo trên cơ sở vấn đề dân tộc, tuyệt đối không làm tổn hại đến lợi ích quốc gia - dân tộc."
+  }
+]

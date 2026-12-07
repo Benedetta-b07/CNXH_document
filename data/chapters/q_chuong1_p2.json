@@ -262,15 +262,15 @@
   {
     "id": "c1_61",
     "chapter": 1,
-    "question": "Trong giai đoạn 1924 - 1953, nhân vật nào trực tiếp kế tục lãnh đạo Đảng Cộng sản Liên Xô và có ảnh hưởng lớn nhất đối với Quốc tế III cho đến năm 1943?",
+    "question": "Điền cụm từ còn thiếu: Trong quá trình kế thừa Triết học cổ điển Đức, C.Mác và Ph.Ăngghen nhận thấy triết học của Ph.Hêghen tuy mang thế giới quan ... nhưng chứa đựng hạt nhân hợp lý của phép biện chứng; còn triết học L.Phoiơbắc tuy mang phương pháp luận ... nhưng thấm nhuần quan niệm duy vật.",
     "options": {
-      "A": "J.Xtalin (và năm 1943 G.Đi-mi-Trốp là Chủ tịch Quốc tế III).",
-      "B": "Ph.Ăngghen (và năm 1943 J.Xtalin là Chủ tịch Quốc tế III).",
-      "C": "G.Đi-mi-Trốp (và năm 1943 V.I.Lênin là Chủ tịch Quốc tế III).",
-      "D": "V.I.Lênin (và năm 1943 J.Xtalin là Chủ tịch Quốc tế III)."
+      "A": "duy tâm khách quan — siêu hình",
+      "B": "duy tâm chủ quan — biện chứng duy tâm",
+      "C": "duy vật máy móc — biện chứng tự phát",
+      "D": "nhị nguyên luận — siêu hình cổ đại"
     },
     "answer": "A",
-    "explanation": "Từ 1924 đến 1953, J.Xtalin kế tục là người lãnh đạo cao nhất của Đảng và có ảnh hưởng lớn nhất đối với Quốc tế III cho đến năm 1943 (khi G.Đi-mi-Trốp là Chủ tịch Quốc tế III)."
+    "explanation": "Bài giảng PTIT (mục 1.1.2a) chỉ rõ bảng so sánh: Ph.Hêghen có thế giới quan duy tâm (khách quan) và phương pháp luận biện chứng; L.Phoiơbắc có thế giới quan duy vật và phương pháp luận siêu hình."
   },
   {
     "id": "c1_62",
@@ -353,15 +353,15 @@
   {
     "id": "c1_68",
     "chapter": 1,
-    "question": "Đâu KHÔNG phải là một trong các phương pháp nghiên cứu cụ thể của Chủ nghĩa xã hội khoa học được liệt kê trong giáo trình?",
+    "question": "Điền cụm từ còn thiếu trong nhận định kinh điển của V.I.Lênin đánh giá về chủ nghĩa Mác: 'Học thuyết của Mác là học thuyết ... vì nó là một học thuyết ...'.",
     "options": {
-      "A": "Phương pháp kết hợp logic và lịch sử rút ra quy luật vận động của lịch sử.",
-      "B": "Phương pháp khảo sát và phân tích về mặt chính trị - xã hội theo điều kiện cụ thể.",
-      "C": "Phương pháp so sánh, các phương pháp liên ngành và phương pháp tổng kết thực tiễn.",
-      "D": "Phương pháp thí nghiệm hóa học và giải phẫu sinh học trong phòng thí nghiệm."
+      "A": "bất biến — hoàn chỉnh tuyệt đối",
+      "B": "khoa học — duy vật siêu hình",
+      "C": "cách mạng — phê phán không tưởng",
+      "D": "vạn năng — chính xác"
     },
     "answer": "D",
-    "explanation": "Các phương pháp cụ thể của CNXHKH gồm: kết hợp logic và lịch sử, khảo sát và phân tích CT-XH, so sánh, các phương pháp liên ngành (thống kê, điều tra XHH, mô hình hóa...) và tổng kết thực tiễn."
+    "explanation": "Bài giảng PTIT (mục 1.2.1b) và giáo trình trích dẫn nhận định của V.I.Lênin: 'Học thuyết của Mác là học thuyết vạn năng vì nó là một học thuyết chính xác'."
   },
   {
     "id": "c1_69",
@@ -379,14 +379,14 @@
   {
     "id": "c1_70",
     "chapter": 1,
-    "question": "Đâu KHÔNG phải là một trong những chức năng, nhiệm vụ thuộc đối tượng nghiên cứu của Chủ nghĩa xã hội khoa học?",
+    "question": "Theo mục 1.3.1, Chủ nghĩa xã hội khoa học có chức năng giác ngộ và hướng dẫn giai cấp công nhân thực hiện sứ mệnh lịch sử của mình trong ba thời kỳ nào?",
     "options": {
-      "A": "Chỉ ra luận cứ chính trị - xã hội khẳng định sự thay thế tất yếu của chủ nghĩa tư bản bằng chủ nghĩa xã hội.",
-      "B": "Thiết kế chi tiết kỹ thuật cho từng dây chuyền máy móc sản xuất công nghiệp trong nhà máy.",
-      "C": "Hướng dẫn giai cấp công nhân thực hiện sứ mệnh lịch sử về con đường, hình thức đấu tranh và hệ thống chính trị.",
-      "D": "Phê phán, đấu tranh bác bỏ những trào lưu tư tưởng chống cộng, chống chủ nghĩa xã hội, bảo vệ chủ nghĩa Mác - Lênin."
+      "A": "Đấu tranh kinh tế đòi tăng lương; tham gia nghị viện tư sản giành phiếu bầu; hòa giải lâu dài với giai cấp tư sản.",
+      "B": "Đấu tranh lật đổ giai cấp tư sản giành chính quyền; cải tạo, xây dựng CNXH; phát triển CNXH tiến lên CNCS.",
+      "C": "Thành lập công đoàn tự phát; thực hiện cách mạng dân chủ tư sản kiểu cũ; duy trì nền kinh tế tiểu nông ổn định.",
+      "D": "Xây dựng xã hội không tưởng thí điểm; kêu gọi cải lương từ tầng lớp thượng lưu; xóa bỏ ngay lập tức mọi nhà nước."
     },
     "answer": "B",
-    "explanation": "CNXHKH nghiên cứu quy luật chính trị - xã hội, con đường cải tạo xã hội, hướng dẫn GCCN thực hiện SMLS và phê phán trào lưu chống cộng; không thiết kế kỹ thuật dây chuyền máy móc."
+    "explanation": "Bài giảng PTIT (mục 1.3.1) nêu rõ 3 thời kỳ thực hiện chức năng giác ngộ và hướng dẫn GCCN của CNXHKH: (1) Đấu tranh lật đổ sự thống trị của giai cấp tư sản, giành chính quyền; (2) Thiết lập sự thống trị của GCCN, cải tạo và xây dựng CNXH; (3) Phát triển CNXH tiến lên CNCS."
   }
 ]
