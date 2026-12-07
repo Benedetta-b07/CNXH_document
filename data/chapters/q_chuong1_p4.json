@@ -7,7 +7,7 @@
       "A": "Charles Robert Darwin.",
       "B": "Matthias Jakob Schleiden.",
       "C": "Mikhail Vasilyevich Lomonosov.",
-      "D": "Adam Smith."
+      "D": "Ludwig Andreas Feuerbach."
     },
     "answer": "A",
     "explanation": "Giáo trình nêu 3 phát minh khoa học tự nhiên đầu thế kỷ XIX: Học thuyết Tiến hóa của Charles Robert Darwin, Định luật Bảo toàn và chuyển hóa năng lượng của M.V.Lomonosov và Học thuyết tế bào của M.J.Schleiden."
@@ -43,9 +43,9 @@
     "chapter": 1,
     "question": "Tác phẩm 'Góp phần phê phán triết học pháp quyền của Hêghen - Lời nói đầu (1844)' được C.Mác viết trong khoảng thời gian nào?",
     "options": {
-      "A": "Từ năm 1831 đến năm 1834.",
-      "B": "Từ năm 1836 đến năm 1848.",
-      "C": "Từ năm 1848 đến năm 1852.",
+      "A": "Từ đầu năm 1831 đến cuối năm 1834.",
+      "B": "Từ cuối năm 1836 đến tháng 12 năm 1848.",
+      "C": "Từ đầu năm 1848 đến cuối năm 1852.",
       "D": "Từ cuối năm 1843 đến tháng 4 năm 1844."
     },
     "answer": "D",
@@ -69,10 +69,10 @@
     "chapter": 1,
     "question": "Thời kỳ thứ hai C.Mác và Ph.Ăngghen tiếp tục phát triển toàn diện Chủ nghĩa xã hội khoa học (trên cơ sở tổng kết kinh nghiệm Công xã Pari) kéo dài trong mốc thời gian nào?",
     "options": {
-      "A": "Từ năm 1843 đến năm 1848.",
+      "A": "Từ năm 1843 đến năm 1848 (Tuyên ngôn Đảng Cộng sản).",
       "B": "Từ sau Công xã Pari (1871) đến năm 1895.",
-      "C": "Từ năm 1848 đến năm 1871.",
-      "D": "Từ năm 1895 đến năm 1917."
+      "C": "Từ năm 1848 đến khi Công xã Pari bùng nổ (1871).",
+      "D": "Từ năm 1895 đến khi Cách mạng Tháng Mười Nga nổ ra (1917)."
     },
     "answer": "B",
     "explanation": "Mục 2.1 chia giai đoạn phát triển của C.Mác và Ph.Ăngghen thành 2 thời kỳ: từ 1848 đến Công xã Pari (1871) và thời kỳ sau Công xã Pari đến năm 1895."
@@ -97,7 +97,7 @@
     "options": {
       "A": "V.I.Lênin.",
       "B": "Ph.Ăngghen.",
-      "C": "J.Xtalin.",
+      "C": "Đặng Tiểu Bình.",
       "D": "G.Đi-mi-Trốp."
     },
     "answer": "D",
@@ -108,10 +108,10 @@
     "chapter": 1,
     "question": "Theo Đại hội XVI (năm 2002) của Đảng Cộng sản Trung Quốc, công cuộc cải cách mở cửa ở Trung Quốc chính thức bắt đầu từ hội nghị và mốc thời gian nào?",
     "options": {
-      "A": "Hội nghị Trung ương 3 khóa XI vào cuối năm 1978.",
-      "B": "Đại hội lần thứ I thành lập Đảng ngày 1 tháng 7 năm 1921.",
-      "C": "Đại hội lần thứ XVI của Đảng Cộng sản Trung Quốc năm 2002.",
-      "D": "Đại hội lần thứ XIX của Đảng Cộng sản Trung Quốc năm 2017."
+      "A": "Hội nghị Trung ương 3 khóa XI cuối năm 1978.",
+      "B": "Đại hội lần thứ I thành lập Đảng ngày 1/7/1921.",
+      "C": "Đại hội lần thứ XVI của Đảng Cộng sản Trung Quốc (2002).",
+      "D": "Đại hội lần thứ XIX của Đảng Cộng sản Trung Quốc (2017)."
     },
     "answer": "A",
     "explanation": "Văn kiện Đại hội XVI (2002) của ĐCSTQ nêu rõ công cuộc cải cách mở cửa và phát triển kinh tế thị trường XHCN bắt đầu từ Hội nghị Trung ương 3 khóa XI cuối năm 1978."
@@ -121,10 +121,10 @@
     "chapter": 1,
     "question": "Chủ đề 'Quyết thắng xây dựng toàn diện xã hội khá giả, giành thắng lợi vĩ đại chủ nghĩa xã hội đặc sắc Trung Quốc thời đại mới' thuộc văn kiện Đại hội nào của Đảng Cộng sản Trung Quốc?",
     "options": {
-      "A": "Đại hội XVI (năm 2002).",
-      "B": "Đại hội XVII (năm 2007).",
-      "C": "Đại hội XIX (năm 2017).",
-      "D": "Hội nghị Trung ương 3 khóa XI (năm 1978)."
+      "A": "Đại hội đại biểu toàn quốc lần thứ XVI (năm 2002).",
+      "B": "Đại hội đại biểu toàn quốc lần thứ XVII (năm 2007).",
+      "C": "Đại hội đại biểu toàn quốc lần thứ XIX (năm 2017).",
+      "D": "Hội nghị Trung ương 3 khóa XI (cuối năm 1978)."
     },
     "answer": "C",
     "explanation": "Mục 2.3 nêu rõ: Đại hội XIX (2017) của ĐCSTQ có chủ đề 'Quyết thắng xây dựng toàn diện xã hội khá giả, giành thắng lợi vĩ đại chủ nghĩa xã hội đặc sắc Trung Quốc thời đại mới', hướng tới mục tiêu năm 2050."

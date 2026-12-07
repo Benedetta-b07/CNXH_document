@@ -4,10 +4,10 @@
     "chapter": 3,
     "question": "Chủ nghĩa xã hội (Socialism) được hiểu theo mấy nghĩa cơ bản?",
     "options": {
-      "A": "Hai nghĩa: phong trào thực tiễn và chế độ chính trị.",
-      "B": "Ba nghĩa: trào lưu tư tưởng, khoa học và học thuyết kinh tế.",
+      "A": "Hai nghĩa: phong trào thực tiễn đấu tranh của nhân dân lao động và một chế độ chính trị xã hội.",
+      "B": "Ba nghĩa: trào lưu tư tưởng lý luận, một khoa học xã hội và một học thuyết kinh tế chính trị.",
       "C": "Bốn nghĩa: phong trào thực tiễn, trào lưu tư tưởng, một khoa học và một chế độ xã hội.",
-      "D": "Năm nghĩa: triết học, kinh tế học, luật học, văn hóa học và chế độ chính trị."
+      "D": "Năm nghĩa: phong trào thực tiễn, trào lưu tư tưởng, khoa học, triết học và một chế độ xã hội."
     },
     "answer": "C",
     "explanation": "Chủ nghĩa xã hội được hiểu theo 4 nghĩa: phong trào thực tiễn, trào lưu tư tưởng lý luận, một khoa học (CNXHKH) và một chế độ xã hội tốt đẹp."
@@ -18,9 +18,9 @@
     "question": "Theo C.Mác và Ph.Ăngghen, hình thái kinh tế - xã hội cộng sản chủ nghĩa phát triển từ thấp lên cao qua mấy giai đoạn?",
     "options": {
       "A": "Hai giai đoạn: giai đoạn thấp (CNXH) và giai đoạn cao (giai đoạn cộng sản chủ nghĩa).",
-      "B": "Ba giai đoạn: giai đoạn tiền tư bản, giai đoạn tư bản nhà nước và giai đoạn cộng sản.",
-      "C": "Một giai đoạn duy nhất tiến thẳng từ xã hội tư bản sang xã hội cộng sản hoàn chỉnh.",
-      "D": "Bốn giai đoạn tương ứng với bốn cuộc cách mạng công nghiệp trong lịch sử nhân loại."
+      "B": "Ba giai đoạn: thời kỳ quá độ, giai đoạn thấp (CNXH) và giai đoạn cao (cộng sản chủ nghĩa).",
+      "C": "Hai giai đoạn: giai đoạn tư bản nhà nước và giai đoạn xã hội cộng sản chủ nghĩa hoàn chỉnh.",
+      "D": "Ba giai đoạn: giai đoạn tiền xã hội chủ nghĩa, giai đoạn xã hội chủ nghĩa và hậu công nghiệp."
     },
     "answer": "A",
     "explanation": "C.Mác và Ph.Ăngghen cho rằng hình thái KT-XH cộng sản chủ nghĩa phát triển từ thấp lên cao qua 2 giai đoạn: giai đoạn thấp và giai đoạn cao (cộng sản chủ nghĩa); giữa CNTB và CNCS là thời kỳ quá độ."
@@ -30,10 +30,10 @@
     "chapter": 3,
     "question": "Theo C.Mác, nhà nước của thời kỳ quá độ chính trị từ chủ nghĩa tư bản lên chủ nghĩa cộng sản là gì?",
     "options": {
-      "A": "Nhà nước cộng hòa nghị viện tư sản đa đảng đại diện cho mọi giai cấp.",
+      "A": "Nền cộng hòa nghị viện của liên minh tư sản - vô sản.",
       "B": "Nền chuyên chính cách mạng của giai cấp vô sản.",
-      "C": "Nhà nước quân chủ lập hiến kết hợp với bộ máy hành chính phong kiến.",
-      "D": "Nhà nước tự quản phi giai cấp đã xóa bỏ hoàn toàn mọi chức năng trấn áp."
+      "C": "Nền dân chủ tự quản không còn mang tính giai cấp.",
+      "D": "Nền chuyên chính dân chủ của giai cấp nông dân lao động."
     },
     "answer": "B",
     "explanation": "C.Mác khẳng định: thích ứng với thời kỳ quá độ chính trị từ CNTB lên CNCS, nhà nước của thời kỳ ấy không thể là cái gì khác hơn là nền chuyên chính cách mạng của giai cấp vô sản."
@@ -43,9 +43,9 @@
     "chapter": 3,
     "question": "Từ thực tiễn nước Nga, V.I.Lênin nhận định như thế nào về thời kỳ quá độ đối với những nước chưa có chủ nghĩa tư bản phát triển cao?",
     "options": {
-      "A": "Có thể bỏ qua hoàn toàn thời kỳ quá độ để bước ngay vào giai đoạn cộng sản chủ nghĩa.",
-      "B": "Chỉ cần một thời kỳ quá độ rất ngắn gọn kéo dài vài năm về mặt hành chính.",
-      "C": "Không thể tiến lên chủ nghĩa xã hội nếu chưa trải qua hàng trăm năm chủ nghĩa tư bản.",
+      "A": "Có thể bỏ qua hoàn toàn thời kỳ quá độ để bước ngay vào giai đoạn cao của hình thái kinh tế - xã hội cộng sản.",
+      "B": "Chỉ cần trải qua thời kỳ quá độ ngắn ngủi về chính trị trước khi chuyển thẳng sang nền kinh tế cộng sản hoàn chỉnh.",
+      "C": "Không thể bắt đầu thời kỳ quá độ lên chủ nghĩa xã hội nếu chưa hoàn thành trọn vẹn giai đoạn tư bản phát triển cao.",
       "D": "Cần phải có thời kỳ quá độ khá lâu dài từ chủ nghĩa tư bản lên chủ nghĩa xã hội — 'những cơn đau đẻ kéo dài'."
     },
     "answer": "D",
@@ -57,9 +57,9 @@
     "question": "Mâu thuẫn kinh tế cơ bản trong lòng chủ nghĩa tư bản dẫn đến sự ra đời tất yếu của chủ nghĩa xã hội là gì?",
     "options": {
       "A": "Mâu thuẫn giữa tính chất xã hội hóa cao của lực lượng sản xuất với chế độ chiếm hữu tư nhân TBCN về TLSX.",
-      "B": "Mâu thuẫn giữa nền sản xuất nông nghiệp lạc hậu với nhu cầu tiêu dùng hàng xa xỉ của tầng lớp quý tộc.",
-      "C": "Mâu thuẫn giữa tốc độ gia tăng dân số tự nhiên với diện tích đất đai canh tác có hạn trên toàn cầu.",
-      "D": "Mâu thuẫn giữa sự phát triển của thương mại quốc tế với chính sách tiền tệ của các ngân hàng trung ương."
+      "B": "Mâu thuẫn giữa trình độ thấp của lực lượng sản xuất với chế độ công hữu xã hội về tư liệu sản xuất.",
+      "C": "Mâu thuẫn giữa tính phân tán của lực lượng sản xuất với chế độ sở hữu nhà nước TBCN về TLSX.",
+      "D": "Mâu thuẫn giữa nguyên tắc phân phối theo lao động với chính sách thuế của nhà nước tư sản."
     },
     "answer": "A",
     "explanation": "Mâu thuẫn giữa tính chất xã hội hóa của LLSX với chế độ chiếm hữu tư nhân TBCN đối với TLSX là mâu thuẫn kinh tế cơ bản của CNTB, biểu hiện về xã hội là mâu thuẫn giữa GCCN và GCTS."
@@ -69,10 +69,10 @@
     "chapter": 3,
     "question": "Tiền đề kinh tế - xã hội dẫn tới sự sụp đổ không tránh khỏi của chủ nghĩa tư bản là gì?",
     "options": {
-      "A": "Sự cạn kiệt hoàn toàn nguồn tài nguyên thiên nhiên và sự suy giảm thương mại thế giới.",
+      "A": "Sự suy thoái không ngừng của lực lượng sản xuất và sự thu hẹp về quy mô, tỷ trọng của giai cấp công nhân công nghiệp.",
       "B": "Sự phát triển mạnh mẽ của lực lượng sản xuất và sự trưởng thành về số lượng, chất lượng của giai cấp công nhân.",
-      "C": "Sự tự nguyện chuyển giao tư liệu sản xuất của các tập đoàn tư bản độc quyền cho nhà nước.",
-      "D": "Sự bùng nổ của các cuộc chiến tranh sắc tộc và xung đột tôn giáo tại các nước châu Âu."
+      "C": "Sự tự nguyện cải cách quan hệ sản xuất của giai cấp tư sản và sự phát triển của tầng lớp trí thức tiểu tư sản.",
+      "D": "Sự phát triển độc lập của kinh tế nông nghiệp và sự liên minh chặt chẽ giữa giai cấp nông dân với tầng lớp tiểu thương."
     },
     "answer": "B",
     "explanation": "Sự phát triển về lực lượng sản xuất và sự trưởng thành của giai cấp công nhân (đánh dấu bằng sự ra đời của Đảng Cộng sản) là tiền đề kinh tế - xã hội dẫn tới sự sụp đổ không tránh khỏi của CNTB."
@@ -82,10 +82,10 @@
     "chapter": 3,
     "question": "Hình thái kinh tế - xã hội cộng sản chủ nghĩa được hình thành thông qua con đường nào?",
     "options": {
-      "A": "Tự phát hình thành dần dần bên trong lòng xã hội tư bản mà không cần đấu tranh chính trị.",
-      "B": "Hình thành nhờ các cuộc cải cách pháp lý do nghị viện tư sản tự nguyện ban hành.",
+      "A": "Hình thành tự phát trong lòng xã hội tư bản nhờ sự phát triển tuần tự của lực lượng sản xuất hiện đại.",
+      "B": "Hình thành thông qua cải lương nghị viện dưới sự điều hành của liên minh các đảng phái dân chủ tư sản.",
       "C": "Hình thành thông qua cách mạng vô sản dưới sự lãnh đạo của Đảng Cộng sản, trên thực tế bằng bạo lực cách mạng.",
-      "D": "Hình thành thông qua các hiệp ước kinh tế ký kết giữa các nước tư bản phát triển với nhau."
+      "D": "Hình thành thông qua cuộc cách mạng dân chủ tư sản kiểu cũ do giai cấp nông dân và trí thức lãnh đạo."
     },
     "answer": "C",
     "explanation": "Hình thái KT-XH cộng sản chủ nghĩa không tự nhiên ra đời mà chỉ hình thành thông qua cách mạng vô sản dưới sự lãnh đạo của Đảng Cộng sản, trên thực tế bằng bạo lực cách mạng (con đường hòa bình về lý thuyết rất hiếm và thực tế chưa xảy ra)."
@@ -95,9 +95,9 @@
     "chapter": 3,
     "question": "Đặc trưng nào thể hiện thuộc tính bản chất của chủ nghĩa xã hội — xã hội vì con người và do con người?",
     "options": {
-      "A": "Chủ nghĩa xã hội duy trì vĩnh viễn chế độ tư hữu tư bản chủ nghĩa để kích thích cạnh tranh.",
-      "B": "Chủ nghĩa xã hội tập trung toàn bộ quyền lực quản lý vào tay một nhóm chuyên gia kỹ trị.",
-      "C": "Chủ nghĩa xã hội chỉ chú trọng phát triển công nghiệp nặng mà chưa quan tâm đời sống tinh thần.",
+      "A": "Chủ nghĩa xã hội là xã hội do tầng lớp trí thức kỹ trị quản lý với chế độ hành chính tập trung.",
+      "B": "Chủ nghĩa xã hội là xã hội do giai cấp công nhân độc quyền lãnh đạo và loại trừ các tầng lớp khác.",
+      "C": "Chủ nghĩa xã hội là xã hội do nhà nước điều hành toàn bộ đời sống kinh tế thay cho nhân dân lao động.",
       "D": "Chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ với chế độ chính trị dân chủ."
     },
     "answer": "D",
@@ -109,9 +109,9 @@
     "question": "Theo đặc trưng về phương diện kinh tế, chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên cơ sở nào?",
     "options": {
       "A": "Lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu.",
-      "B": "Lao động thủ công phân tán và chế độ sở hữu tư nhân tuyệt đối về ruộng đất.",
-      "C": "Kinh tế tự cung tự cấp khép kín và hệ thống phân phối bình quân chủ nghĩa.",
-      "D": "Sự độc quyền của các tập đoàn tư bản tư nhân và thị trường tự do không có sự quản lý."
+      "B": "Lực lượng sản xuất hiện đại và chế độ tư hữu tuyệt đối về mọi tài sản.",
+      "C": "Lực lượng sản xuất thủ công và chế độ công hữu về tư liệu tiêu dùng.",
+      "D": "Lực lượng sản xuất công nghiệp và chế độ độc quyền tư bản tư nhân."
     },
     "answer": "A",
     "explanation": "Đặc trưng thứ ba (về kinh tế): CNXH có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu (được xác lập từng bước, không thể thủ tiêu ngay lập tức chế độ tư hữu)."
@@ -121,10 +121,10 @@
     "chapter": 3,
     "question": "Đối với các nước chưa trải qua CNTB đi lên CNXH, V.I.Lênin chỉ ra cách thức phát triển lực lượng sản xuất và học hỏi nước ngoài như thế nào?",
     "options": {
-      "A": "Đóng cửa hoàn toàn với bên ngoài để tự nghiên cứu lại toàn bộ thành tựu khoa học kỹ thuật.",
+      "A": "Phải xóa bỏ ngay mọi hình thức kinh tế tư bản nhà nước và tự lực xây dựng lại toàn bộ nền tảng khoa học - kỹ thuật từ đầu.",
       "B": "Phải 'bắc những chiếc cầu nhỏ vững chắc' xuyên qua CNTB nhà nước và 'dùng cả hai tay mà lấy những cái tốt của nước ngoài'.",
-      "C": "Xóa bỏ ngay lập tức mọi hình thức kinh tế hàng hóa nhỏ và tư bản nhà nước trong năm đầu tiên.",
-      "D": "Sao chép nguyên xi toàn bộ thể chế chính trị và quan hệ sản xuất của các nước tư bản Tây Âu."
+      "C": "Phải chuyển thẳng từ kinh tế tự cung tự cấp lên sản xuất lớn XHCN mà không cần sử dụng các bước trung gian hay hợp tác quốc tế.",
+      "D": "Phải áp dụng nguyên vẹn mô hình chính trị, quan hệ sở hữu tư nhân và phương thức quản lý thị trường tự do của các nước Tây Âu."
     },
     "answer": "B",
     "explanation": "Theo V.I.Lênin, các nước chưa trải qua CNTB đi lên CNXH phải 'bắc những chiếc cầu nhỏ vững chắc' xuyên qua CNTB nhà nước và học hỏi nước phát triển theo cách 'Dùng cả hai tay mà lấy những cái tốt của nước ngoài'."
@@ -134,10 +134,10 @@
     "chapter": 3,
     "question": "Trong chủ nghĩa xã hội, vai trò của văn hóa được xác định như thế nào?",
     "options": {
-      "A": "Chỉ là hoạt động giải trí phụ trợ, tách rời khỏi mục tiêu phát triển kinh tế - xã hội.",
-      "B": "Là lĩnh vực cần xóa bỏ toàn bộ các giá trị truyền thống để xây dựng nền văn hóa hoàn toàn mới.",
+      "A": "Là lĩnh vực giải trí thứ yếu của đời sống tinh thần, chỉ được ưu tiên đầu tư sau khi hoàn thành hiện đại hóa kinh tế.",
+      "B": "Là bộ phận kiến trúc thượng tầng thuần túy, đòi hỏi xóa bỏ toàn bộ giá trị truyền thống để xây dựng hệ giá trị mới.",
       "C": "Là nền tảng tinh thần của xã hội, mục tiêu, động lực phát triển, hun đúc con người chân, thiện, mỹ.",
-      "D": "Là công cụ tuyên truyền tạm thời chỉ tồn tại trong giai đoạn đầu giành chính quyền."
+      "D": "Là công cụ tuyên truyền tư tưởng mang tính giai đoạn, chủ yếu phục vụ nhiệm vụ chính trị trong thời kỳ giành chính quyền."
     },
     "answer": "C",
     "explanation": "Đặc trưng thứ năm: CNXH có nền văn hóa phát triển cao, kế thừa văn hóa dân tộc và tinh hoa nhân loại; văn hóa là nền tảng tinh thần, mục tiêu, động lực phát triển, hun đúc con người chân, thiện, mỹ."
@@ -147,9 +147,9 @@
     "chapter": 3,
     "question": "Sự khác biệt căn bản giữa quan điểm của chủ nghĩa Mác - Lênin với chủ nghĩa dân tộc cực đoan trong giải quyết vấn đề dân tộc thể hiện ở điểm nào?",
     "options": {
-      "A": "Đề cao tuyệt đối lợi ích của dân tộc lớn và áp đặt văn hóa lên các dân tộc thiểu số.",
-      "B": "Tách biệt hoàn toàn vấn đề dân tộc khỏi vấn đề giai cấp và phong trào công nhân quốc tế.",
-      "C": "Hạn chế quan hệ hữu nghị với các nước khác để bảo toàn bản sắc dân tộc khép kín.",
+      "A": "Đề cao lợi ích riêng của dân tộc đa số, từng bước đồng hóa văn hóa các dân tộc thiểu số nhằm tạo sự thống nhất tuyệt đối về kinh tế và pháp lý.",
+      "B": "Tách rời hoàn toàn vấn đề giải phóng dân tộc khỏi lợi ích giai cấp công nhân, ưu tiên chủ quyền khép kín thay vì liên hiệp công nhân quốc tế.",
+      "C": "Thừa nhận quyền bình đẳng hình thức về pháp lý giữa các dân tộc nhưng hạn chế quyền tự quyết chính trị và sự hợp tác kinh tế - văn hóa quốc tế.",
       "D": "Xây dựng cộng đồng dân tộc bình đẳng, đoàn kết, tự quyết và liên hiệp công nhân các dân tộc trên cơ sở kinh tế - xã hội, văn hóa, pháp lý."
     },
     "answer": "D",
@@ -161,9 +161,9 @@
     "question": "Các nhà sáng lập chủ nghĩa xã hội khoa học phân biệt hai loại hình quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản là gì?",
     "options": {
       "A": "Quá độ trực tiếp (ở nước đã qua CNTB phát triển) và quá độ gián tiếp (ở nước chưa qua CNTB phát triển).",
-      "B": "Quá độ kinh tế (chỉ cải cách sản xuất) và quá độ văn hóa (chỉ cải cách hệ tư tưởng).",
-      "C": "Quá độ hòa bình (thông qua bầu cử) và quá độ tự phát (không cần sự lãnh đạo của Đảng).",
-      "D": "Quá độ ngắn hạn (dưới 10 năm) và quá độ vĩnh viễn (không bao giờ đạt tới CNXH)."
+      "B": "Quá độ kinh tế (cải biến quan hệ sản xuất trước) và quá độ chính trị (cải biến nhà nước sau).",
+      "C": "Quá độ hòa bình (thông qua cải cách nghị viện) và quá độ bạo lực (thông qua khởi nghĩa vũ trang).",
+      "D": "Quá độ tự phát (ở các nước công nghiệp Tây Âu) và quá độ tự giác (ở các nước nông nghiệp)."
     },
     "answer": "A",
     "explanation": "Có 2 loại quá độ: quá độ trực tiếp (đối với nước đã trải qua CNTB phát triển — đến nay chưa từng diễn ra) và quá độ gián tiếp (đối với nước chưa trải qua CNTB phát triển như Liên Xô, Đông Âu, Trung Quốc, Việt Nam)."
@@ -173,10 +173,10 @@
     "chapter": 3,
     "question": "Trong lịch sử cho đến nay, hình thức quá độ nào đã và đang diễn ra trên thực tế tại các nước như Liên Xô trước đây, Trung Quốc và Việt Nam?",
     "options": {
-      "A": "Quá độ trực tiếp từ chủ nghĩa tư bản phát triển cao lên chủ nghĩa cộng sản.",
+      "A": "Quá độ trực tiếp từ những nước đã trải qua chủ nghĩa tư bản phát triển cao.",
       "B": "Quá độ gián tiếp từ những nước chưa trải qua chủ nghĩa tư bản phát triển.",
-      "C": "Quá độ tự phát không thông qua chính quyền nhà nước chuyên chính vô sản.",
-      "D": "Quá độ khép kín hoàn toàn tách biệt với quá trình toàn cầu hóa quốc tế."
+      "C": "Quá độ song song từ cả nền kinh tế phong kiến lẫn tư bản độc quyền nhà nước.",
+      "D": "Quá độ trực tiếp không cần thông qua thời kỳ tồn tại kinh tế nhiều thành phần."
     },
     "answer": "B",
     "explanation": "Cho đến nay, quá độ trực tiếp chưa từng diễn ra; Liên Xô và các nước Đông Âu trước đây, Trung Quốc, Việt Nam và một số nước XHCN khác đều trải qua thời kỳ quá độ gián tiếp."
@@ -186,10 +186,10 @@
     "chapter": 3,
     "question": "Đặc điểm bao trùm của xã hội trong thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
     "options": {
-      "A": "Xã hội đã hoàn toàn xóa sạch mọi tàn dư kinh tế, đạo đức, tinh thần của chế độ cũ.",
-      "B": "Xã hội chỉ tồn tại duy nhất thành phần kinh tế xã hội chủ nghĩa và không còn đấu tranh giai cấp.",
+      "A": "Xã hội đã hoàn toàn xóa bỏ mọi tàn dư kinh tế, tư tưởng của xã hội cũ và phát triển trên cơ sở XHCN.",
+      "B": "Xã hội chỉ còn tồn tại các quan hệ sản xuất xã hội chủ nghĩa và đã chấm dứt hoàn toàn đấu tranh giai cấp.",
       "C": "Xã hội có sự đan xen giữa nhiều tàn dư của xã hội cũ với những yếu tố mới mang tính chất XHCN.",
-      "D": "Xã hội giữ nguyên toàn bộ kiến trúc thượng tầng tư bản chủ nghĩa cho đến khi kinh tế phát triển cao."
+      "D": "Xã hội bảo lưu nguyên vẹn cơ cấu kinh tế và kiến trúc thượng tầng tư bản chủ nghĩa trong suốt thời kỳ quá độ."
     },
     "answer": "C",
     "explanation": "Xã hội thời kỳ quá độ là xã hội có sự đan xen của nhiều tàn dư về kinh tế, đạo đức, tinh thần của xã hội cũ và những yếu tố mới mang tính chất XHCN mới phát sinh, chưa phát triển trên cơ sở của chính nó."
@@ -199,9 +199,9 @@
     "chapter": 3,
     "question": "Thời kỳ quá độ lên chủ nghĩa xã hội bắt đầu và kết thúc vào thời điểm nào?",
     "options": {
-      "A": "Bắt đầu từ khi cách mạng công nghiệp nổ ra đến khi Đảng Cộng sản được thành lập.",
-      "B": "Bắt đầu từ khi xóa bỏ hoàn toàn chế độ tư hữu đến khi xây dựng xong chủ nghĩa cộng sản.",
-      "C": "Bắt đầu từ khi tiến hành công nghiệp hóa đến khi hoàn thành hội nhập kinh tế quốc tế.",
+      "A": "Bắt đầu từ khi Đảng Cộng sản được thành lập ở một quốc gia đến khi hoàn thành cuộc cách mạng dân chủ tư sản.",
+      "B": "Bắt đầu từ khi xóa bỏ hoàn toàn chế độ tư hữu về tư liệu sản xuất đến khi bước vào giai đoạn cao của CNCS.",
+      "C": "Bắt đầu từ khi giai cấp công nhân phát động tổng bãi công đến khi thiết lập xong nền kinh tế công nghiệp hóa.",
       "D": "Bắt đầu từ khi giai cấp công nhân và nhân dân lao động giành được chính quyền đến khi xây dựng thành công CNXH."
     },
     "answer": "D",
@@ -213,9 +213,9 @@
     "question": "Tương ứng với thực tiễn nước Nga trong thời kỳ quá độ, V.I.Lênin đã chỉ ra sự tồn tại của mấy thành phần kinh tế?",
     "options": {
       "A": "5 thành phần: kinh tế gia trưởng, hàng hóa nhỏ, tư bản, tư bản nhà nước và xã hội chủ nghĩa.",
-      "B": "3 thành phần: kinh tế nhà nước, kinh tế tập thể và kinh tế có vốn đầu tư nước ngoài.",
-      "C": "2 thành phần đối lập duy nhất: kinh tế tư bản tư nhân và kinh tế quốc doanh xã hội chủ nghĩa.",
-      "D": "4 thành phần: kinh tế phong kiến, kinh tế công xã, kinh tế thương mại và kinh tế dịch vụ."
+      "B": "4 thành phần: kinh tế gia trưởng, hàng hóa nhỏ, tư bản tư nhân và kinh tế quốc doanh xã hội chủ nghĩa.",
+      "C": "5 thành phần: kinh tế phong kiến, tiểu nông tự cấp, tư bản độc quyền, tập thể và kinh tế nhà nước XHCN.",
+      "D": "6 thành phần: kinh tế gia trưởng, hàng hóa nhỏ, tư bản, tư bản nhà nước, kinh tế tập thể và xã hội chủ nghĩa."
     },
     "answer": "A",
     "explanation": "Tương ứng với nước Nga, V.I.Lênin chỉ ra thời kỳ quá độ tồn tại 5 thành phần kinh tế: kinh tế gia trưởng, kinh tế hàng hóa nhỏ, kinh tế tư bản, kinh tế tư bản nhà nước và kinh tế xã hội chủ nghĩa."
@@ -225,10 +225,10 @@
     "chapter": 3,
     "question": "Trên lĩnh vực chính trị của thời kỳ quá độ lên chủ nghĩa xã hội, cuộc đấu tranh giai cấp diễn ra với điều kiện, nội dung và hình thức mới nào?",
     "options": {
-      "A": "GCCN chưa có chính quyền; nội dung là bãi công kinh tế; hình thức chủ yếu là đấu tranh nghị viện.",
+      "A": "GCCN chưa cầm quyền; nội dung trọng tâm là bãi công đòi tăng lương; hình thức cơ bản là đấu tranh nghị viện kết hợp cải cách pháp lý tư sản.",
       "B": "GCCN đã cầm quyền; nội dung xây dựng toàn diện xã hội mới (trọng tâm nhà nước có tính kinh tế); hình thức cơ bản là hòa bình tổ chức xây dựng.",
-      "C": "GCTS vẫn giữ quyền thống trị; nội dung là chia sẻ lợi nhuận; hình thức là thương lượng hòa giải.",
-      "D": "Không còn đấu tranh giai cấp vì giai cấp tư sản đã hoàn toàn thất bại và biến mất ngay lập tức."
+      "C": "GCCN liên minh chia sẻ quyền lực với GCTS; nội dung là điều hòa lợi ích kinh tế; hình thức cơ bản là thương lượng song phương trong bộ máy nhà nước.",
+      "D": "GCCN đã cầm quyền; nội dung duy nhất là trấn áp bằng vũ lực tàn dư chế độ cũ; hình thức cơ bản là duy trì thiết quân luật trong suốt thời kỳ quá độ."
     },
     "answer": "B",
     "explanation": "Trong TKQĐ, cuộc đấu tranh giai cấp diễn ra trong điều kiện mới (GCCN cầm quyền), nội dung mới (xây dựng toàn diện xã hội mới, trọng tâm là xây dựng nhà nước có tính kinh tế) và hình thức mới (cơ bản là hòa bình tổ chức xây dựng)."
@@ -238,10 +238,10 @@
     "chapter": 3,
     "question": "Trên lĩnh vực tư tưởng - văn hóa trong thời kỳ quá độ lên chủ nghĩa xã hội, tình trạng nào tồn tại tất yếu?",
     "options": {
-      "A": "Chỉ còn duy nhất hệ tư tưởng vô sản, không còn sự ảnh hưởng của tư tưởng tư sản.",
-      "B": "Tư tưởng phong kiến và tư tưởng tư sản hoàn toàn chi phối đời sống tinh thần xã hội.",
+      "A": "Chỉ còn tồn tại duy nhất hệ tư tưởng vô sản, đã loại trừ hoàn toàn ảnh hưởng của tư tưởng tư sản.",
+      "B": "Còn tồn tại nhiều tư tưởng khác nhau, nhưng chủ yếu là tư tưởng phong kiến và tư tưởng tiểu tư sản.",
       "C": "Còn tồn tại nhiều tư tưởng khác nhau, chủ yếu là tư tưởng vô sản và tư tưởng tư sản.",
-      "D": "Xóa bỏ hoàn toàn việc tiếp thu tinh hoa văn hóa nhân loại để bảo vệ tư tưởng vô sản."
+      "D": "Hệ tư tưởng tư sản vẫn giữ vai trò chi phối tuyệt đối đời sống tinh thần và văn hóa của toàn xã hội."
     },
     "answer": "C",
     "explanation": "Trên lĩnh vực tư tưởng - văn hóa, TKQĐ còn tồn tại nhiều tư tưởng khác nhau, chủ yếu là tư tưởng vô sản và tư tưởng tư sản; GCCN thông qua Đảng từng bước xây dựng nền văn hóa mới XHCN."
@@ -251,9 +251,9 @@
     "chapter": 3,
     "question": "Về phương diện xã hội trong thời kỳ quá độ lên chủ nghĩa xã hội, việc thiết lập công bằng xã hội dựa trên nguyên tắc phân phối nào là chủ đạo?",
     "options": {
-      "A": "Phân phối hoàn toàn theo nhu cầu cá nhân không phân biệt mức độ đóng góp lao động.",
-      "B": "Phân phối bình quân tuyệt đối cho mọi thành viên xã hội để xóa nhanh chênh lệch thu nhập.",
-      "C": "Phân phối chủ yếu theo tỷ lệ sở hữu vốn tư bản và địa vị hành chính trong xã hội.",
+      "A": "Phân phối theo nhu cầu là chủ đạo, gắn với xóa bỏ ngay lập tức mọi chênh lệch thu nhập trong xã hội.",
+      "B": "Phân phối bình quân tuyệt đối là chủ đạo, gắn với thu hẹp mọi hình thức sở hữu ngoài quốc doanh.",
+      "C": "Phân phối theo vốn góp và tài sản là chủ đạo, gắn với khuyến khích cạnh tranh tự do không điều tiết.",
       "D": "Phân phối theo lao động là chủ đạo, gắn với đấu tranh chống áp bức, bất công và tệ nạn xã hội."
     },
     "answer": "D",
@@ -265,9 +265,9 @@
     "question": "Điểm xuất phát lịch sử khi Việt Nam bước vào thời kỳ quá độ lên chủ nghĩa xã hội có đặc trưng cơ bản nào?",
     "options": {
       "A": "Xuất phát từ một xã hội vốn là thuộc địa, nửa phong kiến, lực lượng sản xuất rất thấp và chịu hậu quả chiến tranh nặng nề.",
-      "B": "Xuất phát từ một nước công nghiệp tư bản phát triển cao có cơ sở vật chất - kỹ thuật hiện đại sẵn có.",
-      "C": "Xuất phát trong điều kiện hòa bình lâu dài, không còn bất kỳ tàn dư thực dân, phong kiến hay thế lực thù địch nào.",
-      "D": "Xuất phát khi cuộc cách mạng khoa học - công nghệ thế giới đã chững lại và không có xu thế quốc tế hóa."
+      "B": "Xuất phát từ một xã hội tư bản chủ nghĩa phát triển trung bình, lực lượng sản xuất công nghiệp tương đối đồng bộ.",
+      "C": "Xuất phát từ một xã hội độc lập lâu dài, không còn tàn dư thực dân, phong kiến và ít chịu tác động của chiến tranh.",
+      "D": "Xuất phát từ một nước nông nghiệp đã hoàn thành cơ giới hóa toàn diện trước khi bước vào thời kỳ quá độ lên CNXH."
     },
     "answer": "A",
     "explanation": "Việt Nam tiến lên CNXH từ xuất phát điểm là xã hội vốn thuộc địa, nửa phong kiến, LLSX rất thấp, trải qua chiến tranh ác liệt kéo dài, tàn dư thực dân phong kiến còn nhiều và bị các thế lực thù địch phá hoại."
@@ -277,10 +277,10 @@
     "chapter": 3,
     "question": "Mặc dù chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu sụp đổ, đặc điểm thời đại ngày nay vẫn được khẳng định như thế nào?",
     "options": {
-      "A": "Thời đại đã chuyển hẳn sang sự thống trị vĩnh viễn của chủ nghĩa tư bản toàn cầu.",
+      "A": "Thời đại ngày nay đã chuyển sang thời đại ổn định và thống trị vĩnh viễn của chủ nghĩa tư bản.",
       "B": "Thời đại ngày nay vẫn là thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội.",
-      "C": "Thời đại chấm dứt hoàn toàn sự hợp tác giữa các nước có chế độ xã hội khác nhau.",
-      "D": "Thời đại quay trở lại mô hình kinh tế khép kín và đối đầu quân sự tuyệt đối giữa các dân tộc."
+      "C": "Thời đại ngày nay là thời đại chấm dứt hoàn toàn sự hợp tác giữa các nước khác chế độ chính trị.",
+      "D": "Thời đại ngày nay là thời đại quá độ trực tiếp từ xã hội tiền tư bản lên giai đoạn cao cộng sản."
     },
     "answer": "B",
     "explanation": "Tài liệu khẳng định: thời đại ngày nay vẫn là thời đại quá độ từ CNTB lên CNXH cho dù chế độ XHCN ở Liên Xô và Đông Âu sụp đổ; các nước vừa hợp tác vừa đấu tranh, cạnh tranh vì lợi ích quốc gia, dân tộc."
@@ -290,10 +290,10 @@
     "chapter": 3,
     "question": "Thực chất của việc 'quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa' ở Việt Nam được hiểu đúng là gì?",
     "options": {
-      "A": "Phủ định sạch trơn mọi thành tựu khoa học, công nghệ và kinh nghiệm quản lý dưới chủ nghĩa tư bản.",
-      "B": "Xóa bỏ ngay lập tức mọi hình thức sở hữu tư nhân và thành phần kinh tế ngoài nhà nước.",
+      "A": "Bỏ qua toàn bộ các thành tựu khoa học, công nghệ và kinh nghiệm quản lý mà nhân loại đạt được dưới CNTB.",
+      "B": "Bỏ qua sự tồn tại của mọi hình thức sở hữu tư nhân và các thành phần kinh tế ngoài quốc doanh ngay lập tức.",
       "C": "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa.",
-      "D": "Bỏ qua giai đoạn phát triển lực lượng sản xuất và không cần thực hiện công nghiệp hóa, hiện đại hóa."
+      "D": "Bỏ qua việc phát triển lực lượng sản xuất hiện đại cũng như nhiệm vụ công nghiệp hóa, hiện đại hóa đất nước."
     },
     "answer": "C",
     "explanation": "Quá độ lên CNXH bỏ qua chế độ TBCN tức là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng TBCN, nhưng tiếp thu, kế thừa thành tựu nhân loại đạt được dưới CNTB (đặc biệt về KH-CN và quản lý)."
@@ -303,9 +303,9 @@
     "chapter": 3,
     "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội bỏ qua chế độ TBCN ở Việt Nam, quan hệ sở hữu, phân phối và bóc lột tồn tại như thế nào?",
     "options": {
-      "A": "Chỉ còn duy nhất chế độ công hữu và đã chấm dứt hoàn toàn mọi quan hệ bóc lột trong nền kinh tế.",
-      "B": "Kinh tế tư nhân tư bản chủ nghĩa giữ vai trò chủ đạo và chi phối toàn bộ phân phối xã hội.",
-      "C": "Không còn phân phối theo mức độ đóng góp hay quỹ phúc lợi mà chỉ áp dụng phân phối hiện vật.",
+      "A": "Chỉ tồn tại duy nhất chế độ công hữu, phân phối theo nhu cầu và đã chấm dứt mọi quan hệ bóc lột.",
+      "B": "Còn nhiều hình thức sở hữu, trong đó sở hữu và quan hệ bóc lột tư bản chủ nghĩa giữ vai trò chủ đạo.",
+      "C": "Chỉ còn hai hình thức sở hữu nhà nước và tập thể, mọi phân phối ngoài lao động đều bị xóa bỏ.",
       "D": "Còn nhiều hình thức sở hữu, nhiều thành phần kinh tế, còn quan hệ bóc lột nhưng không giữ vai trò thống trị."
     },
     "answer": "D",
@@ -317,9 +317,9 @@
     "question": "Khi bỏ qua chế độ tư bản chủ nghĩa để tiến lên CNXH, Việt Nam cần tiếp thu, kế thừa những thành tựu nào mà nhân loại đạt được dưới CNTB?",
     "options": {
       "A": "Đặc biệt là những thành tựu về khoa học và công nghệ, về quản lý để xây dựng nền kinh tế hiện đại.",
-      "B": "Hệ thống kiến trúc thượng tầng chính trị đa đảng và cơ chế độc quyền của các tập đoàn tư bản.",
-      "C": "Chế độ chiếm hữu tư nhân tuyệt đối về mọi tư liệu sản xuất chủ yếu và đất đai trong cả nước.",
-      "D": "Lối sống thực dụng cá nhân và cơ chế phân hóa giàu nghèo tự do không có sự điều tiết của nhà nước."
+      "B": "Đặc biệt là mô hình thể chế chính trị đa đảng đối lập và cơ chế độc quyền của các tập đoàn tư bản.",
+      "C": "Đặc biệt là chế độ chiếm hữu tư nhân tuyệt đối về tư liệu sản xuất chủ yếu để thúc đẩy cạnh tranh tự do.",
+      "D": "Đặc biệt là hệ tư tưởng tự do tư sản và cơ chế thị trường tự phát không cần sự quản lý của Nhà nước."
     },
     "answer": "A",
     "explanation": "Quá độ bỏ qua chế độ TBCN đòi hỏi tiếp thu, kế thừa những thành tựu nhân loại đã đạt được dưới CNTB, đặc biệt là thành tựu về khoa học và công nghệ, về quản lý để xây dựng nền kinh tế hiện đại, phát triển nhanh LLSX."
@@ -329,10 +329,10 @@
     "chapter": 3,
     "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội năm 1991 (Đại hội VII) xác định mô hình CNXH ở Việt Nam có mấy đặc trưng?",
     "options": {
-      "A": "Bốn đặc trưng cơ bản.",
+      "A": "Năm đặc trưng cơ bản.",
       "B": "Sáu đặc trưng cơ bản.",
-      "C": "Tám đặc trưng cơ bản.",
-      "D": "Mười đặc trưng cơ bản."
+      "C": "Bảy đặc trưng cơ bản.",
+      "D": "Tám đặc trưng cơ bản."
     },
     "answer": "B",
     "explanation": "Cương lĩnh xây dựng đất nước năm 1991 (Đại hội VII) xác định mô hình CNXH ở nước ta với 6 đặc trưng (và 7 phương hướng cơ bản)."
@@ -342,10 +342,10 @@
     "chapter": 3,
     "question": "Cương lĩnh xây dựng đất nước (bổ sung, phát triển năm 2011) tại Đại hội XI đã phát triển mô hình chủ nghĩa xã hội Việt Nam thành mấy đặc trưng?",
     "options": {
-      "A": "Năm đặc trưng.",
-      "B": "Sáu đặc trưng.",
+      "A": "Sáu đặc trưng.",
+      "B": "Bảy đặc trưng.",
       "C": "Tám đặc trưng.",
-      "D": "Mười hai đặc trưng."
+      "D": "Chín đặc trưng."
     },
     "answer": "C",
     "explanation": "Tại Đại hội XI, Cương lĩnh (bổ sung, phát triển năm 2011) đã phát triển mô hình chủ nghĩa xã hội Việt Nam với 8 đặc trưng và 8 phương hướng cơ bản."
@@ -356,8 +356,8 @@
     "question": "Đặc trưng đầu tiên trong 8 đặc trưng của chủ nghĩa xã hội Việt Nam theo Cương lĩnh (bổ sung, phát triển năm 2011) là gì?",
     "options": {
       "A": "Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
-      "B": "Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân.",
-      "C": "Các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển.",
+      "B": "Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân.",
+      "C": "Do nhân dân lao động làm chủ trên mọi lĩnh vực xã hội.",
       "D": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
     },
     "answer": "D",
@@ -369,9 +369,9 @@
     "question": "Theo Cương lĩnh 2011, đặc trưng về kinh tế của chủ nghĩa xã hội Việt Nam được diễn đạt chính xác như thế nào?",
     "options": {
       "A": "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ phù hợp.",
-      "B": "Có nền kinh tế kế hoạch hóa tập trung tuyệt đối dựa trên chế độ công hữu duy nhất về mọi tài sản.",
-      "C": "Có nền kinh tế thị trường tự do hoàn toàn không có sự quản lý và định hướng của Nhà nước.",
-      "D": "Có nền kinh tế nông nghiệp truyền thống kết hợp với tiểu thủ công nghiệp tự cung tự cấp."
+      "B": "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu tuyệt đối về mọi tài sản.",
+      "C": "Có nền kinh tế thị trường tự do dựa trên lực lượng sản xuất hiện đại và chế độ sở hữu tư nhân giữ vai trò chủ đạo.",
+      "D": "Có nền kinh tế kế hoạch hóa tập trung dựa trên lực lượng sản xuất hiện đại và chế độ phân phối bình quân toàn xã hội."
     },
     "answer": "A",
     "explanation": "Đặc trưng thứ ba trong Cương lĩnh 2011 là: 'Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ phù hợp'."
@@ -381,10 +381,10 @@
     "chapter": 3,
     "question": "Đặc trưng thứ bảy trong 8 đặc trưng của chủ nghĩa xã hội Việt Nam (Cương lĩnh 2011) đề cập đến nội dung nào?",
     "options": {
-      "A": "Con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện.",
+      "A": "Con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện về mọi mặt đời sống.",
       "B": "Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo.",
-      "C": "Có quan hệ hữu nghị và hợp tác với các nước trên thế giới.",
-      "D": "Do nhân dân lao động làm chủ trên mọi lĩnh vực của đời sống xã hội."
+      "C": "Các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng nhau phát triển.",
+      "D": "Có quan hệ hữu nghị và hợp tác toàn diện với các nước trên thế giới trên nguyên tắc tôn trọng lẫn nhau."
     },
     "answer": "B",
     "explanation": "Đặc trưng thứ bảy trong Cương lĩnh 2011 là: 'Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo'."
@@ -395,7 +395,7 @@
     "question": "So với Cương lĩnh năm 1991 (7 phương hướng), Cương lĩnh bổ sung, phát triển năm 2011 đã xác định bao nhiêu phương hướng cơ bản xây dựng CNXH ở Việt Nam?",
     "options": {
       "A": "6 phương hướng cơ bản.",
-      "B": "7 phương hướng cơ bản.",
+      "B": "9 phương hướng cơ bản.",
       "C": "8 phương hướng cơ bản.",
       "D": "10 phương hướng cơ bản."
     },
@@ -407,9 +407,9 @@
     "chapter": 3,
     "question": "Phương hướng thứ nhất trong 8 phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam theo Cương lĩnh 2011 là gì?",
     "options": {
-      "A": "Phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
-      "B": "Bảo đảm vững chắc quốc phòng và an ninh quốc gia, trật tự, an toàn xã hội.",
-      "C": "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân.",
+      "A": "Phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều hình thức sở hữu và nhiều thành phần kinh tế.",
+      "B": "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; xây dựng con người, nâng cao đời sống nhân dân, thực hiện tiến bộ.",
+      "C": "Bảo đảm vững chắc quốc phòng và an ninh quốc gia, trật tự, an toàn xã hội trong bối cảnh hội nhập quốc tế sâu rộng.",
       "D": "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước gắn với phát triển kinh tế tri thức, bảo vệ tài nguyên, môi trường."
     },
     "answer": "D",
@@ -421,9 +421,9 @@
     "question": "Phương hướng thứ năm trong 8 phương hướng xây dựng CNXH (Cương lĩnh 2011) xác định đường lối đối ngoại của Việt Nam như thế nào?",
     "options": {
       "A": "Độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; chủ động và tích cực hội nhập quốc tế.",
-      "B": "Chỉ thiết lập quan hệ ngoại giao với các nước trong khu vực Đông Nam Á để giữ ổn định.",
-      "C": "Liên minh quân sự chặt chẽ với các cường quốc kinh tế để đối phó với cạnh tranh thương mại.",
-      "D": "Đóng cửa thương mại và hạn chế giao lưu văn hóa quốc tế trong suốt thời kỳ quá độ."
+      "B": "Độc lập, tự chủ, hòa bình, hợp tác nhưng chỉ ưu tiên hội nhập trong phạm vi khu vực Đông Nam Á.",
+      "C": "Độc lập, tự chủ gắn với liên minh quân sự chiến lược và mở rộng thương mại với các nước lớn.",
+      "D": "Chủ động hội nhập quốc tế toàn diện nhưng hạn chế giao lưu văn hóa nhằm giữ bản sắc dân tộc."
     },
     "answer": "A",
     "explanation": "Phương hướng thứ năm (Cương lĩnh 2011): thực hiện đường lối đối ngoại độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; chủ động và tích cực hội nhập quốc tế."
@@ -433,10 +433,10 @@
     "chapter": 3,
     "question": "Đại hội XII của Đảng (2016) xác định mục tiêu phấn đấu từ nay đến giữa thế kỷ XXI của nước ta là gì?",
     "options": {
-      "A": "Hoàn thành việc xóa bỏ hoàn toàn kinh tế thị trường để quay về kinh tế kế hoạch hóa.",
+      "A": "Sớm đưa nước ta hoàn thành trọn vẹn giai đoạn cao của chủ nghĩa cộng sản.",
       "B": "Sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại.",
-      "C": "Chuyển đổi nền kinh tế sang tập trung thuần túy vào khai thác tài nguyên và xuất khẩu thô.",
-      "D": "Thu hẹp vai trò của hệ thống chính trị để giao toàn bộ quản lý xã hội cho thị trường."
+      "C": "Sớm đưa nước ta trở thành nước nông nghiệp xuất khẩu hiện đại hàng đầu châu Á.",
+      "D": "Sớm đưa nước ta cơ bản xóa bỏ hoàn toàn các thành phần kinh tế ngoài nhà nước."
     },
     "answer": "B",
     "explanation": "Đại hội XII (2016) xác định mục tiêu: đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới; phát triển kinh tế nhanh, bền vững, phấn đấu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại."
@@ -449,7 +449,7 @@
       "A": "8 nhiệm vụ cơ bản.",
       "B": "10 nhiệm vụ cơ bản.",
       "C": "12 nhiệm vụ cơ bản.",
-      "D": "15 nhiệm vụ cơ bản."
+      "D": "14 nhiệm vụ cơ bản."
     },
     "answer": "C",
     "explanation": "Đại hội XII (2016) xác định cần quán triệt và thực hiện tốt 12 nhiệm vụ cơ bản để thực hiện thành công các mục tiêu đề ra."
@@ -459,9 +459,9 @@
     "chapter": 3,
     "question": "Trong 12 nhiệm vụ cơ bản của Đại hội XII, hai lĩnh vực nào được khẳng định giữ vai trò 'quốc sách hàng đầu' đối với sự nghiệp đổi mới và phát triển đất nước?",
     "options": {
-      "A": "Khai thác tài nguyên khoáng sản và phát triển công nghiệp nặng truyền thống.",
-      "B": "Xây dựng hạ tầng đô thị lớn và mở rộng dịch vụ du lịch quốc tế.",
-      "C": "Phát triển kinh tế nông nghiệp xuất khẩu và mở rộng hệ thống thương mại nội địa.",
+      "A": "Công nghiệp chế biến và khai thác tài nguyên.",
+      "B": "Nông nghiệp công nghệ cao và thương mại dịch vụ.",
+      "C": "Quốc phòng, an ninh và đối ngoại đa phương.",
       "D": "Giáo dục, đào tạo và khoa học, công nghệ."
     },
     "answer": "D",
@@ -473,9 +473,9 @@
     "question": "Nhiệm vụ thứ 8 của Đại hội XII xác định đường lối đối ngoại của Việt Nam theo phương châm nào?",
     "options": {
       "A": "Độc lập, tự chủ, đa phương hóa, đa dạng hóa, chủ động và tích cực hội nhập quốc tế.",
-      "B": "Phụ thuộc vào một đối tác chiến lược duy nhất để tận dụng nguồn vốn viện trợ.",
-      "C": "Đơn phương hóa quan hệ kinh tế và chỉ hội nhập trong lĩnh vực trao đổi văn hóa.",
-      "D": "Hạn chế mở rộng quan hệ quốc tế nhằm tránh sự cạnh tranh từ các nước phát triển."
+      "B": "Độc lập, tự chủ, đơn phương hóa quan hệ kinh tế và chỉ hội nhập trong lĩnh vực văn hóa.",
+      "C": "Độc lập, tự chủ, liên minh quân sự chặt chẽ và ưu tiên hợp tác song phương với nước lớn.",
+      "D": "Độc lập, tự chủ, đa phương hóa nhưng hạn chế mở rộng hợp tác với các nước tư bản phát triển."
     },
     "answer": "A",
     "explanation": "Nhiệm vụ thứ 8 của Đại hội XII: thực hiện đường lối đối ngoại độc lập, tự chủ, đa phương hóa, đa dạng hóa, chủ động và tích cực hội nhập quốc tế; giữ vững môi trường hòa bình, ổn định."
@@ -485,10 +485,10 @@
     "chapter": 3,
     "question": "Trong nhiệm vụ thứ 7 của Đại hội XII, lực lượng vũ trang nhân dân được xác định xây dựng theo hướng nào?",
     "options": {
-      "A": "Thu gọn quy mô tối đa và chỉ duy trì lực lượng dân quân tự vệ tại địa phương.",
+      "A": "Cách mạng, chính quy, tinh nhuệ, hiện đại hóa đồng loạt toàn bộ mọi quân chủng, binh chủng ngay trong một nhiệm kỳ đại hội.",
       "B": "Cách mạng, chính quy, tinh nhuệ, từng bước hiện đại, ưu tiên hiện đại hóa một số quân chủng, binh chủng, lực lượng.",
-      "C": "Tách rời quốc phòng toàn dân khỏi an ninh nhân dân để chuyên môn hóa riêng lẻ.",
-      "D": "Chuyển đổi hoàn toàn lực lượng vũ trang sang thực hiện nhiệm vụ sản xuất kinh tế thuần túy."
+      "C": "Cách mạng, bán chuyên trách, thu gọn quân đội thường trực để tập trung xây dựng lực lượng dân quân tự vệ địa phương.",
+      "D": "Cách mạng, chính quy, tách rời nhiệm vụ quốc phòng toàn dân khỏi an ninh nhân dân để chuyên môn hóa từng lĩnh vực."
     },
     "answer": "B",
     "explanation": "Nhiệm vụ thứ 7 của Đại hội XII: xây dựng nền quốc phòng toàn dân, an ninh nhân dân vững chắc; xây dựng lực lượng vũ trang nhân dân cách mạng, chính quy, tinh nhuệ, từng bước hiện đại, ưu tiên hiện đại hóa một số quân chủng, binh chủng, lực lượng."
@@ -498,10 +498,10 @@
     "chapter": 3,
     "question": "Đại hội XII của Đảng xác định bao nhiêu mối quan hệ lớn cần nhận thức và giải quyết tốt trong quá trình xây dựng CNXH ở Việt Nam?",
     "options": {
-      "A": "5 mối quan hệ lớn.",
-      "B": "7 mối quan hệ lớn.",
+      "A": "7 mối quan hệ lớn.",
+      "B": "8 mối quan hệ lớn.",
       "C": "9 mối quan hệ lớn.",
-      "D": "12 mối quan hệ lớn."
+      "D": "10 mối quan hệ lớn."
     },
     "answer": "C",
     "explanation": "Đại hội XII xác định 9 mối quan hệ lớn cần nhận thức và giải quyết (đổi mới - ổn định - phát triển; đổi mới kinh tế - đổi mới chính trị; thị trường - định hướng XHCN; LLSX - QHSX; Nhà nước - thị trường; tăng trưởng kinh tế - văn hóa, công bằng; xây dựng - bảo vệ Tổ quốc; độc lập tự chủ - hội nhập; Đảng lãnh đạo - Nhà nước quản lý - nhân dân làm chủ)."
@@ -512,8 +512,8 @@
     "question": "Mối quan hệ nào sau đây thuộc 9 mối quan hệ lớn được Đại hội XII yêu cầu nhận thức và giải quyết tốt (không phiến diện, cực đoan, duy ý chí)?",
     "options": {
       "A": "Quan hệ giữa xóa bỏ kinh tế tư nhân và duy trì kinh tế bao cấp tập trung.",
-      "B": "Quan hệ giữa tách biệt tăng trưởng kinh tế và trì hoãn tiến bộ, công bằng xã hội.",
-      "C": "Quan hệ giữa thu hẹp quyền làm chủ của nhân dân và mở rộng bộ máy hành chính.",
+      "B": "Quan hệ giữa tách biệt tăng trưởng kinh tế và trì hoãn công bằng xã hội.",
+      "C": "Quan hệ giữa mở rộng bộ máy hành chính và thu hẹp dân chủ trực tiếp.",
       "D": "Quan hệ giữa Đảng lãnh đạo, Nhà nước quản lý và nhân dân làm chủ."
     },
     "answer": "D",

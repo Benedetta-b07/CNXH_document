@@ -5,9 +5,9 @@
     "question": "Hai nhà kinh điển nào là tác giả câu nói ở mục 1.1: 'Quan hệ thứ ba tham dự ngay từ đầu vào quá trình phát triển lịch sử: hàng ngày tái tạo ra đời sống của bản thân mình, con người bắt đầu tạo ra những người khác... đó là gia đình'?",
     "options": {
       "A": "C.Mác và Ph.Ăngghen.",
-      "B": "V.I.Lênin và J.Xtalin.",
+      "B": "V.I.Lênin và Ph.Ăngghen.",
       "C": "Ph.Hêghen và L.Phoiơbắc.",
-      "D": "Xanh Ximông và R.O-oen."
+      "D": "Xanh Ximông và S.Phuriê."
     },
     "answer": "A",
     "explanation": "Mục 1.1 trích dẫn trực tiếp C.Mác và Ph.Ăngghen khi bàn về khái niệm gia đình và vai trò tái tạo đời sống con người ngay từ đầu tiến trình lịch sử."
@@ -19,8 +19,8 @@
     "options": {
       "A": "V.I.Lênin.",
       "B": "Ph.Ăngghen.",
-      "C": "A.Smith.",
-      "D": "D.Ricardo."
+      "C": "Xanh Ximông.",
+      "D": "Hồ Chí Minh."
     },
     "answer": "B",
     "explanation": "Mục 1.2 (Gia đình là tế bào của xã hội) trích dẫn Ph.Ăngghen phân tích hai loại sản xuất trực tiếp (tư liệu sinh hoạt và bản thân con người) quyết định trật tự xã hội."
@@ -33,7 +33,7 @@
       "A": "V.I.Lênin.",
       "B": "Hồ Chí Minh.",
       "C": "Ph.Ăngghen.",
-      "D": "S.Phuriê."
+      "D": "Rôbớt Ô-oen."
     },
     "answer": "C",
     "explanation": "Mục 2.1 (Cơ sở kinh tế - xã hội) trích dẫn trực tiếp Ph.Ăngghen nhấn mạnh vai trò của việc chuyển tư liệu sản xuất thành tài sản chung đối với việc giải phóng phụ nữ và biến đổi chức năng kinh tế gia đình."
@@ -57,9 +57,9 @@
     "question": "Đạo luật nào được nhắc đích danh trong mục 2.2 (Cơ sở chính trị - xã hội) nhằm thể hiện vai trò của Nhà nước XHCN trong bảo vệ quyền lợi công dân, bình đẳng giới và hạnh phúc gia đình?",
     "options": {
       "A": "Luật Hôn nhân và Gia đình.",
-      "B": "Luật Công đoàn.",
-      "C": "Luật Doanh nghiệp.",
-      "D": "Luật Thương mại quốc tế."
+      "B": "Luật Bảo vệ, chăm sóc và giáo dục trẻ em.",
+      "C": "Luật Bình đẳng giới và Dân số.",
+      "D": "Luật Phòng, chống bạo lực gia đình."
     },
     "answer": "A",
     "explanation": "Mục 2.2 ghi rõ: Nhà nước XHCN là cơ sở xây dựng gia đình, thể hiện ở vai trò của hệ thống pháp luật, trong đó có Luật Hôn nhân và Gia đình cùng hệ thống chính sách xã hội."
@@ -69,10 +69,10 @@
     "chapter": 7,
     "question": "Trong mục 1.3 (chức năng chính trị của gia đình), ngoài chính sách và pháp luật của Nhà nước, loại quy chế cộng đồng nào ở làng xã được nhắc đến cùng gia đình thực hiện?",
     "options": {
-      "A": "Điều lệ doanh nghiệp tư nhân.",
+      "A": "Điều lệ quản trị của hợp tác xã.",
       "B": "Quy chế (hương ước) của làng xã.",
-      "C": "Hiệp ước thương mại song phương.",
-      "D": "Giáo luật nội bộ của các tổ chức tôn giáo."
+      "C": "Quy ước hoạt động của hội nghề nghiệp.",
+      "D": "Giáo luật nội bộ của tổ chức tôn giáo."
     },
     "answer": "B",
     "explanation": "Mục 1.3 nêu: Với chức năng chính trị, gia đình là nơi tổ chức thực hiện chính sách, pháp luật của nhà nước và quy chế (hương ước) của làng xã và hưởng lợi từ đó."
@@ -82,10 +82,10 @@
     "chapter": 7,
     "question": "Theo mục 2.4, mốc chuyển biến lịch sử nào đã đánh dấu sự xuất hiện sớm của chế độ hôn nhân một vợ một chồng trong lịch sử xã hội loài người?",
     "options": {
-      "A": "Khi Cách mạng công nghiệp lần thứ tư bùng nổ ở thế kỷ XXI.",
-      "B": "Khi chế độ công xã nguyên thủy mới hình thành và chưa có tư hữu.",
+      "A": "Khi cuộc cách mạng công nghiệp tư bản chủ nghĩa bùng nổ ở châu Âu thế kỷ XVIII.",
+      "B": "Khi chế độ công xã nguyên thủy mới hình thành và chưa xuất hiện sự phân hóa tài sản.",
       "C": "Khi có sự thắng lợi của chế độ tư hữu đối với chế độ công hữu nguyên thủy.",
-      "D": "Khi các nhà nước phong kiến phương Đông tan rã vào thế kỷ XIX."
+      "D": "Khi các nhà nước phong kiến phương Đông tan rã và chuyển sang thời kỳ cận đại."
     },
     "answer": "C",
     "explanation": "Mục 2.4 ghi rõ: Hôn nhân một vợ một chồng đã xuất hiện từ sớm trong lịch sử xã hội loài người, khi có sự thắng lợi của chế độ tư hữu đối với chế độ công hữu nguyên thủy."
@@ -95,7 +95,7 @@
     "chapter": 7,
     "question": "Trong mục 3.1.1, quá trình biến đổi quy mô và kết cấu gia đình Việt Nam hiện nay ('gia đình quá độ') diễn ra gắn với bước chuyển lịch sử nào của xã hội?",
     "options": {
-      "A": "Từ xã hội công nghiệp hiện đại chuyển về xã hội săn bắt hái lượm.",
+      "A": "Từ xã hội công nghiệp hiện đại quay về xã hội nông nghiệp cổ truyền.",
       "B": "Từ xã hội chiếm hữu nô lệ chuyển sang xã hội phong kiến phân quyền.",
       "C": "Từ xã hội tư bản phát triển cao chuyển thẳng sang cộng sản chủ nghĩa.",
       "D": "Từ xã hội nông nghiệp cổ truyền chuyển sang xã hội công nghiệp hiện đại."
@@ -109,9 +109,9 @@
     "question": "Theo mục 3.2 (phương hướng thứ tư), phong trào xây dựng 'gia đình văn hóa' cần tiếp tục nghiên cứu, nhân rộng mô hình mới gắn với bối cảnh lịch sử nào của đất nước?",
     "options": {
       "A": "Thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa với những giá trị mới tiên tiến cần tiếp thu.",
-      "B": "Thời kỳ chiến tranh giải phóng dân tộc trước năm 1945.",
-      "C": "Thời kỳ duy trì cơ chế kinh tế tự cung tự túc khép kín trước năm 1986.",
-      "D": "Thời kỳ xã hội phong kiến nông nghiệp cổ truyền."
+      "B": "Thời kỳ đấu tranh giải phóng dân tộc và bảo vệ chính quyền cách mạng trước năm 1945.",
+      "C": "Thời kỳ duy trì cơ chế kinh tế tập trung bao cấp và tự cung tự túc trước năm 1986.",
+      "D": "Thời kỳ xã hội phong kiến nông nghiệp cổ truyền gắn với cấu trúc làng xã khép kín."
     },
     "answer": "A",
     "explanation": "Phương hướng thứ tư (mục 3.2) nêu: Cần tiếp tục nghiên cứu, nhân rộng xây dựng các mô hình gia đình văn hóa trong thời kỳ công nghiệp hóa, hiện đại hóa với những giá trị mới tiên tiến và dự báo biến đổi."
@@ -121,10 +121,10 @@
     "chapter": 7,
     "question": "Trong mục 3.2 (phương hướng thứ nhất), cấp ủy và chính quyền các cấp được yêu cầu đưa mục tiêu xây dựng, phát triển gia đình vào những văn kiện hoạch định nào?",
     "options": {
-      "A": "Chỉ đưa vào quy chế sinh hoạt riêng của các câu lạc bộ văn hóa tư nhân.",
+      "A": "Vào quy chế sinh hoạt nội bộ của các câu lạc bộ văn hóa tư nhân và các tổ chức thiện nguyện tự phát tại địa phương.",
       "B": "Vào chiến lược phát triển kinh tế - xã hội và chương trình kế hoạch công tác hàng năm của các bộ, ngành, địa phương.",
-      "C": "Chỉ đưa vào chương trình ngoại khóa tự chọn tại các trường đại học.",
-      "D": "Chỉ ghi nhận trong các bản báo cáo tổng kết không mang tính kế hoạch."
+      "C": "Vào chương trình sinh hoạt ngoại khóa tự chọn tại các trường đại học, cao đẳng và cơ sở giáo dục nghề nghiệp.",
+      "D": "Vào các bản báo cáo tổng kết phong trào thi đua định kỳ mà không cần gắn với chỉ tiêu phát triển kinh tế - xã hội."
     },
     "answer": "B",
     "explanation": "Phương hướng thứ nhất (mục 3.2) yêu cầu cấp ủy và chính quyền các cấp phải đưa nội dung, mục tiêu công tác xây dựng và phát triển gia đình vào chiến lược phát triển KT-XH và chương trình kế hoạch công tác hàng năm."

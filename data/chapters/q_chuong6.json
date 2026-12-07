@@ -5,9 +5,9 @@
     "question": "Theo nghĩa rộng (quốc gia dân tộc - nation), đặc trưng nào được xác định là quan trọng nhất, tạo nên cơ sở liên kết và nền tảng vững chắc của dân tộc?",
     "options": {
       "A": "Có chung phương thức sinh hoạt kinh tế của cộng đồng dân tộc.",
-      "B": "Có chung một tôn giáo duy nhất trong toàn bộ lãnh thổ quốc gia.",
-      "C": "Có cùng một màu da và đặc điểm nhân chủng đồng nhất tuyệt đối.",
-      "D": "Có số lượng dân cư vượt trên một trăm triệu người trong lịch sử."
+      "B": "Có chung một lãnh thổ sinh tồn ổn định và biên giới quốc gia rõ ràng.",
+      "C": "Có chung một ngôn ngữ giao tiếp làm công cụ thống nhất của dân tộc.",
+      "D": "Có chung nền văn hóa truyền thống và tâm lý dân tộc đặc thù lâu đời."
     },
     "answer": "A",
     "explanation": "Trong 5 đặc trưng của quốc gia dân tộc (nation), 'có chung phương thức sinh hoạt kinh tế' là đặc trưng quan trọng nhất và là cơ sở liên kết các thành viên, tạo nên nền tảng vững chắc của dân tộc."
@@ -17,10 +17,10 @@
     "chapter": 6,
     "question": "Theo nghĩa hẹp (dân tộc - tộc người / ethnies), tiêu chí nào quan trọng nhất để phân định một tộc người và có vị trí quyết định đối với sự tồn tại, phát triển của tộc người đó?",
     "options": {
-      "A": "Cộng đồng về lãnh thổ hành chính tách biệt hoàn toàn với các tộc người khác.",
+      "A": "Cộng đồng về ngôn ngữ nói và chữ viết dùng chung trong đời sống giao tiếp của tộc người.",
       "B": "Ý thức tự giác tộc người (tự ý thức về nguồn gốc, tộc danh và sự tồn tại của dân tộc mình).",
-      "C": "Trình độ phát triển kinh tế công nghiệp và mức thu nhập bình quân của tộc người.",
-      "D": "Sự sở hữu một nhà nước độc lập và hệ thống quân đội riêng của từng tộc người."
+      "C": "Cộng đồng về văn hóa vật thể và phi vật thể phản ánh phong tục tập quán riêng của tộc người.",
+      "D": "Cộng đồng về lãnh thổ cư trú tập trung ổn định cùng phương thức canh tác truyền thống của tộc người."
     },
     "answer": "B",
     "explanation": "Dân tộc - tộc người có 3 tiêu chí (ngôn ngữ, văn hóa, ý thức tự giác tộc người), trong đó ý thức tự giác tộc người là tiêu chí quan trọng nhất để phân định và có vị trí quyết định với sự tồn tại, phát triển của tộc người."
@@ -30,10 +30,10 @@
     "chapter": 6,
     "question": "Trong một quốc gia đa tộc người, cách phân loại thành 'tộc người đa số' và 'tộc người thiểu số' được căn cứ vào yếu tố nào?",
     "options": {
-      "A": "Căn cứ vào trình độ phát triển kinh tế và văn hóa cao hay thấp của mỗi tộc người.",
-      "B": "Căn cứ vào thời điểm lịch sử xuất hiện sớm hay muộn của mỗi cộng đồng.",
+      "A": "Căn cứ vào trình độ phát triển kinh tế, văn hóa và mức sống cao hay thấp của mỗi cộng đồng.",
+      "B": "Căn cứ vào lịch sử hình thành sớm hay muộn cùng vai trò quản lý nhà nước của mỗi cộng đồng.",
       "C": "Căn cứ vào số lượng dân cư của mỗi cộng đồng, không căn cứ vào trình độ phát triển.",
-      "D": "Căn cứ vào diện tích địa bàn cư trú rộng hay hẹp trên bản đồ quốc gia."
+      "D": "Căn cứ vào quy mô diện tích lãnh thổ cư trú tập trung rộng hay hẹp của mỗi cộng đồng."
     },
     "answer": "C",
     "explanation": "Trong một quốc gia có nhiều tộc người, người ta căn cứ vào số lượng của mỗi cộng đồng để phân thành tộc người đa số và tộc người thiểu số, không căn cứ vào trình độ phát triển."
@@ -43,9 +43,9 @@
     "chapter": 6,
     "question": "Hai xu hướng khách quan trong sự phát triển quan hệ dân tộc được V.I.Lênin khái quát là gì?",
     "options": {
-      "A": "Xu hướng đồng hóa văn hóa cưỡng bức và xu hướng khép kín biên giới quốc gia.",
-      "B": "Xu hướng đô thị hóa nhanh chóng và xu hướng duy trì sản xuất nông nghiệp truyền thống.",
-      "C": "Xu hướng tách biệt tôn giáo khỏi nhà nước và xu hướng nhất thể hóa ngôn ngữ toàn cầu.",
+      "A": "Xu hướng tự trị về kinh tế của từng địa phương và xu hướng tập trung quyền lực nhà nước về trung ương.",
+      "B": "Xu hướng bảo tồn tuyệt đối bản sắc truyền thống và xu hướng đồng hóa văn hóa giữa các cộng đồng dân cư.",
+      "C": "Xu hướng tách biệt tôn giáo khỏi đời sống chính trị và xu hướng thống nhất ngôn ngữ giao tiếp toàn cầu.",
       "D": "Xu hướng cộng đồng dân cư muốn tách ra lập dân tộc độc lập và xu hướng các dân tộc muốn liên hiệp lại với nhau."
     },
     "answer": "D",
@@ -57,9 +57,9 @@
     "question": "Trong Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin, nội dung nào được xác định là cơ sở để thực hiện quyền dân tộc tự quyết và xây dựng quan hệ hữu nghị, hợp tác giữa các dân tộc?",
     "options": {
       "A": "Các dân tộc hoàn toàn bình đẳng trên cả cơ sở pháp lý và trong thực tế.",
-      "B": "Sự viện trợ kinh tế một chiều của các nước phát triển cho các nước nhỏ.",
-      "C": "Việc sáp nhập mọi dân tộc nhỏ vào cộng đồng dân tộc có số dân lớn nhất.",
-      "D": "Việc giữ nguyên sự chênh lệch về quyền lợi giữa các dân tộc lớn và nhỏ."
+      "B": "Liên hiệp công nhân tất cả các dân tộc trong cuộc đấu tranh giải phóng giai cấp.",
+      "C": "Các dân tộc được quyền tự quyết về chế độ chính trị và con đường phát triển.",
+      "D": "Tăng cường hợp tác kinh tế quốc tế giữa các quốc gia có chung chế độ xã hội."
     },
     "answer": "A",
     "explanation": "Quyền bình đẳng giữa các dân tộc là quyền thiêng liêng và là cơ sở để thực hiện quyền dân tộc tự quyết cũng như xây dựng mối quan hệ hữu nghị, hợp tác giữa các dân tộc."
@@ -69,10 +69,10 @@
     "chapter": 6,
     "question": "Theo Cương lĩnh dân tộc của V.I.Lênin, cách hiểu đúng về 'quyền dân tộc tự quyết' là gì?",
     "options": {
-      "A": "Đồng nhất với quyền của các tộc người thiểu số tự ý ly khai lập quốc gia riêng trong nước đa tộc người.",
+      "A": "Đồng nhất với quyền của các tộc người thiểu số tự ý tách ra lập quốc gia riêng trong nước đa tộc người.",
       "B": "Quyền tự quyết định vận mệnh, chế độ chính trị, con đường phát triển; không đồng nhất với ly khai của tộc người thiểu số.",
-      "C": "Cho phép các thế lực bên ngoài can thiệp vào công việc nội bộ nhân danh bảo vệ dân tộc thiểu số.",
-      "D": "Chỉ bao gồm quyền tách ra thành lập quốc gia độc lập mà không bao gồm quyền tự nguyện liên hiệp."
+      "C": "Chỉ bao gồm quyền tách ra thành lập quốc gia độc lập có chủ quyền, không bao gồm quyền tự nguyện liên hiệp bình đẳng.",
+      "D": "Quyền tách ra khỏi quốc gia thống nhất vô điều kiện mà không cần đứng trên lập trường của giai cấp công nhân."
     },
     "answer": "B",
     "explanation": "Quyền tự quyết là quyền tự quyết định vận mệnh, chế độ chính trị, con đường phát triển (gồm quyền tách ra hoặc tự nguyện liên hiệp trên cơ sở bình đẳng); không đồng nhất với quyền phân lập của tộc người thiểu số và kiên quyết chống lợi dụng kích động ly khai."
@@ -82,10 +82,10 @@
     "chapter": 6,
     "question": "Nội dung nào vừa là nội dung chủ yếu, vừa là giải pháp quan trọng trong Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin, phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp?",
     "options": {
-      "A": "Các dân tộc hoàn toàn bình đẳng về mặt pháp lý quốc tế.",
-      "B": "Các dân tộc tự lựa chọn mô hình kinh tế khép kín riêng biệt.",
+      "A": "Các dân tộc hoàn toàn bình đẳng về quyền lợi và nghĩa vụ trên mọi lĩnh vực.",
+      "B": "Các dân tộc được quyền tự quyết định vận mệnh và con đường phát triển.",
       "C": "Liên hiệp công nhân tất cả các dân tộc.",
-      "D": "Bảo hộ thương mại tuyệt đối cho các dân tộc có trình độ phát triển thấp."
+      "D": "Xây dựng khối liên minh giữa giai cấp công nhân với giai cấp nông dân."
     },
     "answer": "C",
     "explanation": "Liên hiệp công nhân tất cả các dân tộc phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp, gắn bó chủ nghĩa yêu nước với chủ nghĩa quốc tế chân chính; vừa là nội dung chủ yếu vừa là giải pháp quan trọng."
@@ -95,9 +95,9 @@
     "chapter": 6,
     "question": "Theo tài liệu, đặc điểm đầu tiên về số dân của 54 dân tộc ở Việt Nam được thể hiện như thế nào?",
     "options": {
-      "A": "54 dân tộc có quy mô dân số gần như tương đương nhau trên khắp cả nước.",
-      "B": "Dân tộc Kinh chiếm khoảng 60% dân số, còn lại 53 dân tộc thiểu số chiếm 40%.",
-      "C": "Mọi dân tộc thiểu số ở Việt Nam đều có số dân trên một triệu người.",
+      "A": "Có sự chênh lệch vừa phải: dân tộc Kinh chiếm 75,3%, 53 dân tộc thiểu số chiếm 24,7% và đều có trên một vạn người.",
+      "B": "Có sự phân bố tương đối đều: dân tộc Kinh chiếm 65,7%, 53 dân tộc thiểu số chiếm 34,3% (nhiều dân tộc trên một triệu người).",
+      "C": "Có sự chênh lệch lớn: dân tộc Kinh chiếm 90,2%, 53 dân tộc thiểu số chiếm 9,8% (chưa có dân tộc nào vượt quá một triệu người).",
       "D": "Có sự chênh lệch lớn: dân tộc Kinh chiếm 85,7%, 53 dân tộc thiểu số chiếm 14,3% (có dân tộc chỉ vài trăm người)."
     },
     "answer": "D",
@@ -109,9 +109,9 @@
     "question": "Đặc điểm 'các dân tộc ở Việt Nam cư trú xen kẽ nhau' mang lại hệ quả trực tiếp nào về mặt lãnh thổ tộc người?",
     "options": {
       "A": "Các dân tộc ở Việt Nam không có lãnh thổ tộc người riêng, không có dân tộc nào cư trú duy nhất trên một địa bàn.",
-      "B": "Mỗi dân tộc thiểu số ở Việt Nam đều có một vùng lãnh thổ tự trị riêng biệt và khép kín.",
-      "C": "Các dân tộc hoàn toàn không có sự giao lưu văn hóa hay hiểu biết lẫn nhau trong lịch sử.",
-      "D": "Không bao giờ có nguy cơ nảy sinh mâu thuẫn hay bị thế lực thù địch lợi dụng chia rẽ."
+      "B": "Mỗi dân tộc thiểu số ở Việt Nam đều hình thành vùng lãnh thổ tộc người riêng biệt gắn với đơn vị hành chính tự trị.",
+      "C": "Các dân tộc chỉ cư trú xen kẽ ở vùng đồng bằng đô thị, còn ở miền núi mỗi dân tộc vẫn có lãnh thổ riêng tách biệt.",
+      "D": "Các dân tộc không có lãnh thổ tộc người riêng nên hoàn toàn triệt tiêu mọi nguy cơ nảy sinh mâu thuẫn cục bộ."
     },
     "answer": "A",
     "explanation": "Do tính chất chuyển cư, các dân tộc Việt Nam cư trú phân tán, xen kẽ nên không có lãnh thổ tộc người riêng; điều này vừa thuận lợi giao lưu tạo văn hóa thống nhất trong đa dạng, vừa dễ bị thế lực thù địch lợi dụng nếu nảy sinh mâu thuẫn."
@@ -121,10 +121,10 @@
     "chapter": 6,
     "question": "Mặc dù chỉ chiếm 14,3% dân số cả nước, nhưng địa bàn phân bố chủ yếu của 53 dân tộc thiểu số ở Việt Nam có ý nghĩa gì?",
     "options": {
-      "A": "Chủ yếu tập trung ở các khu đô thị trung tâm và đồng bằng ven biển phát triển nhất.",
+      "A": "Cư trú tập trung ở các vùng đồng bằng châu thổ và ven biển, giữ vai trò trung tâm công nghiệp và thương mại của cả nước.",
       "B": "Cư trú ở địa bàn có vị trí chiến lược trọng yếu về kinh tế, an ninh, quốc phòng, môi trường sinh thái (biên giới, hải đảo, vùng sâu vùng xa).",
-      "C": "Nằm hoàn toàn tách biệt với biên giới và không có quan hệ dòng tộc với dân tộc ở các nước láng giềng.",
-      "D": "Không có vai trò quan trọng đối với an ninh quốc phòng và bảo vệ chủ quyền lãnh thổ quốc gia."
+      "C": "Cư trú chủ yếu ở vùng trung du nội địa, tách biệt hoàn toàn với đường biên giới quốc gia và không có quan hệ dòng tộc với nước láng giềng.",
+      "D": "Cư trú phân tán trên địa bàn có giá trị lớn về bảo tồn văn hóa nhưng ít ảnh hưởng đến thế trận quốc phòng, an ninh biên giới quốc gia."
     },
     "answer": "B",
     "explanation": "53 dân tộc thiểu số cư trú trên những vị trí chiến lược trọng yếu về kinh tế, an ninh, quốc phòng, môi trường sinh thái (biên giới, hải đảo, vùng sâu vùng xa) và một số dân tộc có quan hệ dòng tộc với nước láng giềng."
@@ -134,10 +134,10 @@
     "chapter": 6,
     "question": "Quan điểm cơ bản của Đảng ta xác định vị trí của vấn đề dân tộc và đoàn kết dân tộc trong cách mạng Việt Nam như thế nào?",
     "options": {
-      "A": "Là vấn đề tạm thời chỉ cần giải quyết trong giai đoạn kháng chiến giành độc lập.",
-      "B": "Là nhiệm vụ riêng của Ủy ban Dân tộc và chính quyền các tỉnh miền núi phía Bắc.",
+      "A": "Là vấn đề chiến lược quan trọng trong giai đoạn đấu tranh giành độc lập, mang tính hỗ trợ trong thời kỳ xây dựng đất nước.",
+      "B": "Là nhiệm vụ chuyên trách của Ủy ban Dân tộc và chính quyền địa phương ở các tỉnh miền núi, biên giới, vùng sâu, vùng xa.",
       "C": "Là vấn đề chiến lược cơ bản, lâu dài, đồng thời cũng là vấn đề cấp bách hiện nay của cách mạng Việt Nam.",
-      "D": "Là vấn đề thuần túy về văn hóa - du lịch, không liên quan đến an ninh - quốc phòng."
+      "D": "Là vấn đề chủ yếu thuộc lĩnh vực văn hóa - xã hội, cần giải quyết từng bước sau khi hoàn thành công nghiệp hóa, hiện đại hóa."
     },
     "answer": "C",
     "explanation": "Quan điểm cơ bản của Đảng ta: Vấn đề dân tộc và đoàn kết dân tộc là vấn đề chiến lược cơ bản, lâu dài, đồng thời cũng là vấn đề cấp bách hiện nay; công tác dân tộc là nhiệm vụ của toàn Đảng, toàn dân, toàn quân và cả hệ thống chính trị."
@@ -147,9 +147,9 @@
     "chapter": 6,
     "question": "Trong quan điểm ưu tiên đầu tư phát triển kinh tế - xã hội vùng dân tộc và miền núi, Đảng ta nhấn mạnh trước hết tập trung vào lĩnh vực nào?",
     "options": {
-      "A": "Xây dựng các khu vui chơi giải trí cao cấp và trung tâm tài chính quốc tế.",
-      "B": "Di dời toàn bộ đồng bào dân tộc thiểu số về sinh sống tập trung tại các thành phố lớn.",
-      "C": "Chỉ hỗ trợ trợ cấp tiêu dùng ngắn hạn mà không cần khai thác tiềm năng, nội lực tại chỗ.",
+      "A": "Phát triển công nghiệp nặng và các khu chế xuất xuất khẩu, mở rộng đô thị hóa nhanh gắn với chuyển dịch dân cư về đồng bằng.",
+      "B": "Phát triển thương mại biên mậu và dịch vụ du lịch cao cấp, ưu tiên thu hút nguồn vốn đầu tư nước ngoài vào vùng lõi rừng đặc dụng.",
+      "C": "Thực hiện chính sách trợ cấp tiêu dùng trực tiếp lâu dài cho hộ nghèo, lấy nguồn hỗ trợ từ ngân sách trung ương làm động lực duy nhất.",
       "D": "Phát triển giao thông và cơ sở hạ tầng, xóa đói giảm nghèo, khai thác tiềm năng vùng gắn với bảo vệ môi trường sinh thái."
     },
     "answer": "D",
@@ -161,9 +161,9 @@
     "question": "Trong chính sách dân tộc toàn diện của Đảng và Nhà nước ta, lĩnh vực nào được khẳng định là nền tảng để tăng cường đoàn kết, thực hiện bình đẳng dân tộc và khắc phục chênh lệch trình độ phát triển?",
     "options": {
       "A": "Phát triển kinh tế - xã hội của các dân tộc, đặc biệt ở miền núi, vùng sâu, vùng xa, biên giới.",
-      "B": "Xây dựng các quy định hành chính tách biệt vùng đồng bào dân tộc thiểu số khỏi thị trường chung.",
-      "C": "Đồng nhất hóa toàn bộ ngôn ngữ và phong tục tập quán của 53 dân tộc thiểu số.",
-      "D": "Chỉ tập trung xây dựng lực lượng vũ trang mà chưa cần đầu tư phát triển y tế, giáo dục."
+      "B": "Phát triển văn hóa truyền thống và ngôn ngữ riêng, bảo đảm duy trì nguyên vẹn mọi tập quán cổ truyền.",
+      "C": "Tăng cường củng cố quốc phòng - an ninh tại địa bàn chiến lược nhằm ngăn chặn hoạt động chia rẽ dân tộc.",
+      "D": "Xây dựng cơ chế hành chính tự trị riêng biệt cho các vùng dân tộc thiểu số tách khỏi hệ thống quản lý chung."
     },
     "answer": "A",
     "explanation": "Tài liệu khẳng định: Phát triển kinh tế - xã hội của các dân tộc là nền tảng để tăng cường đoàn kết và thực hiện quyền bình đẳng dân tộc, là cơ sở từng bước khắc phục sự chênh lệch trình độ phát triển giữa các dân tộc."
@@ -173,10 +173,10 @@
     "chapter": 6,
     "question": "Theo chủ nghĩa Mác - Lênin, xét về bản chất, tôn giáo được định nghĩa là gì?",
     "options": {
-      "A": "Một lực lượng siêu nhiên có thật từ bên ngoài tạo ra toàn bộ thế giới tự nhiên và xã hội.",
+      "A": "Một lực lượng tinh thần siêu nhiên có trước tự nhiên và xã hội, quyết định trực tiếp sự vận động của lịch sử nhân loại.",
       "B": "Một hình thái ý thức xã hội phản ánh hư ảo hiện thực khách quan; một hiện tượng xã hội - văn hóa do con người sáng tạo ra.",
-      "C": "Một học thuyết khoa học thực nghiệm giải thích chính xác các quy luật vận động của tự nhiên.",
-      "D": "Một hiện tượng tâm lý cá nhân bất biến, hoàn toàn thoát ly khỏi điều kiện sản xuất vật chất và kinh tế."
+      "C": "Một hệ thống tri thức khoa học phản ánh trung thực các quy luật khách quan của tự nhiên, xã hội và tư duy con người.",
+      "D": "Một hiện tượng tâm lý cá nhân mang tính vĩnh hằng, tồn tại độc lập và không chịu sự chi phối của cơ sở kinh tế - xã hội."
     },
     "answer": "B",
     "explanation": "Chủ nghĩa Mác - Lênin chỉ rõ: tôn giáo là một hình thái ý thức xã hội phản ánh hư ảo hiện thực khách quan (lực lượng trần thế mang hình thức siêu trần thế), là hiện tượng xã hội - văn hóa do con người sáng tạo ra và bị chi phối bởi cơ sở kinh tế."
@@ -186,10 +186,10 @@
     "chapter": 6,
     "question": "Xét về phương diện thế giới quan, các tôn giáo mang thế giới quan nào và thái độ của những người cộng sản đối với nhu cầu tín ngưỡng của nhân dân ra sao?",
     "options": {
-      "A": "Mang thế giới quan duy vật biện chứng; người cộng sản đồng nhất hoàn toàn với giáo lý tôn giáo.",
-      "B": "Mang thế giới quan duy tâm; người cộng sản chủ trương dùng mệnh lệnh hành chính trấn áp mọi tôn giáo.",
+      "A": "Mang thế giới quan duy vật tự phát; người cộng sản kế thừa nguyên vẹn giáo lý tôn giáo làm cơ sở lý luận của mình.",
+      "B": "Mang thế giới quan duy tâm; người cộng sản chủ trương dùng mệnh lệnh hành chính xóa bỏ nhanh mọi sinh hoạt tôn giáo.",
       "C": "Mang thế giới quan duy tâm; người cộng sản không xem thường hay trấn áp mà tôn trọng quyền tự do tín ngưỡng của nhân dân.",
-      "D": "Không mang bất kỳ thế giới quan nào nên không có sự khác biệt với thế giới quan của chủ nghĩa Mác - Lênin."
+      "D": "Mang thế giới quan nhị nguyên; người cộng sản đứng trung lập và không có sự phân biệt về thế giới quan với tôn giáo."
     },
     "answer": "C",
     "explanation": "Các tôn giáo mang thế giới quan duy tâm, khác với thế giới quan duy vật biện chứng của chủ nghĩa Mác - Lênin; nhưng người cộng sản không bao giờ xem thường hay trấn áp mà luôn tôn trọng quyền tự do tín ngưỡng, theo hoặc không theo tôn giáo của nhân dân."
@@ -199,9 +199,9 @@
     "chapter": 6,
     "question": "Sự khác biệt căn bản giữa 'tín ngưỡng' và 'mê tín dị đoan' là gì?",
     "options": {
-      "A": "Tín ngưỡng và mê tín dị đoan hoàn toàn đồng nhất nhau và đều bị pháp luật nghiêm cấm.",
-      "B": "Tín ngưỡng chỉ có ở các tôn giáo lớn từ nước ngoài, còn mê tín dị đoan chỉ xuất hiện ở nông thôn.",
-      "C": "Mê tín dị đoan là cơ sở khoa học giúp nâng cao đời sống văn hóa tinh thần của cộng đồng.",
+      "A": "Tín ngưỡng chỉ hình thành trong các tôn giáo lớn có giáo lý chặt chẽ; còn mê tín dị đoan là các tập tục thờ cúng dân gian tại gia đình và cộng đồng.",
+      "B": "Tín ngưỡng và mê tín dị đoan đều là niềm tin vào lực lượng siêu nhiên nên có bản chất xã hội giống nhau và cùng bị hạn chế trong đời sống cộng đồng.",
+      "C": "Tín ngưỡng là hoạt động tâm linh mang tính cá nhân tự phát; còn mê tín dị đoan là hệ thống nghi lễ có tổ chức gắn liền với truyền thống văn hóa dân tộc.",
       "D": "Tín ngưỡng là niềm tin, sự ngưỡng mộ hướng thiện (như thờ cúng tổ tiên); còn mê tín dị đoan là niềm tin mê muội, cuồng tín dẫn tới hành vi cực đoan, trái đạo đức, pháp luật, gây tổn hại xã hội."
     },
     "answer": "D",
@@ -213,9 +213,9 @@
     "question": "Ba nguồn gốc cơ bản dẫn đến sự ra đời và tồn tại của tôn giáo theo quan điểm Mác - Lênin là gì?",
     "options": {
       "A": "Nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc nhận thức; và nguồn gốc tâm lý.",
-      "B": "Nguồn gốc địa lý; nguồn gốc ngôn ngữ học; và nguồn gốc sinh học di truyền.",
-      "C": "Nguồn gốc thương mại quốc tế; nguồn gốc quân sự; và nguồn gốc công nghiệp hóa.",
-      "D": "Nguồn gốc pháp lý nhà nước; nguồn gốc nghệ thuật; và nguồn gốc khí hậu thời tiết."
+      "B": "Nguồn gốc tự nhiên, địa lý - sinh học; nguồn gốc văn hóa; và nguồn gốc đạo đức.",
+      "C": "Nguồn gốc giai cấp, chính trị - pháp quyền; nguồn gốc ngôn ngữ; và nguồn gốc giáo dục.",
+      "D": "Nguồn gốc kinh tế, thương mại - đô thị; nguồn gốc khoa học; và nguồn gốc truyền thống."
     },
     "answer": "A",
     "explanation": "Tôn giáo có 3 nguồn gốc cơ bản: nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc nhận thức; và nguồn gốc tâm lý."
@@ -225,10 +225,10 @@
     "chapter": 6,
     "question": "Thực chất 'nguồn gốc nhận thức' của tôn giáo được lý giải như thế nào?",
     "options": {
-      "A": "Do con người đã nắm vững toàn bộ quy luật tự nhiên và xã hội nên tự nguyện sáng tạo tôn giáo.",
+      "A": "Do con người đã nắm vững bản chất mọi quy luật khách quan nhưng vẫn cần một biểu tượng tinh thần để củng cố đạo đức xã hội.",
       "B": "Do sự giới hạn nhận thức, dân trí thấp và sự tuyệt đối hóa, cường điệu mặt chủ thể biến nội dung khách quan thành siêu nhiên.",
-      "C": "Chỉ phát sinh từ sự sợ hãi trước thiên tai mà không liên quan đến khoảng cách giữa 'biết' và 'chưa biết'.",
-      "D": "Do trình độ khoa học hiện đại phát triển quá cao khiến con người không còn tin vào thực tại."
+      "C": "Do con người luôn bất lực trước thiên tai và áp bức giai cấp, hoàn toàn không liên quan đến khoảng cách giữa 'biết' và 'chưa biết'.",
+      "D": "Do sự phát triển quá nhanh của khoa học hiện đại làm đứt gãy niềm tin vào thực tại khách quan và thúc đẩy tư duy siêu hình."
     },
     "answer": "B",
     "explanation": "Thực chất nguồn gốc nhận thức của tôn giáo là khi nhận thức có giới hạn hoặc dân trí thấp, con người tuyệt đối hóa, cường điệu mặt chủ thể của nhận thức, biến nội dung khách quan thành cái siêu nhiên, thần thánh."
@@ -238,10 +238,10 @@
     "chapter": 6,
     "question": "Ngoài yếu tố tâm lý sợ hãi hay lo âu trước bệnh tật, may rủi, nguồn gốc tâm lý của tôn giáo còn bắt nguồn từ những tình cảm nào?",
     "options": {
-      "A": "Chỉ duy nhất từ sự tuyệt vọng và bi quan trước những biến cố tiêu cực trong cuộc sống.",
-      "B": "Từ tâm lý ganh đua vật chất và mong muốn tích lũy tài sản cá nhân trong nền kinh tế thị trường.",
+      "A": "Chỉ bắt nguồn từ tâm lý bi quan, tuyệt vọng và bất lực kéo dài của con người trước những biến cố tiêu cực của đời sống.",
+      "B": "Cả từ tâm lý ganh đua lợi ích vật chất và khát vọng chiếm hữu tài sản cá nhân ngày càng lớn trong nền kinh tế thị trường.",
       "C": "Cả từ những tình cảm tích cực như tình yêu, lòng biết ơn, lòng kính trọng đối với người có công với nước, với dân.",
-      "D": "Hoàn toàn không liên quan đến tình cảm đạo đức hay truyền thống uống nước nhớ nguồn của dân tộc."
+      "D": "Cả từ tâm lý bảo thủ, khép kín địa phương muốn tách biệt hoàn toàn với truyền thống đạo đức và lịch sử của dân tộc."
     },
     "answer": "C",
     "explanation": "Nguồn gốc tâm lý không chỉ đến từ sự sợ hãi, mong bình yên khi làm việc lớn mà còn từ cả tình cảm tích cực như tình yêu, lòng biết ơn, kính trọng người có công với nước, với dân (thờ anh hùng dân tộc, Thành hoàng làng)."
@@ -251,9 +251,9 @@
     "chapter": 6,
     "question": "Tính chất chính trị của tôn giáo xuất hiện từ giai đoạn lịch sử nào?",
     "options": {
-      "A": "Xuất hiện ngay từ buổi đầu của xã hội công xã nguyên thủy khi chưa có giai cấp.",
-      "B": "Chỉ xuất hiện từ cuối thế kỷ XX khi quá trình toàn cầu hóa diễn ra mạnh mẽ.",
-      "C": "Tôn giáo hoàn toàn không bao giờ mang tính chính trị trong bất kỳ chế độ xã hội nào.",
+      "A": "Xuất hiện ngay từ buổi đầu của chế độ công xã nguyên thủy khi con người bắt đầu có tín ngưỡng sơ khai.",
+      "B": "Chỉ xuất hiện từ thời kỳ chủ nghĩa tư bản hình thành khi giáo hội tham gia vào thị trường chính trị.",
+      "C": "Chỉ xuất hiện trong thời kỳ quá độ lên chủ nghĩa xã hội khi các thế lực thù địch lợi dụng tôn giáo.",
       "D": "Chỉ xuất hiện khi xã hội đã phân chia giai cấp, có sự khác biệt và đối kháng về lợi ích giai cấp."
     },
     "answer": "D",
@@ -265,9 +265,9 @@
     "question": "Tính quần chúng của tôn giáo được thể hiện trên hai khía cạnh chủ yếu nào?",
     "options": {
       "A": "Số lượng tín đồ đông đảo (gần 3/4 dân số thế giới) và là nơi sinh hoạt văn hóa, tinh thần phản ánh khát vọng nhân văn, hướng thiện.",
-      "B": "Chỉ tồn tại ở một số ít quốc gia châu Âu và chỉ thu hút tầng lớp quý tộc, trí thức cấp cao.",
-      "C": "Tất cả mọi người dân trên thế giới đều bắt buộc phải gia nhập một tổ chức tôn giáo cố định.",
-      "D": "Tôn giáo chỉ phục vụ cho hoạt động chính trị của nhà nước mà không đáp ứng nhu cầu tinh thần."
+      "B": "Số lượng tín đồ chiếm khoảng 1/4 dân số thế giới và chỉ tập trung chủ yếu trong tầng lớp trí thức, quý tộc ở các quốc gia phát triển.",
+      "C": "Số lượng tín đồ đông đảo trên toàn cầu và là thiết chế hành chính bắt buộc mọi công dân phải gia nhập để tham gia đời sống chính trị.",
+      "D": "Sự tồn tại lâu dài qua mọi chế độ xã hội và khả năng thay thế hoàn toàn vai trò của khoa học, giáo dục trong đời sống tinh thần."
     },
     "answer": "A",
     "explanation": "Tính quần chúng thể hiện ở số lượng tín đồ rất đông đảo (gần 3/4 dân số thế giới) và tôn giáo là nơi sinh hoạt văn hóa, tinh thần, phản ánh khát vọng tự do, bình đẳng, bác ái, tính nhân văn, hướng thiện."
@@ -277,10 +277,10 @@
     "chapter": 6,
     "question": "Theo nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên CNXH, muốn khắc phục dần những ảnh hưởng tiêu cực của tôn giáo cần phải làm gì?",
     "options": {
-      "A": "Dùng biện pháp hành chính cưỡng chế cấm đoán mọi sinh hoạt tôn giáo hợp pháp của nhân dân.",
+      "A": "Áp dụng các biện pháp hành chính cứng rắn nhằm thu hẹp dần phạm vi hoạt động và lễ nghi của các tổ chức tôn giáo.",
       "B": "Gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới không có áp bức, bất công, nghèo đói và thất học.",
-      "C": "Can thiệp trực tiếp vào công việc nội bộ, giáo lý và lễ nghi thuần túy của các tổ chức giáo hội.",
-      "D": "Chỉ cần tuyên truyền lý luận thuần túy mà không cần thay đổi điều kiện tồn tại xã hội hiện thực."
+      "C": "Can thiệp trực tiếp vào hệ thống giáo lý, giáo luật và công việc tổ chức nội bộ của các giáo hội tôn giáo hiện có.",
+      "D": "Tập trung đẩy mạnh tuyên truyền chủ nghĩa vô thần khoa học mà không cần làm thay đổi cơ sở kinh tế - xã hội hiện thực."
     },
     "answer": "B",
     "explanation": "Nguyên tắc thứ hai: khắc phục dần ảnh hưởng tiêu cực của tôn giáo phải gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới (xóa bỏ nguồn gốc áp bức, bất công, nghèo đói, thất học) và không can thiệp công việc nội bộ tôn giáo."
@@ -290,10 +290,10 @@
     "chapter": 6,
     "question": "Trong nguyên tắc phân biệt hai mặt chính trị và tư tưởng của vấn đề tôn giáo, sự khác nhau về bản chất giữa hai mặt này là gì?",
     "options": {
-      "A": "Mặt chính trị là mâu thuẫn không đối kháng về niềm tin; mặt tư tưởng là mâu thuẫn đối kháng giai cấp.",
-      "B": "Cả hai mặt chính trị và tư tưởng đều là mâu thuẫn đối kháng gay gắt cần phải trấn áp bằng vũ lực.",
+      "A": "Mặt chính trị phản ánh sự khác biệt niềm tin không đối kháng; mặt tư tưởng phản ánh mâu thuẫn đối kháng về lợi ích giai cấp.",
+      "B": "Cả hai mặt chính trị và tư tưởng đều phản ánh mâu thuẫn đối kháng về lợi ích giai cấp cần phải kiên quyết đấu tranh xóa bỏ.",
       "C": "Mặt chính trị phản ánh mâu thuẫn đối kháng lợi ích giai cấp/thế lực lợi dụng tôn giáo; mặt tư tưởng phản ánh khác biệt niềm tin không đối kháng.",
-      "D": "Mặt chính trị và mặt tư tưởng luôn tách biệt hoàn toàn, không bao giờ đan xen nhau trong thực tế."
+      "D": "Mặt chính trị chỉ xuất hiện ở các tôn giáo ngoại nhập; còn mặt tư tưởng chỉ xuất hiện ở các tín ngưỡng dân gian nội sinh."
     },
     "answer": "C",
     "explanation": "Mặt chính trị phản ánh mâu thuẫn đối kháng về lợi ích kinh tế, chính trị (nhất là thế lực lợi dụng tôn giáo chống cách mạng); mặt tư tưởng biểu hiện sự khác nhau về niềm tin tôn giáo, phản ánh mâu thuẫn không mang tính đối kháng."
@@ -303,9 +303,9 @@
     "chapter": 6,
     "question": "Vì sao khi giải quyết vấn đề tín ngưỡng, tôn giáo cần phải quán triệt 'quan điểm lịch sử cụ thể'?",
     "options": {
-      "A": "Vì mọi tôn giáo đều hoàn toàn bất biến và đóng vai trò giống hệt nhau ở mọi thời kỳ lịch sử.",
-      "B": "Vì giáo hội và giáo dân ở mọi giai đoạn đều luôn có thái độ chính trị thống nhất tuyệt đối.",
-      "C": "Vì không cần xem xét điều kiện kinh tế - xã hội khi đánh giá tác động của một tôn giáo cụ thể.",
+      "A": "Vì các tôn giáo có bản chất siêu nhiên bất biến nên vai trò và tác động xã hội của chúng ở mọi thời kỳ đều hoàn toàn giống nhau.",
+      "B": "Vì thái độ chính trị của giáo hội, giáo sĩ và giáo dân trong cùng một tôn giáo luôn thống nhất tuyệt đối ở mọi giai đoạn.",
+      "C": "Vì cần đánh giá mọi tôn giáo chỉ dựa trên văn bản giáo lý gốc mà không cần xét đến điều kiện kinh tế - xã hội đương đại.",
       "D": "Vì tôn giáo luôn vận động, biến đổi theo điều kiện KT-XH-lịch sử cụ thể và vai trò từng tôn giáo ở mỗi thời kỳ là khác nhau."
     },
     "answer": "D",
@@ -317,9 +317,9 @@
     "question": "Trong đặc điểm tôn giáo ở Việt Nam, hai tôn giáo nào sau đây được nêu là ví dụ tiêu biểu cho tôn giáo nội sinh (hình thành trong nước)?",
     "options": {
       "A": "Đạo Cao Đài và Phật giáo Hòa Hảo.",
-      "B": "Công giáo và Đạo Tin Lành.",
-      "C": "Hồi giáo và Đạo Baha'i.",
-      "D": "Phật giáo Bắc Tông và Công giáo."
+      "B": "Công giáo và Đạo Tin Lành Việt Nam.",
+      "C": "Phật giáo Nam Tông và Đạo Hồi giáo.",
+      "D": "Đạo Baha'i và Phật giáo Bắc Tông."
     },
     "answer": "A",
     "explanation": "Việt Nam có 13 tôn giáo được công nhận tư cách pháp nhân, gồm các tôn giáo du nhập từ bên ngoài (Phật giáo, Công giáo, Tin Lành, Hồi giáo...) và các tôn giáo nội sinh như Cao Đài, Hòa Hảo."
@@ -329,10 +329,10 @@
     "chapter": 6,
     "question": "Đặc điểm nổi bật về mối quan hệ chung sống giữa các tôn giáo khác nhau ở Việt Nam trong suốt lịch sử là gì?",
     "options": {
-      "A": "Thường xuyên xảy ra xung đột vũ trang và chiến tranh tôn giáo kéo dài giữa các địa phương.",
+      "A": "Đa dạng về số lượng nhưng thường xuyên xảy ra xung đột giáo phái và chiến tranh tôn giáo kéo dài giữa các vùng miền.",
       "B": "Đa dạng, đan xen, chung sống hòa bình, tôn trọng niềm tin nhau và chưa từng xảy ra xung đột, chiến tranh tôn giáo.",
-      "C": "Các tôn giáo du nhập hoàn toàn giữ nguyên bản gốc ngoại lai mà không chịu ảnh hưởng bản sắc văn hóa Việt Nam.",
-      "D": "Mỗi tôn giáo chỉ được phép hoạt động khép kín trong một tỉnh duy nhất không giao lưu với nhau."
+      "C": "Chung sống hòa bình nhưng các tôn giáo du nhập hoàn toàn giữ nguyên bản gốc ngoại lai, không mang dấu ấn văn hóa Việt Nam.",
+      "D": "Phân bố tách biệt theo ranh giới địa lý từng tỉnh, hạn chế tối đa sự giao lưu và đan xen niềm tin giữa các cộng đồng."
     },
     "answer": "B",
     "explanation": "Đặc điểm thứ hai: Tôn giáo ở Việt Nam đa dạng, đan xen, chung sống hòa bình, tôn trọng niềm tin nhau, chưa từng xảy ra xung đột, chiến tranh tôn giáo và tôn giáo du nhập nào cũng mang dấu ấn văn hóa Việt Nam."
@@ -342,10 +342,10 @@
     "chapter": 6,
     "question": "Thành phần chủ yếu và ước vọng chung của đại đa số tín đồ các tôn giáo ở Việt Nam là gì?",
     "options": {
-      "A": "Chủ yếu là tầng lớp quý tộc cũ và mong muốn tách khỏi đời sống chính trị - xã hội của đất nước.",
-      "B": "Chỉ gồm các chức sắc chuyên nghiệp sống tách biệt hoàn toàn với cộng đồng dân cư.",
+      "A": "Phần lớn là tầng lớp thương nhân và tiểu tư sản đô thị có mong muốn tách biệt đời sống đạo khỏi đời sống chính trị.",
+      "B": "Chủ yếu là đội ngũ chức sắc, tu sĩ chuyên nghiệp sống khép kín trong các cơ sở thờ tự và ít gắn bó với cộng đồng.",
       "C": "Phần lớn là nhân dân lao động có lòng yêu nước, tinh thần dân tộc và ước vọng sống 'tốt đời, đẹp đạo'.",
-      "D": "Phần lớn là người nước ngoài sinh sống ngắn hạn tại các khu công nghiệp lớn."
+      "D": "Phần lớn là đồng bào dân tộc thiểu số ở vùng sâu, vùng xa có nhu cầu thành lập các tổ chức xã hội độc lập."
     },
     "answer": "C",
     "explanation": "Đặc điểm thứ ba: Tín đồ các tôn giáo Việt Nam phần lớn là nhân dân lao động, có lòng yêu nước, tinh thần dân tộc, đi theo Đảng, cách mạng và có ước vọng sống 'tốt đời, đẹp đạo'."
@@ -355,9 +355,9 @@
     "chapter": 6,
     "question": "Vì các tôn giáo ở Việt Nam (cả ngoại nhập và nội sinh) đều có quan hệ với tổ chức, cá nhân tôn giáo ở nước ngoài, việc giải quyết vấn đề tôn giáo cần bảo đảm yêu cầu nào?",
     "options": {
-      "A": "Cấm tuyệt đối mọi hoạt động giao lưu tôn giáo quốc tế để bảo vệ an ninh chính trị.",
-      "B": "Để các tổ chức tôn giáo quốc tế tự do chi phối hoạt động nội bộ mà không cần quản lý nhà nước.",
-      "C": "Chỉ cho phép tôn giáo nội sinh có quan hệ đối ngoại, còn các tôn giáo du nhập thì đóng cửa.",
+      "A": "Đóng cửa hoàn toàn các hoạt động giao lưu tôn giáo quốc tế nhằm phòng ngừa triệt để mọi nguy cơ can thiệp vào an ninh chính trị.",
+      "B": "Mở rộng tự do tuyệt đối các quan hệ tôn giáo xuyên biên giới và để tổ chức tôn giáo quốc tế tự điều hành hoạt động nội bộ.",
+      "C": "Chỉ cho phép các tôn giáo nội sinh duy trì quan hệ đối ngoại, đồng thời chấm dứt mọi liên hệ quốc tế của các tôn giáo ngoại nhập.",
       "D": "Kết hợp mở rộng giao lưu hợp tác quốc tế với bảo đảm độc lập, chủ quyền, không để kẻ địch lợi dụng chống phá, can thiệp nội bộ."
     },
     "answer": "D",
@@ -369,9 +369,9 @@
     "question": "Khi khẳng định tín ngưỡng, tôn giáo là nhu cầu tinh thần của một bộ phận nhân dân và sẽ tồn tại lâu dài cùng dân tộc, Đảng ta tránh được hai khuynh hướng sai lầm nào?",
     "options": {
       "A": "Tả khuynh (dùng biện pháp hành chính làm tôn giáo mất đi) và hữu khuynh (coi tôn giáo là bất biến, thoát ly cơ sở KT-XH).",
-      "B": "Chủ nghĩa giáo điều trong kinh tế và chủ nghĩa bảo hộ trong thương mại quốc tế.",
-      "C": "Khuynh hướng phát triển công nghiệp quá nhanh và khuynh hướng xem nhẹ giáo dục phổ thông.",
-      "D": "Khuynh hướng mở rộng dân chủ trực tiếp và khuynh hướng tăng cường quản lý pháp luật."
+      "B": "Giáo điều (đồng nhất hoàn toàn tôn giáo với tín ngưỡng dân gian) và thực dụng (chỉ chú trọng quản lý mặt tài chính của giáo hội).",
+      "C": "Cực đoan (cấm toàn bộ tôn giáo ngoại nhập) và bảo thủ (chỉ công nhận tư cách pháp nhân cho các tôn giáo nội sinh truyền thống).",
+      "D": "Chủ quan (tách rời tôn giáo khỏi pháp luật nhà nước) và cơ hội (giao quyền quản lý nhà nước về tôn giáo cho các tổ chức xã hội)."
     },
     "answer": "A",
     "explanation": "Khẳng định tôn giáo tồn tại lâu dài tránh cả 2 sai lầm: chủ quan tả khuynh (tưởng dùng biện pháp hành chính hay dân trí cao là xóa bỏ ngay tôn giáo) và duy tâm hữu khuynh (coi tôn giáo bất biến, thoát ly cơ sở KT-XH)."
@@ -381,10 +381,10 @@
     "chapter": 6,
     "question": "Trong chính sách của Đảng và Nhà nước Việt Nam đối với tín ngưỡng, tôn giáo hiện nay, nội dung nào được xác định là 'nội dung cốt lõi của công tác tôn giáo'?",
     "options": {
-      "A": "Cấp phép xây dựng thật nhiều cơ sở thờ tự mới tại tất cả các địa bàn đô thị.",
+      "A": "Công tác quản lý hành chính nhà nước nhằm kiểm soát chặt chẽ số lượng chức sắc và việc xây dựng mới cơ sở thờ tự.",
       "B": "Công tác vận động quần chúng nhằm động viên đồng bào nêu cao tinh thần yêu nước, bảo vệ độc lập và thống nhất đất nước.",
-      "C": "Ban hành các quy định hạn chế số lượng người tham gia sinh hoạt tôn giáo hàng năm.",
-      "D": "Giao hoàn toàn việc quản lý tôn giáo cho riêng các tổ chức giáo hội tự điều tiết."
+      "C": "Công tác đấu tranh tư tưởng nhằm thuyết phục toàn thể tín đồ từ bỏ niềm tin tôn giáo để theo thế giới quan duy vật.",
+      "D": "Công tác đối ngoại tôn giáo nhằm chuyển giao việc quản lý sinh hoạt tín ngưỡng cho các tổ chức giáo hội tự điều tiết."
     },
     "answer": "B",
     "explanation": "Nội dung cốt lõi của công tác tôn giáo là công tác vận động quần chúng nhằm động viên đồng bào nêu cao tinh thần yêu nước, ý thức bảo vệ độc lập và thống nhất đất nước thông qua thực hiện tốt các chính sách KT-XH, ANQP."
@@ -394,10 +394,10 @@
     "chapter": 6,
     "question": "Chính sách của Đảng, Nhà nước Việt Nam quy định trách nhiệm thực hiện công tác tôn giáo thuộc về ai?",
     "options": {
-      "A": "Chỉ thuộc trách nhiệm riêng của Ban Tôn giáo Chính phủ ở cấp trung ương.",
-      "B": "Chỉ thuộc trách nhiệm của lực lượng công an và cơ quan tư pháp các cấp.",
+      "A": "Là trách nhiệm chuyên trách của Ban Tôn giáo Chính phủ và hệ thống cơ quan quản lý tôn giáo ở cấp trung ương.",
+      "B": "Là trách nhiệm chủ yếu của lực lượng công an nhân dân và cơ quan tư pháp các cấp trong bảo vệ an ninh chính trị.",
       "C": "Là trách nhiệm của cả hệ thống chính trị (Đảng, chính quyền, Mặt trận Tổ quốc, đoàn thể) do Đảng lãnh đạo.",
-      "D": "Chỉ thuộc trách nhiệm của hàng ngũ chức sắc và chức việc các tổ chức tôn giáo."
+      "D": "Là trách nhiệm tự quản của hàng ngũ chức sắc, chức việc và hội đồng trị sự của các tổ chức tôn giáo hợp pháp."
     },
     "answer": "C",
     "explanation": "Công tác tôn giáo là trách nhiệm của cả hệ thống chính trị bao gồm tổ chức đảng, chính quyền, Mặt trận Tổ quốc, các đoàn thể chính trị do Đảng lãnh đạo, đồng thời củng cố bộ máy và đội ngũ cán bộ chuyên trách."
@@ -407,9 +407,9 @@
     "chapter": 6,
     "question": "Về vấn đề theo đạo và truyền đạo tại Việt Nam hiện nay, pháp luật quy định nguyên tắc nào?",
     "options": {
-      "A": "Cho phép tự do truyền đạo ở mọi nơi theo mọi hình thức mà không cần tuân thủ pháp luật.",
-      "B": "Cấm hoàn toàn mọi hoạt động hành đạo tại gia đình và tại các cơ sở thờ tự hợp pháp.",
-      "C": "Cho phép các tổ chức tôn giáo ép buộc người dân địa phương phải theo đạo để tăng tín đồ.",
+      "A": "Tự do hành đạo và truyền đạo ở mọi địa điểm công cộng theo nhu cầu riêng của từng tổ chức tôn giáo mà không cần đăng ký pháp lý.",
+      "B": "Tự do hành đạo tại các cơ sở thờ tự được công nhận, nhưng nghiêm cấm mọi hình thức sinh hoạt và hành đạo tại gia đình tín đồ.",
+      "C": "Tự do hành đạo tại gia đình và cơ sở hợp pháp; cho phép các tổ chức tôn giáo vận động bắt buộc cư dân địa phương gia nhập đạo.",
       "D": "Tự do hành đạo tại gia đình và cơ sở hợp pháp; mọi hoạt động theo đạo, truyền đạo phải tuân thủ Hiến pháp, pháp luật, nghiêm cấm truyền đạo trái phép."
     },
     "answer": "D",
@@ -421,9 +421,9 @@
     "question": "Yếu tố nào đã tạo nên nét đặc thù sâu sắc, chi phối mạnh mẽ mối quan hệ dân tộc và tôn giáo ở Việt Nam, thậm chí làm biến đổi cả các tôn giáo du nhập từ bên ngoài?",
     "options": {
       "A": "Tín ngưỡng truyền thống của người Việt ở 3 cấp độ: gia đình (tổ tiên), làng xã (Thành hoàng) và quốc gia (Vua Hùng).",
-      "B": "Sự tách biệt tuyệt đối giữa các tôn giáo du nhập với lịch sử dựng nước và giữ nước của dân tộc.",
-      "C": "Sự thống trị độc tôn của một tôn giáo duy nhất trong suốt chiều dài lịch sử phong kiến Việt Nam.",
-      "D": "Chính sách cấm hoàn toàn mọi hình thức lễ nghi thờ cúng dân gian tại gia đình và làng xã."
+      "B": "Sự tách biệt chặt chẽ giữa các tôn giáo du nhập từ bên ngoài với truyền thống lịch sử dựng nước và giữ nước của dân tộc.",
+      "C": "Sự thống trị độc tôn của một tôn giáo nhà nước duy nhất được thiết lập xuyên suốt các triều đại phong kiến Việt Nam.",
+      "D": "Hệ thống pháp luật cổ truyền nghiêm cấm mọi hình thức du nhập giáo lý ngoại lai vào đời sống sinh hoạt của cộng đồng."
     },
     "answer": "A",
     "explanation": "Quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ bởi tín ngưỡng truyền thống ở 3 cấp độ: gia đình (thờ cúng tổ tiên), làng xã (Thành hoàng làng) và quốc gia (thờ các Vua Hùng - nghĩa 'đồng bào')."
@@ -433,10 +433,10 @@
     "chapter": 6,
     "question": "Ở cấp độ quốc gia, đỉnh cao của sự hội tụ đoàn kết thống nhất cộng đồng dân tộc Việt Nam dưới dạng tín ngưỡng được thể hiện qua hoạt động nào?",
     "options": {
-      "A": "Hoạt động giao lưu thương mại định kỳ tại các cảng biển quốc tế lớn.",
+      "A": "Thờ cúng tổ tiên trong phạm vi từng gia đình và dòng họ nhằm duy trì gia phong, đạo hiếu giữa các thế hệ huyết thống.",
       "B": "Hướng về cội nguồn dân tộc chung, thờ cúng các Vua Hùng, thể hiện niềm tự hào con Lạc cháu Hồng và nghĩa 'đồng bào'.",
-      "C": "Việc tổ chức riêng lẻ lễ hội của từng dòng họ mà không có sự liên kết với cộng đồng quốc gia.",
-      "D": "Việc thay thế tín ngưỡng thờ cúng tổ tiên bằng các nghi lễ tôn giáo mới xuất hiện gần đây."
+      "C": "Thờ cúng Thành hoàng làng và các vị tổ nghề tại đình làng nhằm gắn kết cộng đồng cư dân nông nghiệp theo từng địa phương.",
+      "D": "Tổ chức các lễ hội tôn giáo du nhập quy mô lớn nhằm thay thế dần các hình thức tín ngưỡng dân gian truyền thống của dân tộc."
     },
     "answer": "B",
     "explanation": "Ở cấp độ quốc gia, đỉnh cao sự hội tụ đoàn kết dân tộc là người Việt Nam hướng về cội nguồn dân tộc chung — thờ cúng các Vua Hùng, thể hiện niềm tự hào con Lạc cháu Hồng và nghĩa 'đồng bào'."
@@ -446,10 +446,10 @@
     "chapter": 6,
     "question": "Các tổ chức như 'Tin Lành Đề Ga', 'Hà Mòn' ở Tây Nguyên được tài liệu nhận diện là gì?",
     "options": {
-      "A": "Các tôn giáo truyền thống lâu đời đã được Nhà nước Việt Nam công nhận tư cách pháp nhân.",
-      "B": "Các tín ngưỡng dân gian tốt đẹp góp phần củng cố khối đại đoàn kết các dân tộc Tây Nguyên.",
+      "A": "Các tổ chức tôn giáo nội sinh mới hình thành đã được Nhà nước Việt Nam xem xét công nhận tư cách pháp nhân.",
+      "B": "Các hình thức tín ngưỡng dân gian truyền thống góp phần bảo tồn bản sắc văn hóa và đoàn kết các dân tộc Tây Nguyên.",
       "C": "Các tổ chức đội lốt tôn giáo (hiện tượng tôn giáo mới tiêu cực) gây phức tạp an ninh chính trị, phương hại đại đoàn kết.",
-      "D": "Các hiệp hội nghiên cứu lịch sử và bảo tồn ngôn ngữ của đồng bào các dân tộc thiểu số."
+      "D": "Các chi hội hợp pháp trực thuộc giáo hội Tin Lành thế giới hoạt động thuần túy trong lĩnh vực từ thiện, nhân đạo."
     },
     "answer": "C",
     "explanation": "Tài liệu chỉ rõ các hiện tượng tôn giáo mới (Long hoa Di Lặc, Tin Lành Vàng Chứ, Thanh Hải vô thượng sư...) và các tổ chức đội lốt tôn giáo (Tin Lành Đề Ga, Hà Mòn ở Tây Nguyên) mang tính mê tín, truyền đạo trái phép, gây phương hại đại đoàn kết và an ninh."
@@ -459,9 +459,9 @@
     "chapter": 6,
     "question": "Các thế lực thù địch thường xuyên lợi dụng vấn đề dân tộc và tôn giáo để thực hiện 'diễn biến hòa bình' tập trung chủ yếu ở 4 khu vực trọng điểm nào ở Việt Nam?",
     "options": {
-      "A": "Đồng bằng sông Hồng, Đông Bắc Bộ, Bắc Trung Bộ và Đông Nam Bộ.",
-      "B": "Hà Nội, Hải Phòng, Đà Nẵng và Thành phố Hồ Chí Minh.",
-      "C": "Các vùng duyên hải phía Bắc, các khu công nghiệp lớn, vùng trung du và đảo Phú Quốc.",
+      "A": "Đông Bắc Bộ, Đồng bằng sông Hồng, Bắc Trung Bộ và Đông Nam Bộ.",
+      "B": "Tây Bắc, Đông Bắc Bộ, Duyên hải Nam Trung Bộ và Đông Nam Bộ.",
+      "C": "Đồng bằng sông Hồng, Bắc Trung Bộ, Tây Nguyên và Đông Nam Bộ.",
       "D": "Tây Bắc, Tây Nguyên, Tây Nam Bộ và Tây duyên hải miền Trung."
     },
     "answer": "D",
@@ -473,9 +473,9 @@
     "question": "Nguyên tắc quan trọng hàng đầu khi đặt việc giải quyết mối quan hệ dân tộc và tôn giáo trong cộng đồng quốc gia - dân tộc thống nhất theo định hướng XHCN là gì?",
     "options": {
       "A": "Giải quyết vấn đề tôn giáo trên cơ sở vấn đề dân tộc; tuyệt đối không lợi dụng tôn giáo đòi ly khai, chia rẽ đại đoàn kết.",
-      "B": "Đặt lợi ích riêng của từng tổ chức tôn giáo lên trên lợi ích và chủ quyền thống nhất của quốc gia - dân tộc.",
-      "C": "Tách rời hoàn toàn việc giải quyết vấn đề tôn giáo khỏi yêu cầu giữ vững độc lập, chủ quyền lãnh thổ.",
-      "D": "Chấp nhận yêu sách tự trị dân tộc gắn với tôn giáo ở các vùng biên giới để đổi lấy ổn định tạm thời."
+      "B": "Giải quyết vấn đề dân tộc trên cơ sở lợi ích riêng của từng tôn giáo; đặt quyền tự do tôn giáo lên trên chủ quyền quốc gia.",
+      "C": "Giải quyết độc lập vấn đề tôn giáo tách rời vấn đề dân tộc để tránh sự giao thoa phức tạp giữa niềm tin và bản sắc tộc người.",
+      "D": "Chấp nhận mô hình khu tự trị dân tộc gắn với tôn giáo ở vùng biên giới nhằm duy trì sự ổn định xã hội trước mắt tại địa phương."
     },
     "answer": "A",
     "explanation": "Định hướng thứ hai nhấn mạnh nguyên tắc: giải quyết vấn đề tôn giáo trên cơ sở vấn đề dân tộc, tuyệt đối không lợi dụng tôn giáo đòi ly khai dân tộc hay chia rẽ đại đoàn kết, phải bảo đảm giữ vững độc lập, chủ quyền, thống nhất đất nước."
@@ -485,10 +485,10 @@
     "chapter": 6,
     "question": "Âm mưu thâm độc nào của các thế lực thù địch khi kết hợp lợi dụng vấn đề dân tộc với vấn đề tôn giáo mà chúng ta cần chủ động vạch trần, đấu tranh?",
     "options": {
-      "A": "Âm mưu thúc đẩy phát triển giao thông và xóa đói giảm nghèo cho đồng bào dân tộc thiểu số.",
+      "A": "Âm mưu 'dân tộc hóa tôn giáo', gắn kết các tôn giáo ngoại nhập với truyền thống lịch sử và tín ngưỡng bản địa của Việt Nam.",
       "B": "Âm mưu 'tôn giáo hóa dân tộc', kích động ly khai và chia rẽ đoàn kết dân tộc, đoàn kết tôn giáo.",
-      "C": "Âm mưu vận động chức sắc, tín đồ xây dựng cuộc sống 'tốt đời, đẹp đạo' theo pháp luật.",
-      "D": "Âm mưu bảo tồn tiếng nói, chữ viết và bản sắc văn hóa truyền thống của các tộc người."
+      "C": "Âm mưu 'thế tục hóa tín ngưỡng', khuyến khích đồng bào dân tộc thiểu số tách khỏi sinh hoạt lễ nghi truyền thống.",
+      "D": "Âm mưu 'địa phương hóa giáo hội', tách các tổ chức tôn giáo trong nước khỏi mọi mối liên hệ với tổ chức tôn giáo quốc tế."
     },
     "answer": "B",
     "explanation": "Định hướng thứ ba nêu rõ: cần chủ động vạch trần âm mưu thâm độc của các thế lực thù địch lợi dụng, kết hợp vấn đề dân tộc với tôn giáo nhằm 'tôn giáo hóa dân tộc', kích động chia rẽ đoàn kết dân tộc, đoàn kết tôn giáo."
@@ -498,10 +498,10 @@
     "chapter": 6,
     "question": "Theo quan điểm của chủ nghĩa Mác - Lênin về 'tính lịch sử của tôn giáo', khi nào tôn giáo sẽ dần dần mất đi vị trí của nó trong đời sống xã hội và trong nhận thức mỗi người?",
     "options": {
-      "A": "Ngay lập tức sau khi nhà nước xã hội chủ nghĩa ban hành sắc lệnh cấm hành đạo.",
-      "B": "Khi toàn bộ các quốc gia trên thế giới chuyển sang sử dụng chung một ngôn ngữ.",
+      "A": "Ngay khi giai cấp công nhân giành được chính quyền và nhà nước xã hội chủ nghĩa ban hành sắc lệnh xóa bỏ các tổ chức giáo hội.",
+      "B": "Khi nền kinh tế thị trường phát triển ở trình độ cao và mọi quốc gia trên thế giới thống nhất chung một hệ thống ngôn ngữ.",
       "C": "Đến một giai đoạn lịch sử mà khoa học và giáo dục giúp đại đa số nhân dân nhận thức được bản chất các hiện tượng tự nhiên và xã hội.",
-      "D": "Tôn giáo không bao giờ thay đổi hay mất đi vì nó tồn tại vĩnh viễn bên ngoài lịch sử."
+      "D": "Tôn giáo không bao giờ biến đổi hay mất đi vị trí xã hội vì nó là một phạm trù tinh thần vĩnh viễn tồn tại bên ngoài lịch sử."
     },
     "answer": "C",
     "explanation": "Về tính lịch sử của tôn giáo, chủ nghĩa Mác - Lênin chỉ ra: đến một giai đoạn lịch sử nào đó, khi khoa học và giáo dục giúp đại đa số nhân dân nhận thức được bản chất các hiện tượng tự nhiên và xã hội thì tôn giáo sẽ dần mất đi vị trí của nó."
@@ -511,9 +511,9 @@
     "chapter": 6,
     "question": "Để chủ động nắm bắt tình hình và ngăn chặn hoạt động phá hoại trong lĩnh vực dân tộc, tôn giáo, định hướng thứ ba yêu cầu xây dựng quy chế phối hợp chặt chẽ giữa những lực lượng nào?",
     "options": {
-      "A": "Chỉ riêng lực lượng chức sắc các tôn giáo tự phối hợp với nhau ở cấp cơ sở.",
-      "B": "Chỉ riêng cơ quan ngoại giao với các tổ chức nhân quyền phi chính phủ quốc tế.",
-      "C": "Chỉ riêng các doanh nghiệp đầu tư tại vùng núi với các cơ sở thờ tự địa phương.",
+      "A": "Giữa các tổ chức tôn giáo hợp pháp với nhau ở cấp cơ sở nhằm tự quản lý tín đồ mà không cần sự tham gia của chính quyền.",
+      "B": "Giữa cơ quan ngoại giao của nhà nước với các tổ chức nhân quyền phi chính phủ quốc tế trong giám sát tự do tín ngưỡng.",
+      "C": "Giữa các doanh nghiệp đầu tư tại vùng dân tộc thiểu số với các cơ sở thờ tự địa phương trong triển khai hoạt động từ thiện.",
       "D": "Giữa lực lượng công an, quân đội với các đoàn thể trong công tác dân tộc, tôn giáo kết hợp vận động quần chúng."
     },
     "answer": "D",

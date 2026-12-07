@@ -5,9 +5,9 @@
     "question": "Tại sao dân chủ xã hội chủ nghĩa ở Việt Nam phải luôn 'đi đôi với kỷ luật, kỷ cương, được thể chế hóa bằng pháp luật và pháp luật bảo đảm'?",
     "options": {
       "A": "Vì nếu thiếu kỷ cương và pháp luật, dân chủ sẽ bị lợi dụng thành vô chính phủ, xâm phạm quyền lợi chung của xã hội và công dân.",
-      "B": "Vì pháp luật được đặt ra nhằm hạn chế tối đa quyền làm chủ chính đáng của nhân dân lao động.",
-      "C": "Vì dân chủ chỉ có ý nghĩa khi người dân được làm bất cứ điều gì không cần giới hạn pháp lý.",
-      "D": "Vì pháp luật chỉ có vai trò trừng phạt chứ không có chức năng bảo vệ quyền dân chủ."
+      "B": "Vì pháp luật được thiết lập chủ yếu nhằm giới hạn phạm vi tham gia chính trị, qua đó bảo đảm sự độc quyền điều hành của bộ máy hành chính.",
+      "C": "Vì dân chủ chỉ thực sự có hiệu lực khi mọi quy định pháp luật đều được thay thế bằng cơ chế tự giác và hương ước ở cộng đồng dân cư.",
+      "D": "Vì pháp luật chỉ thực hiện chức năng răn đe và trừng phạt hành vi vi phạm, không có vai trò bảo vệ hay mở rộng quyền làm chủ của nhân dân."
     },
     "answer": "A",
     "explanation": "Dân chủ gắn với pháp luật, kỷ luật, kỷ cương bảo đảm quyền làm chủ thực chất, công bằng cho mọi người và ngăn chặn hành vi lợi dụng tự do xâm phạm lợi ích cộng đồng."
@@ -17,10 +17,10 @@
     "chapter": 4,
     "question": "Trong thực tiễn quản trị xã hội hiện nay, việc nhân dân tham gia góp ý dự thảo Luật Đất đai hay quy chế dân chủ ở tổ dân phố thể hiện hình thức dân chủ nào?",
     "options": {
-      "A": "Hình thức dân chủ gián tiếp thông qua ủy quyền hoàn toàn cho đại biểu.",
+      "A": "Hình thức dân chủ gián tiếp — nhân dân ủy quyền toàn bộ cho đại biểu Quốc hội quyết định thay.",
       "B": "Hình thức dân chủ trực tiếp — nhân dân trực tiếp bàn bạc, đóng góp ý kiến và giám sát.",
-      "C": "Hình thức dân chủ quân sự kiểu cộng sản nguyên thủy.",
-      "D": "Hình thức quản lý hành chính mệnh lệnh một chiều từ trên xuống."
+      "C": "Hình thức dân chủ quân sự — nhân dân biểu quyết theo tập quán cộng đồng thời nguyên thủy.",
+      "D": "Hình thức quản lý tập quyền — cơ quan hành chính ban hành mệnh lệnh một chiều từ trên xuống."
     },
     "answer": "B",
     "explanation": "Việc nhân dân trực tiếp tiếp cận thông tin, bàn bạc công việc nhà nước, cộng đồng dân cư và quyết định dân chủ cơ sở là biểu hiện sinh động của hình thức dân chủ trực tiếp."
@@ -30,10 +30,10 @@
     "chapter": 4,
     "question": "Ý nghĩa thực tiễn của nhận định trong văn kiện Đại hội VI (1986): 'Ở đâu, nhân dân lao động có ý thức làm chủ và được làm chủ thật sự, thì ở đấy xuất hiện phong trào cách mạng' là gì?",
     "options": {
-      "A": "Chỉ cần kêu gọi khẩu hiệu chung chung là tự khắc có phong trào thi đua yêu nước.",
-      "B": "Phong trào cách mạng chỉ có thể phát sinh nhờ sự áp đặt hành chính từ cấp trên.",
+      "A": "Chỉ cần đẩy mạnh tuyên truyền khẩu hiệu thi đua yêu nước là tự khắc hình thành phong trào cách mạng sâu rộng mà không cần đổi mới cơ chế.",
+      "B": "Phong trào cách mạng của quần chúng chỉ có thể phát sinh và duy trì bền vững thông qua biện pháp áp đặt hành chính tập trung từ cấp trên.",
       "C": "Phát huy quyền làm chủ thực sự của nhân dân chính là nguồn động lực to lớn nhất thúc đẩy đổi mới và phát triển đất nước.",
-      "D": "Nhân dân chỉ cần có ý thức làm chủ về mặt tinh thần mà không cần được bảo đảm quyền làm chủ thực tế."
+      "D": "Nhân dân chỉ cần có ý thức làm chủ về mặt tư tưởng, tinh thần là đủ, không cần gắn với việc bảo đảm quyền lợi và quyền làm chủ thực tế."
     },
     "answer": "C",
     "explanation": "Thực tiễn cách mạng chứng minh khi nhân dân có ý thức làm chủ và được làm chủ thật sự thì sức mạnh quần chúng được khơi dậy, trở thành động lực mạnh mẽ cho phát triển đất nước."
@@ -43,9 +43,9 @@
     "chapter": 4,
     "question": "Vì sao dân chủ xã hội chủ nghĩa có vai trò 'kiểm soát một cách có hiệu quả quyền lực của nhà nước, ngăn chặn sự tha hóa của quyền lực nhà nước'?",
     "options": {
-      "A": "Vì dân chủ XHCN xóa bỏ toàn bộ cơ quan công quyền nên không còn quyền lực để tha hóa.",
-      "B": "Vì cán bộ nhà nước không bao giờ có nguy cơ quan liêu hay lộng quyền.",
-      "C": "Vì quyền kiểm soát nhà nước được giao hoàn toàn cho các tổ chức quốc tế bên ngoài.",
+      "A": "Vì dân chủ XHCN nhanh chóng xóa bỏ toàn bộ các cơ quan công quyền hành chính ngay trong thời kỳ quá độ nên không còn quyền lực để tha hóa.",
+      "B": "Vì cán bộ, công chức trong bộ máy nhà nước XHCN vốn có bản chất cách mạng thuần khiết nên không bao giờ phát sinh nguy cơ quan liêu, lộng quyền.",
+      "C": "Vì quyền kiểm soát, thanh tra và đánh giá hoạt động của bộ máy nhà nước được chuyển giao hoàn toàn cho các tổ chức giám sát độc lập bên ngoài.",
       "D": "Vì nhân dân lựa chọn đại biểu công bằng, giám sát hoạt động công vụ và có thể bãi miễn, loại bỏ người không đủ phẩm chất, năng lực."
     },
     "answer": "D",
@@ -57,9 +57,9 @@
     "question": "Sự khác biệt bản chất giữa 'quyền lực nhà nước thống nhất, có phân công, phối hợp và kiểm soát' ở Việt Nam với mô hình 'tam quyền phân lập' tư sản là gì?",
     "options": {
       "A": "Ở Việt Nam quyền lực thống nhất thuộc về nhân dân, các cơ quan lập pháp - hành pháp - tư pháp phân công phối hợp kiểm soát nhau vì lợi ích nhân dân chứ không đối lập chia cắt.",
-      "B": "Ở Việt Nam không có sự phân công rõ ràng hay kiểm soát lẫn nhau giữa các cơ quan lập pháp, hành pháp và tư pháp.",
-      "C": "Ở Việt Nam Chính phủ đứng trên Quốc hội và có quyền phủ quyết mọi đạo luật do Quốc hội ban hành.",
-      "D": "Ở Việt Nam tòa án không chịu sự điều chỉnh của Hiến pháp và pháp luật thống nhất."
+      "B": "Ở Việt Nam quyền lực tập trung tuyệt đối vào một cơ quan duy nhất, không thực hiện sự phân công chức năng hay kiểm soát lẫn nhau giữa lập pháp, hành pháp và tư pháp.",
+      "C": "Ở Việt Nam cơ quan hành pháp là Chính phủ đứng trên cơ quan lập pháp là Quốc hội và nắm giữ quyền phủ quyết đối với mọi đạo luật, nghị quyết do Quốc hội thông qua.",
+      "D": "Ở Việt Nam hệ thống tòa án hoạt động hoàn toàn biệt lập theo mô hình tư pháp độc lập tuyệt đối, không chịu sự điều chỉnh của Hiến pháp và nguyên tắc thống nhất quyền lực."
     },
     "answer": "A",
     "explanation": "Nhà nước pháp quyền XHCN Việt Nam bảo đảm quyền lực nhà nước là thống nhất (thuộc về nhân dân), đồng thời có sự phân công rõ ràng, phối hợp và kiểm soát lẫn nhau giữa lập pháp, hành pháp, tư pháp để tránh lạm quyền."
@@ -69,10 +69,10 @@
     "chapter": 4,
     "question": "Lời dạy của Chủ tịch Hồ Chí Minh: 'Chính phủ là người đầy tớ trung thành của nhân dân... chứ không phải là quan cách mạng' nhắc nhở đội ngũ cán bộ, công chức hiện nay điều gì?",
     "options": {
-      "A": "Cán bộ giữ chức vụ càng cao thì càng có quyền ban ơn và đứng trên pháp luật.",
+      "A": "Cán bộ giữ chức vụ lãnh đạo càng cao thì càng cần được hưởng các đặc quyền hành chính riêng và cơ chế miễn trừ nhất định trước sự giám sát của dư luận.",
       "B": "Phải tận tụy phục vụ nhân dân, tôn trọng lắng nghe nhân dân, chống quan liêu, cửa quyền, hách dịch và chịu sự giám sát của nhân dân.",
-      "C": "Cán bộ chỉ cần chịu trách nhiệm trước cấp trên trực tiếp, không cần lắng nghe ý kiến dân.",
-      "D": "Cán bộ không cần nâng cao năng lực quản lý mà chỉ cần thái độ hòa nhã hình thức."
+      "C": "Cán bộ, công chức chỉ cần chấp hành nghiêm mệnh lệnh và chịu trách nhiệm giải trình trước thủ trưởng cấp trên trực tiếp, không cần đối thoại với người dân.",
+      "D": "Cán bộ chỉ cần rèn luyện thái độ giao tiếp hòa nhã, mềm mỏng mang tính hình thức trong tiếp dân mà không cần nâng cao năng lực chuyên môn và quản lý."
     },
     "answer": "B",
     "explanation": "Tư tưởng Hồ Chí Minh khẳng định quyền lực thuộc về nhân dân; cán bộ là công bộc, đầy tớ trung thành phục vụ nhân dân, phải gần dân, nghe dân, chống bệnh quan liêu và lộng quyền."
@@ -82,10 +82,10 @@
     "chapter": 4,
     "question": "Tại sao trong 5 giải pháp phát huy dân chủ XHCN ở Việt Nam hiện nay, việc 'xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh' lại được đặt là điều kiện tiên quyết?",
     "options": {
-      "A": "Vì Đảng Cộng sản là tổ chức duy nhất có quyền làm kinh tế trong nền kinh tế thị trường.",
-      "B": "Vì chỉ có đảng viên mới được hưởng các quyền tự do, dân chủ theo Hiến pháp.",
+      "A": "Vì Đảng Cộng sản là chủ thể duy nhất nắm giữ tư liệu sản xuất và trực tiếp điều hành hoạt động sản xuất kinh doanh trong nền kinh tế thị trường định hướng XHCN.",
+      "B": "Vì theo quy định của Hiến pháp, chỉ có đội ngũ đảng viên trong hệ thống chính trị mới được hưởng đầy đủ các quyền tự do, dân chủ và quyền ứng cử đại biểu.",
       "C": "Vì Đảng giữ vai trò lãnh đạo toàn diện Nhà nước và xã hội; dân chủ trong Đảng và sự trong sạch của Đảng quyết định chất lượng dân chủ toàn xã hội.",
-      "D": "Vì xây dựng Đảng trong sạch sẽ thay thế hoàn toàn nhu cầu xây dựng Nhà nước pháp quyền."
+      "D": "Vì khi xây dựng được tổ chức Đảng trong sạch, vững mạnh thì Đảng sẽ trực tiếp làm thay và thay thế hoàn toàn chức năng quản lý của Nhà nước pháp quyền."
     },
     "answer": "C",
     "explanation": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội; do đó xây dựng Đảng trong sạch, vững mạnh là điều kiện tiên quyết để xây dựng và phát huy nền dân chủ XHCN."
@@ -95,9 +95,9 @@
     "chapter": 4,
     "question": "Mối liên hệ thực chất giữa 'hoàn thiện thể chế kinh tế thị trường định hướng XHCN' với 'phát huy dân chủ XHCN' ở Việt Nam là gì?",
     "options": {
-      "A": "Hai lĩnh vực này hoàn toàn tách biệt, phát triển kinh tế không ảnh hưởng gì tới dân chủ.",
-      "B": "Kinh tế thị trường làm mất đi bản chất dân chủ nên phải thu hẹp quyền tự do kinh doanh.",
-      "C": "Chỉ cần mở rộng dân chủ chính trị là tự động tạo ra cơ sở vật chất cho xã hội.",
+      "A": "Hai lĩnh vực này vận động theo những quy luật hoàn toàn tách biệt, nên mức độ hoàn thiện của thể chế kinh tế thị trường không tác động tới dân chủ.",
+      "B": "Cơ chế kinh tế thị trường vốn đối lập với bản chất dân chủ XHCN nên để phát huy dân chủ cần thu hẹp dần quyền tự do kinh doanh của khu vực tư nhân.",
+      "C": "Chỉ cần mở rộng dân chủ trong lĩnh vực chính trị là tự động tạo ra đầy đủ cơ sở vật chất và năng suất lao động cao mà không cần cải cách thể chế kinh tế.",
       "D": "Hoàn thiện thể chế KTTT bảo vệ quyền tài sản hợp pháp, cải thiện môi trường kinh doanh và nâng cao đời sống — tạo cơ sở kinh tế vững chắc để thực thi dân chủ."
     },
     "answer": "D",
@@ -109,9 +109,9 @@
     "question": "Việc đẩy mạnh 'xã hội hóa các ngành dịch vụ công phù hợp với cơ chế thị trường định hướng XHCN' trong cải cách hành chính Việt Nam mang lại lợi ích nào?",
     "options": {
       "A": "Huy động đa dạng nguồn lực xã hội nâng cao chất lượng dịch vụ công, giảm gánh nặng ngân sách và tinh gọn bộ máy hành chính.",
-      "B": "Cho phép Nhà nước từ bỏ hoàn toàn trách nhiệm quản lý nhà nước đối với y tế và giáo dục.",
-      "C": "Tăng thêm nhiều thủ tục hành chính phức tạp gây phiền hà cho người dân và doanh nghiệp.",
-      "D": "Độc quyền hóa mọi dịch vụ công vào tay các cơ quan hành chính sự nghiệp cũ."
+      "B": "Cho phép Nhà nước từng bước từ bỏ hoàn toàn vai trò quản lý, kiểm tra chất lượng và định hướng công bằng xã hội đối với y tế, giáo dục.",
+      "C": "Tăng cường thêm nhiều tầng nấc trung gian và thủ tục tiền kiểm nhằm bảo đảm cơ quan hành chính kiểm soát chặt chẽ mọi cơ sở cung ứng dịch vụ.",
+      "D": "Tập trung độc quyền cung ứng mọi loại hình dịch vụ công vào hệ thống đơn vị sự nghiệp công lập truyền thống để hạn chế sự tham gia của tư nhân."
     },
     "answer": "A",
     "explanation": "Trong giải pháp cải cách nền hành chính dân chủ, hiện đại, việc bãi bỏ thủ tục phiền hà kết hợp xã hội hóa dịch vụ công phù hợp giúp nâng cao hiệu quả phục vụ nhân dân và tinh gọn bộ máy."
@@ -121,10 +121,10 @@
     "chapter": 4,
     "question": "Vì sao nâng cao 'dân trí' và 'văn hóa pháp luật' cho cả cán bộ, công chức lẫn người dân lại rất quan trọng đối với xây dựng dân chủ và Nhà nước pháp quyền ở Việt Nam?",
     "options": {
-      "A": "Chỉ cần cán bộ hiểu pháp luật là đủ, người dân không cần được giáo dục pháp luật.",
+      "A": "Vì chỉ cần nâng cao trình độ pháp lý cho đội ngũ cán bộ hành pháp là đủ, còn người dân chỉ cần tuân theo hướng dẫn mà không cần hiểu biết pháp luật.",
       "B": "Giúp công dân biết cách thực thi và bảo vệ quyền làm chủ đúng pháp luật, đồng thời giúp cán bộ thực thi công vụ thượng tôn pháp luật.",
-      "C": "Nhằm thay thế hoàn toàn hệ thống tòa án và các chế tài xử lý vi phạm pháp luật.",
-      "D": "Vì văn hóa pháp luật chỉ cần thiết ở các thành phố lớn có nhiều doanh nghiệp nước ngoài."
+      "C": "Nhằm hướng tới mục tiêu thay thế hoàn toàn hệ thống tòa án, cơ quan công tố và các chế tài xử lý vi phạm bằng ý thức tự giác của mỗi cá nhân.",
+      "D": "Vì dân trí và văn hóa pháp luật chủ yếu chỉ cần thiết tại các đô thị lớn có nhiều doanh nghiệp nước ngoài, chưa cấp thiết đối với khu vực nông thôn."
     },
     "answer": "B",
     "explanation": "Nhà nước pháp quyền đòi hỏi mọi công dân đều được giáo dục, hiểu biết và tuân thủ pháp luật; nâng cao dân trí và văn hóa pháp luật cho toàn xã hội giúp thực thi dân chủ thực chất và nghiêm minh."
@@ -134,10 +134,10 @@
     "chapter": 4,
     "question": "Việc hoàn thiện cơ chế 'giám sát, phản biện xã hội' của Mặt trận Tổ quốc và các tổ chức chính trị - xã hội giúp nâng cao chất lượng Nhà nước pháp quyền ở điểm nào?",
     "options": {
-      "A": "Làm chậm quá trình ban hành chính sách và gây cản trở hoạt động điều hành của Chính phủ.",
-      "B": "Thay thế quyền lập hiến và quyền lập pháp duy nhất của Quốc hội.",
+      "A": "Tạo thêm các rào cản thủ tục làm chậm tiến độ ban hành chính sách và hạn chế quyền chủ động điều hành kinh tế - xã hội của Chính phủ.",
+      "B": "Từng bước chuyển giao thẩm quyền lập hiến và lập pháp từ Quốc hội sang cho Mặt trận Tổ quốc và các tổ chức chính trị - xã hội các cấp.",
       "C": "Giúp phát hiện sớm bất cập chính sách, bảo đảm pháp luật phản ánh đúng ý chí nguyện vọng của nhân dân và hạn chế lạm quyền.",
-      "D": "Thu hẹp quyền bày tỏ ý kiến của công dân xuống chỉ còn trong phạm vi nội bộ cơ quan."
+      "D": "Thu hẹp kênh đóng góp ý kiến trực tiếp của công dân xuống chỉ còn trong phạm vi sinh hoạt nội bộ của các cơ quan hành chính nhà nước."
     },
     "answer": "C",
     "explanation": "Giám sát, phản biện đường lối, chính sách, pháp luật giúp bảo vệ quyền lợi chính đáng của nhân dân, bảo đảm chính sách sát thực tiễn và phòng ngừa sai phạm, lạm quyền."
@@ -147,9 +147,9 @@
     "chapter": 4,
     "question": "Trong cuộc đấu tranh phòng, chống tham nhũng, lãng phí ở Việt Nam hiện nay, vì sao phải đặc biệt xây dựng 'cơ chế khuyến khích và bảo vệ những người đấu tranh chống tham nhũng'?",
     "options": {
-      "A": "Vì chỉ có cơ quan thanh tra trung ương mới có khả năng phát hiện hành vi tham nhũng.",
-      "B": "Vì hành vi tham nhũng chỉ gây thiệt hại nhỏ về kinh tế chứ không ảnh hưởng đến lòng tin của dân.",
-      "C": "Vì không cần xử lý bằng chế tài pháp luật nếu đã có người tố cáo tham nhũng.",
+      "A": "Vì chỉ có các cơ quan thanh tra, kiểm toán cấp trung ương mới có thẩm quyền và năng lực phát hiện hành vi tham nhũng trong bộ máy hành chính.",
+      "B": "Vì hành vi tham nhũng chủ yếu chỉ gây thất thoát nhỏ về ngân sách ở cơ sở, chưa tác động nghiêm trọng đến uy tín của Đảng và lòng tin của nhân dân.",
+      "C": "Vì khi đã có người tố cáo và dư luận xã hội lên tiếng phê phán thì không cần thiết phải áp dụng thêm các chế tài xử lý hình sự nghiêm khắc.",
       "D": "Vì người tố cáo tham nhũng thường đối mặt nguy cơ bị trù dập; bảo vệ họ sẽ phát huy sức mạnh giám sát to lớn của toàn dân và cán bộ."
     },
     "answer": "D",
@@ -161,9 +161,9 @@
     "question": "Mối quan hệ biện chứng giữa 'bản chất giai cấp công nhân' và 'tính nhân dân rộng rãi, tính dân tộc sâu sắc' của Nhà nước Việt Nam được thể hiện như thế nào?",
     "options": {
       "A": "Lợi ích của giai cấp công nhân thống nhất với lợi ích của nhân dân lao động và toàn dân tộc, nên Nhà nước vừa mang bản chất GCCN vừa là Nhà nước của toàn dân tộc.",
-      "B": "Bản chất giai cấp công nhân đối lập với tính dân tộc nên chỉ được chọn một trong hai.",
-      "C": "Tính nhân dân rộng rãi đồng nghĩa với việc Nhà nước không còn mang bản chất giai cấp công nhân.",
-      "D": "Nhà nước chỉ bảo vệ quyền lợi của công nhân công nghiệp mà bỏ qua lợi ích nông dân, trí thức."
+      "B": "Bản chất giai cấp công nhân vốn mâu thuẫn trực tiếp với tính dân tộc nên trong từng giai đoạn cách mạng Nhà nước chỉ có thể ưu tiên một trong hai yếu tố.",
+      "C": "Tính nhân dân rộng rãi và tính dân tộc sâu sắc đồng nghĩa với việc Nhà nước Việt Nam mang tính siêu giai cấp, không còn mang bản chất giai cấp công nhân.",
+      "D": "Do mang bản chất giai cấp công nhân nên Nhà nước chỉ tập trung bảo vệ lợi ích của đội ngũ công nhân công nghiệp, đặt lợi ích nông dân và trí thức ở hàng thứ yếu."
     },
     "answer": "A",
     "explanation": "Giai cấp công nhân có lợi ích phù hợp với lợi ích chung của nhân dân lao động và dân tộc; do đó Nhà nước XHCN Việt Nam vừa mang bản chất GCCN vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc."
@@ -173,10 +173,10 @@
     "chapter": 4,
     "question": "Vì sao các chính sách, pháp luật của Nhà nước pháp quyền XHCN Việt Nam 'đều phải dựa vào ý chí, nguyện vọng của nhân dân'?",
     "options": {
-      "A": "Vì pháp luật chỉ là những lời khuyên đạo đức không có tính bắt buộc thi hành.",
+      "A": "Vì các văn bản pháp luật trong Nhà nước XHCN chủ yếu mang tính khuyến nghị đạo đức, chỉ có hiệu lực khi từng cá nhân tự nguyện đồng thuận áp dụng.",
       "B": "Vì Nhà nước ra đời trên nền tảng dân chủ XHCN và là công cụ thể chế hóa, thực thi quyền làm chủ, bảo đảm quyền con người và lợi ích hợp pháp của nhân dân.",
-      "C": "Vì mỗi địa phương có thể tự ban hành Hiến pháp riêng tùy theo ý thích cục bộ.",
-      "D": "Vì Nhà nước không cần quan tâm đến tính nghiêm minh của pháp luật khi đã lấy ý kiến dân."
+      "C": "Vì theo nguyên tắc phân quyền địa phương, mỗi tỉnh thành có thể tự ban hành Hiến pháp và bộ luật riêng phù hợp với nguyện vọng cục bộ của địa phương mình.",
+      "D": "Vì khi chính sách đã lấy ý kiến rộng rãi của nhân dân thì quá trình tổ chức thực thi không còn cần đặt nặng yêu cầu về tính nghiêm minh của pháp luật."
     },
     "answer": "B",
     "explanation": "Nhà nước pháp quyền XHCN thực thi quyền dân chủ của nhân dân bằng Hiến pháp và pháp luật; chính sách pháp luật phải xuất phát từ ý chí, nguyện vọng của nhân dân để phục vụ nhân dân."
@@ -186,10 +186,10 @@
     "chapter": 4,
     "question": "Việc áp dụng đồng thời 'chính sách đãi ngộ, khuyến khích' và 'cơ chế loại bỏ, miễn nhiệm' đối với đội ngũ cán bộ, công chức nhằm giải quyết yêu cầu nào?",
     "options": {
-      "A": "Giữ nguyên biên chế hành chính cồng kềnh mà không cần đánh giá hiệu quả công việc.",
-      "B": "Chỉ xử phạt kỷ luật mà không cần quan tâm đời sống, thu nhập của cán bộ liêm chính.",
+      "A": "Duy trì ổn định quy mô biên chế hành chính hiện có ở tất cả các cấp, hạn chế việc đánh giá xếp loại định kỳ để tránh gây tâm lý xáo trộn trong nội bộ.",
+      "B": "Tập trung hoàn toàn vào việc siết chặt kỷ luật công vụ và xử phạt hành chính, còn chế độ tiền lương và đãi ngộ vật chất không phải là yếu tố tạo động lực.",
       "C": "Vừa tạo động lực cho người có năng lực, phẩm chất cống hiến, vừa thanh lọc kịp thời những người yếu kém, vi phạm đạo đức công vụ.",
-      "D": "Chuyển toàn bộ công chức nhà nước sang làm việc tại các doanh nghiệp tư nhân."
+      "D": "Từng bước chuyển dịch toàn bộ đội ngũ công chức trong cơ quan quản lý nhà nước sang làm việc theo cơ chế hợp đồng tại các tập đoàn kinh tế tư nhân."
     },
     "answer": "C",
     "explanation": "Xây dựng đội ngũ cán bộ công chức trong sạch, có năng lực cần kết hợp đãi ngộ, khuyến khích người hoàn thành tốt nhiệm vụ với cơ chế loại bỏ, miễn nhiệm người không hoàn thành nhiệm vụ, vi phạm đạo đức công vụ."
@@ -199,9 +199,9 @@
     "chapter": 4,
     "question": "Thực tiễn lịch sử chứng minh điều gì khi nền dân chủ tư sản đã có nhiều điều chỉnh xã hội và tiến bộ về quyền con người nhưng vẫn không thể vượt qua hạn chế bản chất của nó?",
     "options": {
-      "A": "Dân chủ tư sản đã hoàn toàn trở thành nền dân chủ của tuyệt đại đa số nhân dân lao động.",
-      "B": "Dân chủ tư sản không cần dựa trên chế độ tư hữu về tư liệu sản xuất nữa.",
-      "C": "Dân chủ tư sản đã xóa bỏ hoàn toàn sự chênh lệch giàu nghèo và bất bình đẳng chính trị.",
+      "A": "Dân chủ tư sản hiện đại đã tự chuyển hóa về chất và thực sự trở thành nền dân chủ của tuyệt đại đa số nhân dân lao động trong xã hội tư bản.",
+      "B": "Dân chủ tư sản đã tách rời hoàn toàn khỏi cơ sở kinh tế là chế độ tư hữu về tư liệu sản xuất để chuyển sang nền tảng công hữu xã hội hóa.",
+      "C": "Dân chủ tư sản đã giải quyết triệt để mâu thuẫn giai cấp, xóa bỏ hoàn toàn sự phân hóa giàu nghèo và bất bình đẳng quyền lực trong chính trị.",
       "D": "Do vẫn bị giới hạn bởi bản chất CNTB và chế độ tư hữu TLSX, quyền lực thực chất vẫn thuộc về thiểu số nắm giữ tư bản."
     },
     "answer": "D",
@@ -213,9 +213,9 @@
     "question": "Ý nghĩa của việc kế thừa có chọn lọc những giá trị của nền dân chủ tư sản trong quá trình xây dựng nền dân chủ XHCN là gì?",
     "options": {
       "A": "Tiếp thu những thành tựu tiến bộ của nhân loại về kỹ thuật lập pháp, tổ chức quản lý và bảo đảm quyền công dân để hoàn thiện DC XHCN ngày càng cao hơn về chất.",
-      "B": "Sao chép nguyên bản chế độ đa đảng đối lập và bản chất giai cấp tư sản vào nước XHCN.",
-      "C": "Chứng minh nền dân chủ XHCN không có bất kỳ điểm mới nào về bản chất so với dân chủ tư sản.",
-      "D": "Thay thế nền tảng tư tưởng Mác - Lênin bằng các học thuyết tự do tư sản cổ điển."
+      "B": "Áp dụng nguyên bản cơ chế đa nguyên chính trị, đa đảng đối lập và bản chất nhà nước pháp quyền tư sản nhằm tạo ra sự cạnh tranh trong nghị viện XHCN.",
+      "C": "Khẳng định rằng nền dân chủ XHCN chỉ là sự kéo dài về mặt số lượng của dân chủ tư sản chứ không tạo ra sự khác biệt nào về bản chất giai cấp.",
+      "D": "Từng bước thay thế nền tảng tư tưởng Mác - Lênin bằng các học thuyết tự do tư sản cổ điển để thích ứng nhanh hơn với nền kinh tế thị trường toàn cầu."
     },
     "answer": "A",
     "explanation": "Quá trình phát triển DC XHCN là từ thấp tới cao, có sự kế thừa một cách chọn lọc những giá trị tiến bộ của các nền dân chủ trước đó (trước hết là dân chủ tư sản) trên nền tảng bản chất mới XHCN."
@@ -225,10 +225,10 @@
     "chapter": 4,
     "question": "Khi thực hiện phương châm 'Dân biết, dân bàn, dân làm, dân kiểm tra' ở cơ sở, khâu 'Dân biết' có ý nghĩa nền tảng như thế nào?",
     "options": {
-      "A": "Là khâu hình thức cuối cùng sau khi chính quyền đã hoàn tất mọi quyết định.",
+      "A": "Là khâu mang tính thủ tục hành chính cuối cùng nhằm thông báo kết quả sau khi chính quyền địa phương đã hoàn tất toàn bộ việc triển khai quyết định.",
       "B": "Chỉ khi thông tin về chủ trương, chính sách, ngân sách được công khai minh bạch thì người dân mới có cơ sở thực chất để bàn bạc, làm và kiểm tra.",
-      "C": "Người dân chỉ cần biết kết quả tổng kết cuối năm chứ không cần biết kế hoạch thực hiện.",
-      "D": "Công khai thông tin chỉ áp dụng đối với các cơ quan cấp bộ, không áp dụng ở cấp xã."
+      "C": "Người dân chỉ cần được thông tin về báo cáo tổng kết thành tích cuối năm mà không cần tiếp cận kế hoạch triển khai hay dự toán thu chi ngân sách.",
+      "D": "Nguyên tắc công khai minh bạch thông tin chủ yếu áp dụng cho các cơ quan hoạch định chính sách ở cấp trung ương, không bắt buộc thực hiện ở cấp xã, phường."
     },
     "answer": "B",
     "explanation": "Trong dân chủ trực tiếp và phương châm 'Dân biết, dân bàn, dân làm, dân kiểm tra', quyền được thông tin minh bạch ('Dân biết') là tiền đề để nhân dân thực sự bàn bạc, tham gia thực hiện và giám sát hiệu quả."
@@ -238,10 +238,10 @@
     "chapter": 4,
     "question": "Việc Cương lĩnh của Đảng nhấn mạnh tổ chức bộ máy nhà nước vừa tập trung thống nhất, vừa có 'phân cấp quyền hạn và trách nhiệm giữa các cấp chính quyền' nhằm mục đích gì?",
     "options": {
-      "A": "Để mỗi tỉnh thành trở thành một khu tự trị tách rời khỏi sự chỉ đạo của Trung ương.",
-      "B": "Để làm mờ ranh giới trách nhiệm giữa trung ương và địa phương khi xảy ra sai phạm.",
+      "A": "Tạo điều kiện để mỗi tỉnh, thành phố trở thành một đơn vị tự trị lập pháp độc lập, tách rời khỏi sự quản lý và điều hành thống nhất của Trung ương.",
+      "B": "Làm giảm nhẹ yêu cầu về trách nhiệm cá nhân của người đứng đầu và xóa nhòa ranh giới thẩm quyền giữa trung ương với địa phương khi phát sinh sai phạm.",
       "C": "Phát huy tính chủ động, sáng tạo của địa phương, nâng cao hiệu quả phục vụ dân, tránh lạm quyền nhưng vẫn bảo đảm chỉ đạo thống nhất của Trung ương.",
-      "D": "Để giảm nhẹ vai trò giám sát của Quốc hội và Hội đồng nhân dân các cấp."
+      "D": "Hạn chế sự can thiệp giám sát của Quốc hội và Hội đồng nhân dân các cấp đối với hoạt động điều hành kinh tế - xã hội của cơ quan hành pháp địa phương."
     },
     "answer": "C",
     "explanation": "Phân công, phân cấp quyền hạn gắn với trách nhiệm theo nguyên tắc tập trung dân chủ vừa bảo đảm sự chỉ đạo thống nhất của Trung ương, vừa phát huy dân chủ, tránh lạm quyền và tăng hiệu lực quản lý."
@@ -251,9 +251,9 @@
     "chapter": 4,
     "question": "Trong thực tiễn xã hội Việt Nam, việc 'giảm mạnh và bãi bỏ các thủ tục hành chính gây phiền hà cho tổ chức và công dân' tác động trực tiếp thế nào đến quyền làm chủ của nhân dân?",
     "options": {
-      "A": "Làm suy yếu kỷ cương pháp luật và gây khó khăn cho công tác quản lý nhà nước.",
-      "B": "Chỉ có lợi cho các tập đoàn lớn mà không mang lại lợi ích gì cho người dân bình thường.",
-      "C": "Làm giảm trách nhiệm giải trình của đội ngũ công chức hành chính cơ sở.",
+      "A": "Làm suy giảm kỷ cương pháp luật, tạo kẽ hở trong quản lý nhà nước và khiến cơ quan hành chính mất đi công cụ kiểm soát cần thiết đối với xã hội.",
+      "B": "Chủ yếu mang lại lợi ích cắt giảm chi phí cho các tập đoàn kinh tế lớn có vốn đầu tư nước ngoài, hầu như không tác động đến quyền lợi của người dân.",
+      "C": "Làm giảm trách nhiệm giải trình và thu hẹp thẩm quyền xử lý công việc của đội ngũ cán bộ, công chức hành chính tại chính quyền cấp cơ sở.",
       "D": "Hiện thực hóa nền hành chính phục vụ, giảm tiêu cực nhũng nhiễu, tạo thuận lợi để công dân và doanh nghiệp thực thi quyền và lợi ích hợp pháp."
     },
     "answer": "D",
@@ -265,9 +265,9 @@
     "question": "Tại sao dân chủ xã hội chủ nghĩa lại được khẳng định là 'nền dân chủ cao hơn về chất so với nền dân chủ tư sản'?",
     "options": {
       "A": "Vì dựa trên công hữu TLSX chủ yếu, thực hiện quyền lực thực sự cho đại đa số nhân dân lao động, kết hợp hài hòa lợi ích và thống nhất biện chứng với pháp luật.",
-      "B": "Vì dân chủ XHCN ra đời sớm hơn dân chủ tư sản hàng trăm năm trong lịch sử.",
-      "C": "Vì dân chủ XHCN có số lượng đảng phái cạnh tranh nhiều hơn so với dân chủ tư sản.",
-      "D": "Vì dân chủ XHCN xóa bỏ hoàn toàn mọi quy định pháp luật và bộ máy quản lý nhà nước."
+      "B": "Vì nền dân chủ XHCN ra đời sớm hơn nền dân chủ tư sản hàng trăm năm trong lịch sử và đã tích lũy được kinh nghiệm tổ chức nghị viện lâu đời hơn.",
+      "C": "Vì nền dân chủ XHCN cho phép số lượng đảng phái đối lập tham gia tranh cử nghị viện nhiều hơn và áp dụng cơ chế tam quyền phân lập triệt để hơn.",
+      "D": "Vì nền dân chủ XHCN xóa bỏ hoàn toàn sự cần thiết của hệ thống pháp luật thành văn cũng như bộ máy quản lý hành chính ngay sau khi giành chính quyền."
     },
     "answer": "A",
     "explanation": "Dân chủ XHCN cao hơn về chất ở bản chất giai cấp công nhân thống nhất lợi ích đa số nhân dân, dựa trên công hữu TLSX chủ yếu, mọi quyền lực thuộc về nhân dân và thống nhất biện chứng với pháp luật."
@@ -277,10 +277,10 @@
     "chapter": 4,
     "question": "Trong mối quan hệ giữa cá nhân, tập thể và toàn xã hội dưới nền dân chủ XHCN, cách giải quyết đúng đắn nhất là gì?",
     "options": {
-      "A": "Hy sinh hoàn toàn mọi lợi ích cá nhân chính đáng để phục vụ lợi ích tập thể.",
+      "A": "Yêu cầu mỗi công dân hy sinh hoàn toàn mọi lợi ích cá nhân chính đáng để phục vụ tuyệt đối cho lợi ích tập thể và kế hoạch hành chính.",
       "B": "Kết hợp hài hòa về lợi ích giữa cá nhân, tập thể và toàn xã hội để động viên mọi tiềm năng sáng tạo của nhân dân.",
-      "C": "Đề cao tuyệt đối lợi ích cá nhân bất chấp thiệt hại cho cộng đồng và xã hội.",
-      "D": "Chỉ bảo vệ lợi ích của các cơ quan nhà nước mà bỏ qua lợi ích người lao động."
+      "C": "Đề cao tuyệt đối lợi ích và quyền tự do cá nhân trên hết, kể cả khi hoạt động đó gây phương hại đến lợi ích cộng đồng và trật tự xã hội.",
+      "D": "Ưu tiên bảo vệ lợi ích của bộ máy cơ quan nhà nước và doanh nghiệp nhà nước, xem lợi ích của người lao động là yếu tố thứ yếu."
     },
     "answer": "B",
     "explanation": "Trong nền dân chủ XHCN có sự kết hợp hài hòa về lợi ích giữa cá nhân, tập thể và toàn xã hội, qua đó động viên, thu hút mọi tiềm năng sáng tạo và tính tích cực xã hội của nhân dân."
@@ -290,10 +290,10 @@
     "chapter": 4,
     "question": "Việc người dân có quyền 'bầu và bãi miễn những đại biểu không xứng đáng' trong Nhà nước pháp quyền XHCN Việt Nam thể hiện nguyên lý nào?",
     "options": {
-      "A": "Đại biểu sau khi trúng cử hoàn toàn độc lập với cử tri cho đến hết nhiệm kỳ.",
-      "B": "Chỉ cơ quan hành chính cấp trên mới có quyền đánh giá tư cách đại biểu của dân.",
+      "A": "Đại biểu sau khi trúng cử vào cơ quan quyền lực sẽ hoạt động hoàn toàn độc lập với cử tri và không thể bị miễn nhiệm trước khi hết nhiệm kỳ.",
+      "B": "Chỉ các cơ quan hành chính cấp trên và tổ chức nội bộ mới có thẩm quyền đánh giá tư cách, năng lực của đại biểu do nhân dân bầu ra.",
       "C": "Quyền lực nhà nước thực sự thuộc về nhân dân; đại biểu chỉ là người được nhân dân ủy quyền và phải chịu trách nhiệm trước nhân dân.",
-      "D": "Quyền bầu cử chỉ mang tính hình thức, không gắn với quyền giám sát và kiểm soát."
+      "D": "Quyền bầu cử của công dân chỉ mang ý nghĩa xác nhận danh sách nhân sự mang tính hình thức, không gắn với cơ chế giám sát và kiểm soát quyền lực."
     },
     "answer": "C",
     "explanation": "Đặc điểm thứ năm của NNPQ XHCN Việt Nam khẳng định quyền dân chủ rộng rãi: 'nhân dân có quyền bầu và bãi miễn những đại biểu không xứng đáng', bảo đảm quyền lực thực sự thuộc về nhân dân."
@@ -303,9 +303,9 @@
     "chapter": 4,
     "question": "Tại sao trong điều kiện hiện nay, việc tăng cường hiệu lực quản lý kinh tế và tạo năng suất cao hơn chế độ cũ lại có ý nghĩa sống còn đối với Nhà nước XHCN?",
     "options": {
-      "A": "Vì Nhà nước XHCN không còn cần thực hiện chức năng quốc phòng và an ninh.",
-      "B": "Vì năng suất lao động cao sẽ tự động xóa bỏ sự cần thiết của hệ thống pháp luật.",
-      "C": "Vì Nhà nước XHCN muốn cạnh tranh để thiết lập chế độ tư hữu tư bản chủ nghĩa.",
+      "A": "Vì khi bước vào thời kỳ hòa bình xây dựng đất nước, Nhà nước XHCN không còn cần thực hiện chức năng quốc phòng, an ninh và bảo vệ Tổ quốc.",
+      "B": "Vì năng suất lao động cao sẽ tự động giải quyết mọi mâu thuẫn xã hội và xóa bỏ hoàn toàn sự cần thiết của hệ thống pháp luật nhà nước.",
+      "C": "Vì mục tiêu cuối cùng của Nhà nước XHCN trong cạnh tranh quốc tế là quay trở lại xác lập chế độ tư hữu tư bản chủ nghĩa ở trình độ cao hơn.",
       "D": "Vì chỉ có tạo năng suất cao và mang lại cuộc sống tốt đẹp hơn cho đại đa số nhân dân mới khẳng định sức sống, tính ưu việt thực tế của chế độ XHCN."
     },
     "answer": "D",
@@ -317,9 +317,9 @@
     "question": "Việc đổi mới phương thức hoạt động của Quốc hội Việt Nam hướng tới mục tiêu cốt lõi nào?",
     "options": {
       "A": "Bảo đảm Quốc hội thực sự là cơ quan quyền lực nhà nước cao nhất của nhân dân, nâng cao chất lượng lập pháp và giám sát tối cao.",
-      "B": "Chuyển giao quyền lập hiến và lập pháp của Quốc hội sang cho các cơ quan hành chính.",
-      "C": "Giảm số kỳ họp và thu hẹp hoạt động chất vấn, giám sát các thành viên Chính phủ.",
-      "D": "Biến Quốc hội thành một tổ chức tư vấn xã hội không có thẩm quyền quyết định tối cao."
+      "B": "Từng bước chuyển giao quyền lập hiến và quyền lập pháp của Quốc hội sang cho Chính phủ nhằm đẩy nhanh tiến độ ban hành chính sách.",
+      "C": "Thu gọn số lượng các kỳ họp thường kỳ, hạn chế hoạt động chất vấn và trả lời chất vấn để giảm áp lực cho các thành viên Chính phủ.",
+      "D": "Chuyển đổi Quốc hội thành một diễn đàn tư vấn, góp ý chính sách xã hội không có thẩm quyền quyết định tối cao các vấn đề quốc gia."
     },
     "answer": "A",
     "explanation": "Giải pháp cải cách thể chế nhà nước nhấn mạnh kiện toàn tổ chức, đổi mới phương thức và nâng cao hiệu quả hoạt động của Quốc hội để bảo đảm đây thực sự là cơ quan quyền lực cao nhất của nhân dân."
@@ -329,10 +329,10 @@
     "chapter": 4,
     "question": "Sự ra đời của nhà nước XHCN từ nền dân chủ XHCN và việc nhà nước XHCN bảo vệ, thực thi nền dân chủ XHCN phản ánh mối quan hệ gì?",
     "options": {
-      "A": "Mối quan hệ đối lập triệt tiêu lẫn nhau giữa chính quyền nhà nước và quyền làm chủ của dân.",
+      "A": "Mối quan hệ đối lập, triệt tiêu lẫn nhau giữa quyền lực quản lý của bộ máy nhà nước và quyền tự do làm chủ của nhân dân.",
       "B": "Mối quan hệ biện chứng, gắn bó mật thiết, làm tiền đề và điều kiện bảo đảm cho nhau phát triển.",
-      "C": "Mối quan hệ phụ thuộc một chiều trong đó nhân dân không có quyền kiểm soát nhà nước.",
-      "D": "Mối quan hệ tạm thời chỉ tồn tại trong giai đoạn chiến tranh giành độc lập dân tộc."
+      "C": "Mối quan hệ phụ thuộc một chiều từ trên xuống, trong đó nhân dân chỉ tuân thủ pháp luật chứ không có quyền kiểm soát nhà nước.",
+      "D": "Mối quan hệ liên kết tạm thời chỉ có ý nghĩa trong giai đoạn chiến tranh giành độc lập, không còn cần thiết khi đất nước hòa bình."
     },
     "answer": "B",
     "explanation": "Dân chủ XHCN là cơ sở nền tảng xây dựng và kiểm soát nhà nước XHCN; ngược lại, nhà nước XHCN là công cụ thể chế hóa, bảo vệ và thực thi quyền làm chủ của nhân dân — tạo thành mối quan hệ biện chứng chặt chẽ."
@@ -342,10 +342,10 @@
     "chapter": 4,
     "question": "Trong thực tiễn phòng chống các hành vi xâm phạm quyền và lợi ích hợp pháp của công dân, vai trò 'công cụ bạo lực hợp pháp' của Nhà nước XHCN có ý nghĩa gì?",
     "options": {
-      "A": "Dùng để trấn áp các ý kiến đóng góp xây dựng chính đáng của nhân dân ở cơ sở.",
-      "B": "Dùng để thay thế hoàn toàn công tác tuyên truyền, giáo dục pháp luật trong cộng đồng.",
+      "A": "Sử dụng quyền lực cưỡng chế để ngăn chặn mọi ý kiến phản biện chính sách và hoạt động giám sát chính đáng của nhân dân ở cơ sở.",
+      "B": "Sử dụng biện pháp cưỡng chế hành chính nhằm thay thế hoàn toàn công tác tuyên truyền, giáo dục và phổ biến pháp luật trong cộng đồng.",
       "C": "Ngăn chặn và xử lý nghiêm các hành vi vi phạm pháp luật, tội phạm, xâm phạm quyền lợi nhân dân để bảo vệ nền dân chủ XHCN.",
-      "D": "Không còn cần thiết sử dụng trong bất kỳ tình huống nào của thời kỳ quá độ lên CNXH."
+      "D": "Là chức năng chỉ thuộc về các nhà nước bóc lột trước đây, hoàn toàn không còn cần thiết sử dụng trong thời kỳ quá độ lên CNXH."
     },
     "answer": "C",
     "explanation": "Nhà nước XHCN vừa thể chế hóa quyền và trách nhiệm công dân bằng pháp luật, vừa là công cụ bạo lực hợp pháp để ngăn chặn hiệu quả các hành vi xâm phạm quyền lợi chính đáng của nhân dân, bảo vệ nền dân chủ XHCN."
@@ -355,9 +355,9 @@
     "chapter": 4,
     "question": "Vì sao khi xem xét đặc điểm 'pháp luật được đặt ở vị trí tối thượng' trong Nhà nước pháp quyền XHCN Việt Nam, mọi tổ chức và cá nhân kể cả cơ quan nhà nước đều phải tuân thủ?",
     "options": {
-      "A": "Vì chỉ có công dân thường mới phải tuân thủ luật, còn cơ quan ban hành luật được miễn trừ.",
-      "B": "Vì pháp luật ở Việt Nam đứng ngoài sự lãnh đạo của Đảng và nguyện vọng của nhân dân.",
-      "C": "Vì vị trí tối thượng của pháp luật nhằm loại bỏ hoàn toàn đạo đức xã hội.",
+      "A": "Vì pháp luật chỉ đặt ra chế tài bắt buộc đối với công dân và doanh nghiệp, còn cơ quan nhà nước ban hành luật được quyền miễn trừ áp dụng.",
+      "B": "Vì vị trí tối thượng của pháp luật đồng nghĩa với việc pháp luật đứng tách biệt hoàn toàn khỏi sự lãnh đạo của Đảng và nguyện vọng nhân dân.",
+      "C": "Vì đề cao pháp luật ở vị trí tối thượng nhằm mục đích thay thế và loại bỏ hoàn toàn vai trò của các chuẩn mực đạo đức truyền thống xã hội.",
       "D": "Vì thượng tôn Hiến pháp và pháp luật bảo đảm công bằng, nghiêm minh, ngăn chặn lạm quyền và bảo vệ quyền con người, quyền công dân."
     },
     "answer": "D",
@@ -369,9 +369,9 @@
     "question": "Hành động nào của sinh viên thể hiện đúng tinh thần góp phần xây dựng nền dân chủ XHCN và Nhà nước pháp quyền XHCN ở Việt Nam hiện nay?",
     "options": {
       "A": "Chủ động học tập hiểu biết và chấp hành nghiêm pháp luật, tích cực tham gia đóng góp ý kiến xây dựng, phản biện xã hội đúng quy định và đấu tranh chống tiêu cực.",
-      "B": "Thờ ơ với các vấn đề chính trị - xã hội và không tham gia bầu cử đại biểu Quốc hội, HĐND.",
-      "C": "Lợi dụng mạng xã hội phát tán thông tin sai sự thật, kích động chống phá kỷ cương pháp luật.",
-      "D": "Coi dân chủ là quyền tự do tuyệt đối không cần tuân thủ nội quy nhà trường hay pháp luật nhà nước."
+      "B": "Giữ thái độ trung lập tuyệt đối, thờ ơ trước các vấn đề chính trị - xã hội và không cần tham gia bầu cử đại biểu Quốc hội, Hội đồng nhân dân các cấp.",
+      "C": "Tự do sử dụng mạng xã hội để chia sẻ thông tin chưa kiểm chứng, phê phán vô căn cứ nhằm thể hiện quyền tự do ngôn luận không giới hạn của cá nhân.",
+      "D": "Hiểu dân chủ là quyền làm theo ý muốn cá nhân tuyệt đối nên có thể bỏ qua nội quy nhà trường và các quy định hành chính khi thấy không thuận tiện."
     },
     "answer": "A",
     "explanation": "Thực thi dân chủ XHCN và NNPQ XHCN đòi hỏi mỗi công dân nâng cao văn hóa pháp luật, chấp hành nghiêm pháp luật, phát huy quyền làm chủ đúng quy định và tích cực chống tiêu cực."
@@ -381,10 +381,10 @@
     "chapter": 4,
     "question": "Nhận định nào khái quát đúng nhất mối quan hệ giữa 'thực hành tiết kiệm' và 'phòng, chống tham nhũng, lãng phí' trong xây dựng Nhà nước pháp quyền XHCN Việt Nam?",
     "options": {
-      "A": "Thực hành tiết kiệm chỉ là chuyện riêng trong chi tiêu gia đình, không liên quan đến bộ máy nhà nước.",
+      "A": "Thực hành tiết kiệm chủ yếu là chuẩn mực đạo đức trong chi tiêu sinh hoạt gia đình, tách rời với nhiệm vụ phòng chống tham nhũng trong bộ máy nhà nước.",
       "B": "Phòng chống tham nhũng, lãng phí phải gắn liền với động viên toàn Đảng, toàn dân thực hành tiết kiệm để giữ gìn nguồn lực phát triển đất nước và củng cố niềm tin của nhân dân.",
-      "C": "Chỉ cần chống tham nhũng bằng tiền mặt, còn lãng phí ngân sách và tài sản công không đáng lo ngại.",
-      "D": "Đấu tranh chống tham nhũng là nhiệm vụ ngắn hạn chỉ cần thực hiện trong một vài năm."
+      "C": "Chỉ cần tập trung xử lý hành vi tham nhũng trực tiếp bằng tiền mặt, còn tình trạng lãng phí thời gian và tài sản công không ảnh hưởng đến chất lượng Nhà nước.",
+      "D": "Đấu tranh phòng chống tham nhũng, lãng phí chỉ là chiến dịch mang tính thời điểm ngắn hạn, khi đã hoàn thiện văn bản luật thì không cần duy trì thường xuyên."
     },
     "answer": "B",
     "explanation": "Giải pháp thứ tư khẳng định đấu tranh phòng, chống tham nhũng, lãng phí và thực hành tiết kiệm là nhiệm vụ cấp bách, lâu dài, cần kết hợp hoàn thiện thể chế, chế tài nghiêm và động viên toàn Đảng, toàn dân thực hành tiết kiệm."

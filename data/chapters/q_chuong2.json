@@ -5,9 +5,9 @@
     "question": "Các nhà kinh điển của chủ nghĩa Mác - Lênin xác định giai cấp công nhân trên hai phương diện cơ bản nào?",
     "options": {
       "A": "Phương diện kinh tế - xã hội và phương diện chính trị - xã hội.",
-      "B": "Phương diện trình độ học vấn và phương diện thu nhập cá nhân.",
-      "C": "Phương diện địa lý cư trú và phương diện lịch sử truyền thống.",
-      "D": "Phương diện tâm lý nghề nghiệp và phương diện văn hóa tinh thần."
+      "B": "Phương diện kinh tế - kỹ thuật và phương diện văn hóa - tư tưởng.",
+      "C": "Phương diện lịch sử - giai cấp và phương diện tổ chức - chính trị.",
+      "D": "Phương diện phương thức sản xuất và phương diện văn hóa - xã hội."
     },
     "answer": "A",
     "explanation": "Dù dùng nhiều thuật ngữ khác nhau, C.Mác và Ph.Ăngghen xác định giai cấp công nhân trên hai phương diện cơ bản: kinh tế - xã hội và chính trị - xã hội."
@@ -17,10 +17,10 @@
     "chapter": 2,
     "question": "Xét về phương thức lao động công nghiệp trên phương diện kinh tế - xã hội, giai cấp công nhân là những người như thế nào?",
     "options": {
-      "A": "Những người chủ yếu làm việc thủ công cá thể trong các xưởng nghề truyền thống ở nông thôn.",
+      "A": "Những người lao động trực tiếp hay gián tiếp vận hành công cụ sản xuất thủ công và bán cơ khí truyền thống.",
       "B": "Những người lao động trực tiếp hay gián tiếp vận hành công cụ sản xuất công nghiệp hiện đại, xã hội hóa cao.",
-      "C": "Những người trực tiếp nắm giữ toàn bộ cổ phần và quyền quản lý tài chính tại các tập đoàn tư bản.",
-      "D": "Những người chỉ đảm nhận khâu lưu thông, phân phối hàng hóa mà không gắn với sản xuất vật chất."
+      "C": "Những người lao động trực tiếp hay gián tiếp sở hữu, quản lý công cụ sản xuất công nghiệp quy mô tập trung cao.",
+      "D": "Những người lao động trực tiếp vận hành máy móc trong lĩnh vực nông nghiệp, thủ công nghiệp và thương mại."
     },
     "answer": "B",
     "explanation": "Về phương thức lao động công nghiệp, giai cấp công nhân là những người lao động trực tiếp hay gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao."
@@ -30,10 +30,10 @@
     "chapter": 2,
     "question": "Trong quan hệ sản xuất tư bản chủ nghĩa, đặc trưng nào khiến giai cấp công nhân trở thành giai cấp đối kháng với giai cấp tư sản?",
     "options": {
-      "A": "Họ sở hữu một phần lớn ruộng đất và tư liệu sản xuất nông nghiệp nhưng bị đánh thuế nặng.",
-      "B": "Họ không được tham gia các hoạt động văn hóa, giáo dục công cộng trong xã hội tư bản.",
+      "A": "Họ chỉ sở hữu tư liệu sản xuất quy mô nhỏ, phải tự do trao đổi hàng hóa và chịu sự chi phối của thị trường.",
+      "B": "Họ không nắm giữ quyền quản lý doanh nghiệp, phải làm việc theo hợp đồng và chịu sự phân công lao động chặt chẽ.",
       "C": "Họ không sở hữu tư liệu sản xuất chủ yếu, phải tự do bán sức lao động và bị bóc lột giá trị thặng dư.",
-      "D": "Họ làm việc độc lập với năng suất thấp và không có sự hợp tác trong dây chuyền sản xuất."
+      "D": "Họ cùng sở hữu một phần tư liệu sản xuất chủ yếu, phải đóng góp vốn cổ phần và chia sẻ lợi nhuận doanh nghiệp."
     },
     "answer": "C",
     "explanation": "Trong QHSX TBCN, giai cấp công nhân không sở hữu tư liệu sản xuất chủ yếu của xã hội, phải bán sức lao động cho nhà tư bản và bị bóc lột giá trị thặng dư, nên đối kháng với giai cấp tư sản."
@@ -43,9 +43,9 @@
     "chapter": 2,
     "question": "Trên phương diện chính trị - xã hội, vì sao giai cấp công nhân được xem là đại biểu cho lực lượng sản xuất tiên tiến?",
     "options": {
-      "A": "Vì họ có nguồn vốn tích lũy lớn nhất và kiểm soát toàn bộ hệ thống ngân hàng quốc tế.",
-      "B": "Vì họ xuất thân từ tầng lớp quý tộc cũ có nhiều kinh nghiệm quản lý hành chính nhà nước.",
-      "C": "Vì họ chiếm tỷ lệ tuyệt đối trong cơ cấu dân số ngay từ buổi đầu của chế độ phong kiến.",
+      "A": "Vì họ là sản phẩm của nền kinh tế hàng hóa nhỏ và là chủ thể của quá trình phân công lao động xã hội truyền thống.",
+      "B": "Vì họ là sản phẩm của cách mạng tư sản cổ điển và là chủ thể nắm giữ nguồn vốn đầu tư trong nền kinh tế thị trường.",
+      "C": "Vì họ là lực lượng đông đảo nhất trong xã hội tư bản và là chủ thể trực tiếp điều hành bộ máy quản lý hành chính.",
       "D": "Vì họ là sản phẩm của bản thân nền đại công nghiệp và là chủ thể của quá trình sản xuất vật chất hiện đại."
     },
     "answer": "D",
@@ -56,10 +56,10 @@
     "chapter": 2,
     "question": "Ở các nước xã hội chủ nghĩa, vị thế của giai cấp công nhân đối với tư liệu sản xuất chủ yếu được xác định như thế nào?",
     "options": {
-      "A": "Giai cấp công nhân tiếp tục làm thuê cho nhà nước và không có quyền tham gia quản lý sản xuất.",
+      "A": "Giai cấp công nhân cùng đội ngũ trí thức quản lý tư liệu sản xuất chủ yếu theo cơ chế khoán lợi nhuận riêng.",
       "B": "Giai cấp công nhân cùng nhân dân lao động làm chủ tư liệu sản xuất chủ yếu và hợp tác vì lợi ích chung.",
-      "C": "Giai cấp công nhân chia đều tư liệu sản xuất thành sở hữu tư nhân nhỏ lẻ cho từng hộ gia đình.",
-      "D": "Giai cấp công nhân chỉ làm chủ tư liệu sản xuất trong lĩnh vực nông nghiệp, không bao gồm công nghiệp."
+      "C": "Giai cấp công nhân nắm giữ độc quyền toàn bộ tư liệu sản xuất chủ yếu và phân phối trực tiếp cho từng ngành.",
+      "D": "Giai cấp công nhân cùng giai cấp tư sản dân tộc chia sẻ quyền sở hữu tư liệu sản xuất trong nền kinh tế mới."
     },
     "answer": "B",
     "explanation": "Ở các nước xã hội chủ nghĩa, giai cấp công nhân cùng nhân dân lao động làm chủ những tư liệu sản xuất chủ yếu và cùng nhau hợp tác lao động vì lợi ích chung của toàn xã hội."
@@ -70,9 +70,9 @@
     "question": "Trong nội dung kinh tế của sứ mệnh lịch sử, giai cấp công nhân giữ vai trò đại diện cho quan hệ sản xuất mới dựa trên nền tảng nào?",
     "options": {
       "A": "Chế độ công hữu các tư liệu sản xuất chủ yếu của xã hội, tiêu biểu cho lợi ích toàn xã hội.",
-      "B": "Chế độ sở hữu tư nhân tư bản chủ nghĩa kết hợp với quyền độc quyền tự do cạnh tranh.",
-      "C": "Chế độ sở hữu phong kiến phân tán gắn với nền kinh tế tự cung tự cấp ở nông thôn.",
-      "D": "Chế độ sở hữu hỗn hợp mà trong đó giai cấp tư sản nắm giữ toàn bộ quyền quyết định phân phối."
+      "B": "Chế độ sở hữu hỗn hợp các tư liệu sản xuất cơ bản, kết hợp giữa tư nhân và nhà nước tư sản.",
+      "C": "Chế độ sở hữu tập thể riêng lẻ trong từng doanh nghiệp, đặt mục tiêu tối đa hóa lợi nhuận nhóm.",
+      "D": "Chế độ tư hữu các tư liệu sản xuất chủ yếu của xã hội, gắn với tự do cạnh tranh không giới hạn."
     },
     "answer": "A",
     "explanation": "Tính chất xã hội hóa cao của LLSX đòi hỏi QHSX mới phù hợp với chế độ công hữu các tư liệu sản xuất chủ yếu của xã hội làm nền tảng, và giai cấp công nhân là người đại diện cho QHSX mới đó."
@@ -82,9 +82,9 @@
     "chapter": 2,
     "question": "Nội dung chính trị - xã hội trong sứ mệnh lịch sử của giai cấp công nhân là gì?",
     "options": {
-      "A": "Duy trì nguyên vẹn bộ máy nhà nước tư sản cũ và chỉ thay đổi một số điều luật về tiền lương.",
-      "B": "Tập trung xây dựng các tổ chức từ thiện xã hội mà không cần giành lấy chính quyền nhà nước.",
-      "C": "Hòa giải giai cấp vĩnh viễn với giai cấp tư sản để cùng chia sẻ quyền quản lý bộ máy hành chính.",
+      "A": "Cải cách từng phần bộ máy nhà nước tư sản hiện hữu và mở rộng quyền đại diện của công nhân trong nghị viện.",
+      "B": "Liên minh với giai cấp tư sản dân tộc để chia sẻ quyền lực chính trị và cùng điều hành bộ máy nhà nước cũ.",
+      "C": "Xây dựng các tổ chức công đoàn độc lập nhằm đấu tranh kinh tế, chưa cần thiết lập chính quyền nhà nước mới.",
       "D": "Lật đổ quyền thống trị của giai cấp tư sản, thiết lập nhà nước kiểu mới và sử dụng nó để xây dựng xã hội mới."
     },
     "answer": "D",
@@ -95,10 +95,10 @@
     "chapter": 2,
     "question": "Hệ giá trị mới mà giai cấp công nhân hướng tới xây dựng trong nội dung văn hóa - tư tưởng bao gồm những giá trị nào?",
     "options": {
-      "A": "Cạnh tranh tuyệt đối, lợi nhuận tối đa, đặc quyền cá nhân và tự do tích lũy tư bản.",
-      "B": "Kế thừa nguyên xi toàn bộ tập tục cũ, duy trì tôn ti đẳng cấp và sự phân hóa xã hội.",
+      "A": "Tự do cạnh tranh, công bằng thị trường, dân chủ nghị viện và bình đẳng cơ hội đầu tư.",
+      "B": "Lao động tự do, tư hữu bình đẳng, dân chủ đại diện và phát triển cá nhân tuyệt đối.",
       "C": "Lao động, công bằng, dân chủ, bình đẳng và tự do trong đời sống tinh thần xã hội.",
-      "D": "Biệt lập văn hóa dân tộc, từ chối tiếp thu thành tựu khoa học và tiến bộ của nhân loại."
+      "D": "Kỷ luật công nghiệp, lợi ích tập thể tuyệt đối, bình quân phân phối và thuần nhất văn hóa."
     },
     "answer": "C",
     "explanation": "Nội dung văn hóa - tư tưởng của sứ mệnh lịch sử GCCN là xây dựng hệ giá trị mới: lao động, công bằng, dân chủ, bình đẳng và tự do; thực hiện cuộc cách mạng về văn hóa, tư tưởng."
@@ -109,9 +109,9 @@
     "question": "Vì sao thực hiện sứ mệnh lịch sử của giai cấp công nhân được khẳng định là sự nghiệp cách mạng của đại đa số, mưu lợi ích cho tuyệt đại đa số?",
     "options": {
       "A": "Vì hướng tới xây dựng xã hội mới dựa trên chế độ công hữu TLSX chủ yếu và có sự thống nhất lợi ích với nhân dân lao động.",
-      "B": "Vì giai cấp công nhân thực hiện cuộc cách mạng nhằm thay thế sự thống trị của nhóm tư bản này bằng nhóm tư bản khác.",
-      "C": "Vì mục tiêu duy nhất của cuộc cách mạng là tăng thu nhập riêng cho đội ngũ công nhân ngành công nghiệp nặng.",
-      "D": "Vì giai cấp công nhân hoàn toàn tự thực hiện cách mạng mà không cần sự đồng hành của các tầng lớp khác."
+      "B": "Vì hướng tới xây dựng xã hội mới dựa trên chế độ sở hữu tư nhân bình đẳng và mở rộng quyền lợi kinh tế cho mọi chủ doanh nghiệp.",
+      "C": "Vì giai cấp công nhân chiếm tỷ lệ tuyệt đối trong cơ cấu dân số nên có thể tự mình giải quyết mọi nhiệm vụ kinh tế và chính trị.",
+      "D": "Vì cuộc cách mạng này nhằm điều hòa lợi ích giữa giai cấp công nhân với giai cấp tư sản thông qua cơ chế phân phối lại thu nhập."
     },
     "answer": "A",
     "explanation": "Sự thống nhất cơ bản về lợi ích của giai cấp công nhân với nhân dân lao động cùng mục tiêu xây dựng xã hội dựa trên chế độ công hữu TLSX chủ yếu khiến đây là cuộc cách mạng của đại đa số, vì đại đa số."
@@ -121,10 +121,10 @@
     "chapter": 2,
     "question": "Điểm khác biệt căn bản về chế độ sở hữu giữa sứ mệnh lịch sử của giai cấp công nhân với các cuộc cách mạng trước đó là gì?",
     "options": {
-      "A": "Chuyển đổi sở hữu tư nhân phong kiến sang sở hữu tư nhân tư bản chủ nghĩa quy mô lớn hơn.",
+      "A": "Thay thế hình thức sở hữu tư nhân phong kiến lạc hậu bằng chế độ sở hữu tư nhân tư bản chủ nghĩa hiện đại hơn.",
       "B": "Xóa bỏ triệt để chế độ tư hữu tư bản chủ nghĩa — nguồn gốc sinh ra áp bức, bóc lột, bất công.",
-      "C": "Bảo vệ tuyệt đối mọi hình thức sở hữu tư nhân đối với các tư liệu sản xuất chủ yếu của xã hội.",
-      "D": "Quay trở lại hình thức sở hữu công xã nguyên thủy dựa trên lao động thủ công thô sơ."
+      "C": "Xóa bỏ hoàn toàn mọi hình thức sở hữu cá nhân về tư liệu tiêu dùng nhằm thực hiện bình quân tuyệt đối.",
+      "D": "Duy trì chế độ sở hữu tư nhân tư bản chủ nghĩa nhưng giới hạn quy mô tích tụ tài sản của các tập đoàn lớn."
     },
     "answer": "B",
     "explanation": "Sứ mệnh lịch sử của GCCN không phải thay thế chế độ sở hữu tư nhân này bằng chế độ sở hữu tư nhân khác mà là xóa bỏ triệt để chế độ tư hữu (đối tượng là sở hữu tư nhân tư bản chủ nghĩa)."
@@ -134,10 +134,10 @@
     "chapter": 2,
     "question": "Mục tiêu cao nhất của việc giai cấp công nhân giành lấy quyền lực thống trị xã hội để cải tạo xã hội cũ và xây dựng xã hội mới là gì?",
     "options": {
-      "A": "Thiết lập sự thống trị vĩnh viễn của riêng giai cấp công nhân đối với toàn bộ các tầng lớp khác.",
-      "B": "Tập trung tối đa quyền lực kinh tế nhằm cạnh tranh thương mại với các cường quốc tư bản.",
+      "A": "Thiết lập quyền thống trị chính trị lâu dài của riêng giai cấp công nhân đối với toàn bộ các giai tầng xã hội.",
+      "B": "Tập trung toàn bộ nguồn lực sản xuất vào khu vực kinh tế nhà nước nhằm xóa bỏ hoàn toàn kinh tế hàng hóa.",
       "C": "Giải phóng con người một cách toàn diện, sâu sắc và triệt để khỏi mọi áp bức, bóc lột.",
-      "D": "Duy trì ổn định các quan hệ sản xuất cũ nhằm tránh những xáo trộn về mặt cơ cấu xã hội."
+      "D": "Điều tiết quan hệ phân phối thu nhập để thu hẹp dần khoảng cách giàu nghèo trong khuôn khổ chế độ cũ."
     },
     "answer": "C",
     "explanation": "Việc giai cấp công nhân giành quyền lực thống trị xã hội là tiền đề để cải tạo toàn diện, sâu sắc, triệt để xã hội cũ và xây dựng thành công xã hội mới với mục tiêu cao nhất là giải phóng con người."
@@ -147,9 +147,9 @@
     "chapter": 2,
     "question": "Hai điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân là gì?",
     "options": {
-      "A": "Trình độ học vấn phổ thông của công nhân và sự hỗ trợ tài chính từ các tổ chức quốc tế.",
-      "B": "Sự ra đời của Đảng Cộng sản và khả năng liên minh chặt chẽ với giai cấp nông dân.",
-      "C": "Quy mô dân số đô thị ngày càng tăng và sự phát triển của hệ thống giao thông vận tải.",
+      "A": "Sự phát triển về số lượng, chất lượng giai cấp công nhân và vai trò lãnh đạo của Đảng Cộng sản.",
+      "B": "Địa vị kinh tế của giai cấp công nhân và khả năng liên minh chặt chẽ với giai cấp nông dân.",
+      "C": "Trình độ phát triển của nền đại công nghiệp và sự giác ngộ hệ tư tưởng Mác - Lênin của công nhân.",
       "D": "Địa vị kinh tế của giai cấp công nhân và địa vị chính trị - xã hội của giai cấp công nhân."
     },
     "answer": "D",
@@ -161,9 +161,9 @@
     "question": "Trong điều kiện chủ quan, chất lượng của giai cấp công nhân hiện đại được thể hiện chủ yếu ở những khía cạnh nào?",
     "options": {
       "A": "Trình độ trưởng thành về ý thức chính trị, giác ngộ lý luận Mác - Lênin và năng lực làm chủ khoa học công nghệ.",
-      "B": "Chỉ thể hiện ở thời gian làm việc kéo dài và cường độ lao động cơ bắp cao trong các nhà máy.",
-      "C": "Chỉ thể hiện ở số lượng công nhân tập trung đông đảo tại các khu công nghiệp truyền thống.",
-      "D": "Khả năng tích lũy vốn đầu tư cá nhân và chuyển đổi hoàn toàn sang làm chủ doanh nghiệp tư nhân."
+      "B": "Quy mô tập trung đông đảo trong các khu công nghiệp lớn, tỷ lệ lao động cơ khí và cường độ lao động cao.",
+      "C": "Mức thu nhập bình quân đầu người, tỷ lệ sở hữu cổ phần doanh nghiệp và khả năng tự đầu tư kinh doanh.",
+      "D": "Trình độ học vấn phổ thông, thâm niên làm việc lâu năm và kinh nghiệm sản xuất thủ công truyền thống."
     },
     "answer": "A",
     "explanation": "Chất lượng giai cấp công nhân thể hiện ở trình độ trưởng thành về ý thức chính trị, giác ngộ lý luận khoa học và cách mạng của chủ nghĩa Mác - Lênin, cùng năng lực và trình độ làm chủ khoa học kỹ thuật, công nghệ hiện đại."
@@ -173,10 +173,10 @@
     "chapter": 2,
     "question": "Nhân tố chủ quan nào giữ vai trò quan trọng nhất để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình?",
     "options": {
-      "A": "Sự mở rộng quy mô của các hiệp hội nghề nghiệp và các tổ chức tương trợ tự phát.",
+      "A": "Tổ chức Công đoàn — đại diện bảo vệ quyền lợi kinh tế trực tiếp và đời sống vật chất cho người lao động.",
       "B": "Đảng Cộng sản — đội tiên phong, bộ tham mưu chiến đấu mang bản chất giai cấp công nhân.",
-      "C": "Sự gia tăng đơn thuần về số lượng lao động phổ thông trong các ngành dịch vụ đô thị.",
-      "D": "Sự nhượng bộ tự nguyện về quyền lợi kinh tế của giai cấp tư sản trong các nước phát triển."
+      "C": "Khối liên minh công - nông — nền tảng xã hội rộng lớn tạo nên sức mạnh đoàn kết của toàn dân tộc.",
+      "D": "Sự phát triển về số lượng và chất lượng — cơ sở nâng cao vị thế kinh tế của giai cấp công nhân hiện đại."
     },
     "answer": "B",
     "explanation": "Đảng Cộng sản là nhân tố chủ quan quan trọng nhất, là đội tiên phong, bộ tham mưu chiến đấu mang bản chất giai cấp công nhân, đại biểu trung thành cho lợi ích của giai cấp công nhân, dân tộc và xã hội."
@@ -186,10 +186,10 @@
     "chapter": 2,
     "question": "Ngoài sự phát triển của bản thân giai cấp công nhân và vai trò của Đảng Cộng sản, chủ nghĩa Mác - Lênin còn nhấn mạnh điều kiện chủ quan nào để cách mạng thắng lợi?",
     "options": {
-      "A": "Phải thực hiện liên minh độc quyền giữa giai cấp công nhân với tầng lớp chủ ngân hàng tư bản.",
-      "B": "Phải cô lập hoàn toàn giai cấp công nhân khỏi các tầng lớp nhân dân lao động khác để giữ tính thuần khiết.",
+      "A": "Phải có sự liên minh chiến lược giữa giai cấp công nhân với giai cấp tư sản dân tộc và tầng lớp tiểu thương.",
+      "B": "Phải tập trung phát triển lực lượng công nhân công nghiệp nặng và tách biệt khỏi khu vực sản xuất nông nghiệp.",
       "C": "Phải có sự liên minh giai cấp giữa giai cấp công nhân với giai cấp nông dân và các tầng lớp lao động khác.",
-      "D": "Phải xóa bỏ vai trò lãnh đạo của Đảng Cộng sản sau khi thiết lập được khối liên minh công - nông."
+      "D": "Phải có sự thống nhất hành động giữa các tổ chức công đoàn mà không cần sự lãnh đạo trực tiếp của chính đảng."
     },
     "answer": "C",
     "explanation": "Chủ nghĩa Mác - Lênin chỉ rõ: để cuộc cách mạng thực hiện SMLS của GCCN đi tới thắng lợi, phải có sự liên minh giai cấp giữa giai cấp công nhân với giai cấp nông dân và các tầng lớp lao động khác do Đảng Cộng sản lãnh đạo."
@@ -199,9 +199,9 @@
     "chapter": 2,
     "question": "So với giai cấp công nhân thế kỷ XIX, điểm tương đồng cơ bản nào của giai cấp công nhân hiện nay vẫn KHÔNG thay đổi?",
     "options": {
-      "A": "Công nhân hiện nay hoàn toàn không còn làm việc trong các dây chuyền sản xuất công nghiệp.",
-      "B": "Giai cấp công nhân hiện nay đã xóa bỏ hoàn toàn mâu thuẫn lợi ích với giai cấp tư sản.",
-      "C": "Giai cấp công nhân hiện nay chỉ còn tồn tại ở các nước nông nghiệp chậm phát triển.",
+      "A": "Giai cấp công nhân vẫn chỉ gồm lao động chân tay trực tiếp vận hành máy móc cơ khí trong nhà máy truyền thống.",
+      "B": "Giai cấp công nhân vẫn hoàn toàn không sở hữu bất kỳ tư liệu sản xuất hay cổ phần nào trong xã hội hiện đại.",
+      "C": "Giai cấp công nhân vẫn là lực lượng bị tước đoạt mọi quyền chính trị và chưa nắm chính quyền ở bất kỳ nước nào.",
       "D": "Giai cấp công nhân vẫn là lực lượng sản xuất hàng đầu và vẫn bị giai cấp tư sản bóc lột giá trị thặng dư."
     },
     "answer": "D",
@@ -213,9 +213,9 @@
     "question": "Xu hướng biến đổi nổi bật nào của giai cấp công nhân hiện đại gắn liền với cách mạng khoa học - công nghệ và kinh tế tri thức?",
     "options": {
       "A": "Xu hướng trí tuệ hóa, giúp công nhân trở thành nguồn vốn xã hội quan trọng nhất của xã hội hiện đại.",
-      "B": "Xu hướng thủ công hóa, quay trở lại phương thức sản xuất cá thể quy mô nhỏ trong gia đình.",
-      "C": "Xu hướng giảm mạnh về số lượng tuyệt đối do tự động hóa thay thế hoàn toàn mọi lao động công nghiệp.",
-      "D": "Xu hướng tách rời hoàn toàn khỏi quá trình toàn cầu hóa và chuỗi giá trị sản xuất quốc tế."
+      "B": "Xu hướng tư sản hóa, giúp đa số công nhân trở thành chủ sở hữu chính của các tập đoàn kinh tế tư bản.",
+      "C": "Xu hướng giảm tuyệt đối về số lượng, khiến giai cấp công nhân dần biến mất trước làn sóng tự động hóa.",
+      "D": "Xu hướng thuần nhất hóa nghề nghiệp, thu hẹp công nhân vào riêng lĩnh vực công nghiệp chế biến truyền thống."
     },
     "answer": "A",
     "explanation": "Công nhân hiện đại có xu hướng trí tuệ hóa gắn với cách mạng KH-CN hiện đại và kinh tế tri thức, trở thành nguồn lực cơ bản, nguồn vốn xã hội quan trọng nhất."
@@ -225,10 +225,10 @@
     "chapter": 2,
     "question": "Tính chất xã hội hóa của lao động công nghiệp hiện đại mang biểu hiện mới nổi bật nào trong bối cảnh toàn cầu hóa?",
     "options": {
-      "A": "Thu hẹp phạm vi sản xuất vào bên trong biên giới khép kín của từng địa phương riêng lẻ.",
+      "A": "Tập trung khép kín toàn bộ các khâu thiết kế và chế tạo trong phạm vi từng nhà máy của một quốc gia.",
       "B": "Mở rộng thành 'chuỗi giá trị toàn cầu', liên kết nhiều công đoạn của nhiều quốc gia và khu vực.",
-      "C": "Chấm dứt sự phân công lao động quốc tế để từng nhà máy tự sản xuất mọi linh kiện từ đầu đến cuối.",
-      "D": "Chỉ diễn ra trong lĩnh vực khai thác tài nguyên thô mà không có mặt ở các ngành công nghệ cao."
+      "C": "Chuyển dịch hoàn toàn sang mô hình sản xuất phân tán nhỏ lẻ nhằm giảm phụ thuộc vào phân công quốc tế.",
+      "D": "Giới hạn sự liên kết sản xuất trong nội bộ các tập đoàn công nghiệp nặng ở những nước tư bản phát triển."
     },
     "answer": "B",
     "explanation": "Trong thế giới toàn cầu hóa, sản xuất công nghiệp mở rộng thành 'chuỗi giá trị toàn cầu', liên kết nhiều công đoạn của nhiều vùng, miền, quốc gia, khu vực; LLSX mang tính chất quốc tế."
@@ -238,10 +238,10 @@
     "chapter": 2,
     "question": "Biến đổi mới nào về mặt chính trị đã diễn ra đối với giai cấp công nhân ở các nước xã hội chủ nghĩa hiện nay so với thế kỷ XIX?",
     "options": {
-      "A": "Giai cấp công nhân chỉ giữ vai trò đối lập trong nghị viện mà không nắm giữ chính quyền.",
-      "B": "Giai cấp công nhân đã hòa tan hoàn toàn vào giai cấp tư sản và không còn chính đảng riêng.",
+      "A": "Giai cấp công nhân đã hoàn thành thời kỳ quá độ và bước vào giai đoạn cao của chủ nghĩa cộng sản.",
+      "B": "Giai cấp công nhân đã chuyển sang chia sẻ quyền lực chính trị theo mô hình đa đảng tư sản hiện đại.",
       "C": "Giai cấp công nhân đã trở thành giai cấp lãnh đạo và Đảng Cộng sản trở thành Đảng cầm quyền.",
-      "D": "Giai cấp công nhân đã hoàn thành xong toàn bộ thời kỳ quá độ và chuyển sang chủ nghĩa cộng sản."
+      "D": "Giai cấp công nhân đã chuyển giao vai trò lãnh đạo nhà nước cho đội ngũ trí thức và doanh nhân mới."
     },
     "answer": "C",
     "explanation": "Với các nước xã hội chủ nghĩa, giai cấp công nhân đã trở thành giai cấp lãnh đạo và Đảng Cộng sản trở thành Đảng cầm quyền — đây là biến đổi mới so với thế kỷ XIX."
@@ -251,9 +251,9 @@
     "chapter": 2,
     "question": "Ở các nước tư bản chủ nghĩa hiện nay, mục tiêu đấu tranh trực tiếp và mục tiêu lâu dài về chính trị - xã hội của giai cấp công nhân là gì?",
     "options": {
-      "A": "Trực tiếp là đòi tăng giờ làm; lâu dài là duy trì trật tự toàn cầu hóa tư bản chủ nghĩa.",
-      "B": "Trực tiếp là xóa bỏ ngay lập tức mọi doanh nghiệp; lâu dài là xây dựng nền kinh tế tự cung tự cấp.",
-      "C": "Trực tiếp là xóa bỏ công đoàn độc lập; lâu dài là sáp nhập các đảng cộng sản vào đảng tư sản.",
+      "A": "Trực tiếp là giành chính quyền nhà nước; lâu dài là đấu tranh cải thiện tiền lương và phúc lợi xã hội.",
+      "B": "Trực tiếp là xóa bỏ hoàn toàn kinh tế thị trường; lâu dài là khôi phục mô hình kinh tế bao cấp tập trung.",
+      "C": "Trực tiếp là chia sẻ quyền quản trị tập đoàn; lâu dài là thiết lập chế độ cộng quản cùng giai cấp tư sản.",
       "D": "Trực tiếp là chống bất công, bất bình đẳng xã hội; lâu dài là giành chính quyền về tay nhân dân lao động."
     },
     "answer": "D",
@@ -265,9 +265,9 @@
     "question": "Đối với các nước xã hội chủ nghĩa hiện nay, nội dung chính trị - xã hội của sứ mệnh lịch sử giai cấp công nhân tập trung vào nhiệm vụ nào?",
     "options": {
       "A": "Lãnh đạo thành công sự nghiệp đổi mới, xây dựng Đảng cầm quyền trong sạch vững mạnh và thực hiện CNH, HĐH.",
-      "B": "Tiến hành khởi nghĩa vũ trang lật đổ bộ máy nhà nước hiện tại để thiết lập thể chế đa đảng đối lập.",
-      "C": "Tư nhân hóa toàn bộ các ngành kinh tế trọng yếu và thu hẹp vai trò quản lý của nhà nước XHCN.",
-      "D": "Dừng quá trình hội nhập quốc tế để tập trung khôi phục mô hình kinh tế kế hoạch hóa tập trung cũ."
+      "B": "Tiến hành đấu tranh lật đổ chế độ tư sản, thiết lập chuyên chính vô sản và quốc hữu hóa toàn bộ kinh tế.",
+      "C": "Tập trung đấu tranh nghị trường nhằm hạn chế bất công xã hội và mở rộng quyền lợi kinh tế của công đoàn.",
+      "D": "Thu hẹp vai trò quản lý kinh tế của nhà nước xã hội chủ nghĩa để thị trường tự điều tiết mọi lĩnh vực."
     },
     "answer": "A",
     "explanation": "Ở các nước XHCN, nội dung CT-XH là lãnh đạo thành công sự nghiệp đổi mới, giải quyết nhiệm vụ thời kỳ quá độ, đặc biệt xây dựng Đảng cầm quyền trong sạch vững mạnh và thực hiện CNH, HĐH bền vững."
@@ -277,10 +277,10 @@
     "chapter": 2,
     "question": "Trên lĩnh vực văn hóa, tư tưởng hiện nay, thực hiện sứ mệnh lịch sử của giai cấp công nhân trên thế giới trước hết là cuộc đấu tranh nào?",
     "options": {
-      "A": "Cuộc cạnh tranh thuần túy về công nghệ giải trí giữa các tập đoàn truyền thông đa quốc gia.",
+      "A": "Cuộc đấu tranh nhằm bảo tồn nguyên vẹn mọi giá trị văn hóa truyền thống trước tác động của toàn cầu hóa.",
       "B": "Cuộc đấu tranh ý thức hệ phức tạp, quyết liệt giữa chủ nghĩa xã hội với chủ nghĩa tư bản.",
-      "C": "Cuộc vận động thay thế toàn bộ các ngôn ngữ dân tộc bằng một ngôn ngữ quốc tế duy nhất.",
-      "D": "Cuộc đấu tranh nhằm xóa bỏ mọi giá trị truyền thống và bản sắc văn hóa của các quốc gia."
+      "C": "Cuộc đấu tranh nhằm dung hòa hệ tư tưởng xã hội chủ nghĩa với các học thuyết tự do mới của tư sản.",
+      "D": "Cuộc cạnh tranh về sức mạnh mềm và công nghệ truyền thông giữa các trung tâm kinh tế lớn trên thế giới."
     },
     "answer": "B",
     "explanation": "Trên lĩnh vực văn hóa, tư tưởng hiện nay, thực hiện SMLS của GCCN trước hết là cuộc đấu tranh ý thức hệ giữa chủ nghĩa xã hội với chủ nghĩa tư bản, diễn ra phức tạp và quyết liệt."
@@ -290,10 +290,10 @@
     "chapter": 2,
     "question": "Vì sao trên lĩnh vực văn hóa - tư tưởng hiện nay, các giá trị của chủ nghĩa xã hội vẫn giữ vai trò định hướng cuộc đấu tranh của nhân dân lao động?",
     "options": {
-      "A": "Vì các nước tư bản phát triển đã tự nguyện từ bỏ hoàn toàn hệ tư tưởng tư sản truyền thống.",
-      "B": "Vì hệ thống xã hội chủ nghĩa ở Liên Xô và Đông Âu chưa từng trải qua biến động hay tan rã.",
+      "A": "Vì các giá trị truyền thống của hệ tư tưởng tư sản đã hoàn toàn mất khả năng tác động đến đời sống xã hội hiện đại.",
+      "B": "Vì hệ thống các nước xã hội chủ nghĩa hiện nay đã chiếm tỷ trọng tuyệt đối về quy mô kinh tế và truyền thông toàn cầu.",
       "C": "Vì các giá trị lao động, sáng tạo, công bằng, dân chủ, bình đẳng, tự do đều tương đồng với giá trị nhân loại hướng tới.",
-      "D": "Vì kinh tế thị trường hoàn toàn không tạo ra bất kỳ tác động mặt trái nào đối với đời sống tinh thần."
+      "D": "Vì toàn cầu hóa kinh tế đã tự động loại bỏ mọi xung đột ý thức hệ và thống nhất hệ giá trị tinh thần của các giai cấp."
     },
     "answer": "C",
     "explanation": "Các giá trị như lao động, sáng tạo, công bằng, dân chủ, bình đẳng, tự do được nhân loại thừa nhận và hướng tới đều tương đồng với các giá trị lý tưởng, mục tiêu của giai cấp công nhân."
@@ -303,9 +303,9 @@
     "chapter": 2,
     "question": "Giai cấp công nhân Việt Nam ra đời và phát triển gắn liền với bối cảnh lịch sử nào?",
     "options": {
-      "A": "Cuộc cách mạng công nghiệp cơ khí tự phát của giai cấp tư sản dân tộc Việt Nam từ thế kỷ XVIII.",
-      "B": "Quá trình công nghiệp hóa xã hội chủ nghĩa sau khi đất nước hoàn toàn thống nhất năm 1975.",
-      "C": "Quá trình mở cửa hội nhập kinh tế quốc tế và thu hút vốn đầu tư nước ngoài từ năm 1986.",
+      "A": "Quá trình phát triển của kinh tế hàng hóa và giai cấp tư sản dân tộc Việt Nam từ cuối thế kỷ XIX.",
+      "B": "Công cuộc khôi phục kinh tế và cải tạo xã hội chủ nghĩa ở miền Bắc sau chiến thắng Điện Biên Phủ 1954.",
+      "C": "Sự nghiệp đẩy mạnh công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế từ Đại hội VI năm 1986.",
       "D": "Chính sách khai thác thuộc địa của thực dân Pháp ở Việt Nam vào đầu thế kỷ XX."
     },
     "answer": "D",
@@ -317,9 +317,9 @@
     "question": "Đặc điểm lịch sử nổi bật nào về thời điểm ra đời của giai cấp công nhân Việt Nam so với giai cấp tư sản Việt Nam?",
     "options": {
       "A": "Giai cấp công nhân Việt Nam ra đời trước giai cấp tư sản Việt Nam và trực tiếp đối kháng với tư bản thực dân Pháp.",
-      "B": "Giai cấp công nhân Việt Nam ra đời sau giai cấp tư sản Việt Nam gần một thế kỷ và phụ thuộc vào tư sản dân tộc.",
-      "C": "Giai cấp công nhân và giai cấp tư sản Việt Nam ra đời đồng thời sau thắng lợi của Cách mạng Tháng Tám 1945.",
-      "D": "Giai cấp công nhân Việt Nam phát triển cực kỳ nhanh chóng ngay từ đầu nhờ công nghiệp nặng thuộc địa phát triển mạnh."
+      "B": "Giai cấp công nhân Việt Nam ra đời sau giai cấp tư sản Việt Nam và chủ yếu đối kháng với tầng lớp tư sản dân tộc.",
+      "C": "Giai cấp công nhân và giai cấp tư sản Việt Nam ra đời đồng thời trong cuộc khai thác thuộc địa lần thứ hai của Pháp.",
+      "D": "Giai cấp công nhân Việt Nam ra đời trước giai cấp tư sản Việt Nam nhưng phát triển nhanh nhờ nền đại công nghiệp sớm."
     },
     "answer": "A",
     "explanation": "Giai cấp công nhân Việt Nam ra đời trước giai cấp tư sản vào đầu thế kỷ XX, trực tiếp đối kháng với tư bản thực dân Pháp và phát triển chậm vì lớn lên ở một nước thuộc địa, nửa phong kiến."
@@ -329,10 +329,10 @@
     "chapter": 2,
     "question": "Mối quan hệ giữa giai cấp công nhân Việt Nam với các tầng lớp nhân dân và lợi ích dân tộc được thể hiện như thế nào?",
     "options": {
-      "A": "Lợi ích của giai cấp công nhân tách biệt với lợi ích dân tộc và thường xuyên mâu thuẫn với nông dân.",
+      "A": "Gắn bó chủ yếu với giai cấp nông dân trong cách mạng dân tộc, nhưng tách biệt về lợi ích trong thời kỳ công nghiệp hóa.",
       "B": "Gắn bó mật thiết với các tầng lớp nhân dân; lợi ích giai cấp và lợi ích dân tộc gắn chặt thành động lực đoàn kết.",
-      "C": "Chỉ liên minh tạm thời với nông dân trong giai đoạn đấu tranh vũ trang, không gắn bó trong thời kỳ đổi mới.",
-      "D": "Giai cấp công nhân Việt Nam chủ yếu xuất thân từ tầng lớp địa chủ phong kiến nên ít gắn bó với quần chúng."
+      "C": "Đặt lợi ích giai cấp công nhân tách riêng khỏi lợi ích dân tộc để bảo đảm tính độc lập của phong trào công nhân.",
+      "D": "Liên minh chặt chẽ với tầng lớp tiểu tư sản thành thị là chủ yếu do phần lớn công nhân không xuất thân từ nông dân."
     },
     "answer": "B",
     "explanation": "Giai cấp công nhân Việt Nam gắn bó mật thiết với các tầng lớp nhân dân; lợi ích giai cấp công nhân và lợi ích dân tộc gắn chặt với nhau, tạo động lực thúc đẩy đoàn kết giai cấp gắn liền đoàn kết dân tộc."
@@ -342,10 +342,10 @@
     "chapter": 2,
     "question": "Sau hơn 30 năm đổi mới, đội ngũ công nhân ở khu vực kinh tế nào ở Việt Nam được xác định là tiêu biểu, đóng vai trò nòng cốt, chủ đạo?",
     "options": {
-      "A": "Đội ngũ công nhân trong các hộ kinh doanh cá thể và sản xuất thủ công truyền thống.",
-      "B": "Đội ngũ công nhân làm việc thời vụ trong các cơ sở sản xuất nông nghiệp quy mô nhỏ.",
+      "A": "Đội ngũ công nhân trong khu vực kinh tế có vốn đầu tư nước ngoài với trình độ công nghệ hiện đại.",
+      "B": "Đội ngũ công nhân trong khu vực kinh tế tư nhân chiếm tỷ trọng lao động ngày càng lớn hiện nay.",
       "C": "Đội ngũ công nhân trong khu vực kinh tế nhà nước giữa cơ cấu đa dạng các thành phần kinh tế.",
-      "D": "Đội ngũ công nhân chỉ làm việc trong các doanh nghiệp dịch vụ thương mại có vốn nước ngoài."
+      "D": "Đội ngũ công nhân trong khu vực kinh tế tập thể và hợp tác xã gắn với phát triển nông thôn mới."
     },
     "answer": "C",
     "explanation": "Giai cấp công nhân Việt Nam hiện nay đa dạng về cơ cấu nghề nghiệp, có mặt trong mọi thành phần kinh tế nhưng đội ngũ công nhân trong khu vực kinh tế nhà nước là tiêu biểu, đóng vai trò nòng cốt, chủ đạo."
@@ -355,9 +355,9 @@
     "chapter": 2,
     "question": "Trong cơ cấu giai cấp công nhân Việt Nam hiện nay, bộ phận nào đang trở thành lực lượng chủ đạo trong lao động và phong trào công đoàn?",
     "options": {
-      "A": "Lực lượng lao động phổ thông chưa qua đào tạo nghề chuyên môn và kỹ năng công nghiệp.",
-      "B": "Lực lượng công nhân lớn tuổi chuẩn bị nghỉ hưu tại các nhà máy cơ khí truyền thống.",
-      "C": "Lực lượng lao động bán thời gian không tham gia vào các tổ chức công đoàn cơ sở.",
+      "A": "Công nhân lao động phổ thông tập trung số lượng lớn trong các ngành dệt may, da giày và lắp ráp xuất khẩu.",
+      "B": "Công nhân có thâm niên lâu năm trong các doanh nghiệp cơ khí, khai khoáng truyền thống của khu vực nhà nước.",
+      "C": "Công nhân làm việc trong các khu chế xuất có vốn đầu tư nước ngoài và các cơ sở dịch vụ thương mại đô thị.",
       "D": "Công nhân tri thức nắm vững khoa học - công nghệ tiên tiến và công nhân trẻ được đào tạo theo chuẩn nghề nghiệp."
     },
     "answer": "D",
@@ -369,9 +369,9 @@
     "question": "Vấn đề nổi bật nhất về mặt kinh tế đối với việc thực hiện sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay là gì?",
     "options": {
       "A": "Là lực lượng đi đầu trong sự nghiệp đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước.",
-      "B": "Trực tiếp thay thế hoàn toàn vai trò sản xuất lương thực của giai cấp nông dân ở nông thôn.",
-      "C": "Tập trung toàn bộ nguồn lực vào khai thác tài nguyên thô để xuất khẩu ra thị trường thế giới.",
-      "D": "Xóa bỏ các thành phần kinh tế ngoài nhà nước để quay về cơ chế bao cấp tập trung."
+      "B": "Là lực lượng trực tiếp kiểm soát toàn bộ nguồn vốn đầu tư và hoạt động tài chính quốc tế.",
+      "C": "Là lực lượng duy nhất tạo ra giá trị thặng dư trong nền kinh tế thị trường định hướng XHCN.",
+      "D": "Là lực lượng thay thế vai trò sản xuất của giai cấp nông dân để chuyển sang kinh tế dịch vụ."
     },
     "answer": "A",
     "explanation": "Về kinh tế, giai cấp công nhân là lực lượng đi đầu trong sự nghiệp đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước — đây là vấn đề nổi bật nhất đối với việc thực hiện SMLS của GCCN Việt Nam hiện nay."
@@ -381,10 +381,10 @@
     "chapter": 2,
     "question": "Để tạo động lực phát triển nông nghiệp - nông thôn và nông dân Việt Nam theo hướng bền vững, hiện đại hóa, giai cấp công nhân cần thực hiện tốt điều gì?",
     "options": {
-      "A": "Thu hẹp dần diện tích sản xuất nông nghiệp để chuyển toàn bộ nông dân lên đô thị lớn.",
+      "A": "Chuyển dịch toàn bộ lao động nông nghiệp sang các khu công nghiệp đô thị để đẩy nhanh quá trình đô thị hóa.",
       "B": "Phát huy vai trò của công nhân, công nghiệp và thực hiện khối liên minh công - nông - trí thức.",
-      "C": "Tách rời sự phát triển công nghiệp khỏi khu vực nông thôn nhằm ưu tiên tốc độ đô thị hóa.",
-      "D": "Hạn chế hội nhập quốc tế trong lĩnh vực nông sản để bảo hộ phương thức canh tác cũ."
+      "C": "Ưu tiên tập trung nguồn lực cho công nghiệp nặng đô thị trước khi đầu tư hiện đại hóa khu vực nông thôn.",
+      "D": "Mở rộng quy mô doanh nghiệp nhà nước ở nông thôn nhằm thay thế hoàn toàn mô hình kinh tế hộ gia đình."
     },
     "answer": "B",
     "explanation": "Cần phát huy vai trò của giai cấp công nhân, của công nghiệp, thực hiện khối liên minh công - nông - trí thức để tạo động lực phát triển nông nghiệp - nông thôn và nông dân theo hướng bền vững, hiện đại hóa."
@@ -394,10 +394,10 @@
     "chapter": 2,
     "question": "Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay về phương diện chính trị - xã hội nhấn mạnh nhiệm vụ trọng tâm nào?",
     "options": {
-      "A": "Thay đổi bản chất giai cấp của Đảng Cộng sản Việt Nam để phù hợp với xu thế kinh tế thị trường.",
-      "B": "Giảm dần vai trò lãnh đạo của Đảng đối với tổ chức công đoàn và các doanh nghiệp nhà nước.",
+      "A": "Tập trung nâng cao năng suất lao động công nghiệp và mở rộng thị phần xuất khẩu của các doanh nghiệp chủ lực.",
+      "B": "Đổi mới cơ chế hoạt động của tổ chức công đoàn theo hướng độc lập, tách khỏi sự lãnh đạo trực tiếp của Đảng.",
       "C": "Giữ vững và tăng cường sự lãnh đạo của Đảng, giữ vững bản chất GCCN và ngăn chặn 'tự diễn biến', 'tự chuyển hóa'.",
-      "D": "Chỉ tập trung chăm lo đời sống vật chất của công nhân mà không cần tham gia xây dựng, chỉnh đốn Đảng."
+      "D": "Hoàn thiện thể chế kinh tế thị trường và đẩy mạnh cổ phần hóa toàn bộ doanh nghiệp thuộc khu vực nhà nước."
     },
     "answer": "C",
     "explanation": "Về CT-XH, nội dung SMLS của GCCN Việt Nam là giữ vững và tăng cường sự lãnh đạo của Đảng, giữ vững bản chất GCCN của Đảng, tăng cường xây dựng chỉnh đốn Đảng, ngăn chặn đẩy lùi suy thoái và 'tự diễn biến', 'tự chuyển hóa'."
@@ -407,9 +407,9 @@
     "chapter": 2,
     "question": "Nội dung cốt lõi trong sứ mệnh lịch sử về văn hóa, tư tưởng của giai cấp công nhân Việt Nam hiện nay là gì?",
     "options": {
-      "A": "Du nhập nguyên bản lối sống tiêu dùng phương Tây vào đời sống sinh hoạt của công nhân trẻ.",
-      "B": "Chỉ chú trọng nâng cao tay nghề kỹ thuật mà không cần giáo dục đạo đức hay lý tưởng cách mạng.",
-      "C": "Hạn chế tiếp xúc với các nền văn hóa thế giới nhằm bảo vệ tuyệt đối tập quán truyền thống.",
+      "A": "Tiếp thu toàn diện các giá trị văn hóa phương Tây hiện đại nhằm thúc đẩy nhanh quá trình hội nhập kinh tế và công nghệ toàn cầu.",
+      "B": "Chú trọng đào tạo kỹ năng nghề nghiệp, tác phong công nghiệp hiện đại và coi nhẹ việc giáo dục lý tưởng chính trị cho công nhân.",
+      "C": "Giữ gìn nguyên trạng các giá trị văn hóa truyền thống dân tộc, hạn chế tối đa giao lưu văn hóa để phòng ngừa diễn biến hòa bình.",
       "D": "Xây dựng nền văn hóa tiên tiến đậm đà bản sắc dân tộc với cốt lõi là xây dựng con người mới XHCN và bảo vệ nền tảng tư tưởng của Đảng."
     },
     "answer": "D",
@@ -421,9 +421,9 @@
     "question": "Đại hội lần thứ X của Đảng đã xác định phương hướng xây dựng giai cấp công nhân Việt Nam gắn với chính sách cụ thể nào sau đây?",
     "options": {
       "A": "Giải quyết việc làm, thực hiện tốt Luật Lao động, Luật Công đoàn, bảo hiểm, ưu đãi nhà ở cho công nhân bậc cao và kết nạp đảng viên ưu tú.",
-      "B": "Chỉ tập trung phát triển tổ chức công đoàn ở khu vực kinh tế nhà nước, không mở rộng ra các thành phần kinh tế khác.",
-      "C": "Tăng cường tuyển dụng lao động phổ thông không qua đào tạo để nhanh chóng mở rộng số lượng công nhân.",
-      "D": "Bãi bỏ chính sách bảo hộ lao động và bảo hiểm thất nghiệp để giảm chi phí sản xuất cho doanh nghiệp."
+      "B": "Ưu tiên mở rộng số lượng công nhân phổ thông, phát triển công đoàn riêng trong doanh nghiệp nhà nước và điều chỉnh chính sách tiền lương tối thiểu.",
+      "C": "Tập trung nâng cao năng lực quản trị doanh nghiệp tư nhân, xã hội hóa hoàn toàn bảo hiểm lao động và hạn chế phát triển tổ chức đảng ngoài nhà nước.",
+      "D": "Đẩy mạnh xuất khẩu lao động tay nghề cao, giao tổ chức công đoàn tự chủ toàn bộ chính sách nhà ở và giảm quy mô đào tạo nghề trong nước."
     },
     "answer": "A",
     "explanation": "Đại hội X đề ra phương hướng phát triển số lượng, chất lượng, tổ chức; giải quyết việc làm; thực hiện tốt Luật Lao động, Luật Công đoàn, bảo hiểm, ưu đãi nhà ở cho công nhân bậc cao; phát triển công đoàn ở mọi thành phần kinh tế và kết nạp đảng viên từ công nhân ưu tú."
@@ -446,10 +446,10 @@
     "chapter": 2,
     "question": "Hội nghị Trung ương 6 khóa X nhấn mạnh yêu cầu mới nào đối với trình độ của giai cấp công nhân Việt Nam trong điều kiện kinh tế tri thức?",
     "options": {
-      "A": "Duy trì trình độ tay nghề trung bình để phù hợp với các dây chuyền gia công giản đơn.",
-      "B": "Giảm tỷ trọng công nhân kỹ thuật cao để ưu tiên tăng số lượng lao động chân tay.",
+      "A": "Tập trung mở rộng nhanh về số lượng lao động phổ thông để đáp ứng nhu cầu gia công, lắp ráp của các khu công nghiệp xuất khẩu.",
+      "B": "Chuyển dịch toàn bộ đội ngũ công nhân sản xuất trực tiếp sang lĩnh vực dịch vụ thương mại và công tác quản lý hành chính công.",
       "C": "Ngày càng được tri thức hóa, làm chủ KH-CN tiên tiến, thích ứng cơ chế thị trường và có tác phong công nghiệp, kỷ luật cao.",
-      "D": "Chuyển toàn bộ công nhân sang làm công tác quản lý hành chính trong các cơ quan nhà nước."
+      "D": "Ưu tiên giữ vững kỹ năng cơ khí truyền thống trong các doanh nghiệp nhà nước, chưa đặt nặng yêu cầu hội nhập công nghệ quốc tế."
     },
     "answer": "C",
     "explanation": "Nghị quyết Hội nghị TW 6 khóa X nhấn mạnh xây dựng GCCN lớn mạnh, ngày càng được tri thức hóa, có trình độ học vấn, chuyên môn, kỹ năng cao, làm chủ KH-CN hiện đại, thích ứng cơ chế thị trường, hội nhập quốc tế và có tác phong công nghiệp, kỷ luật cao."
@@ -459,9 +459,9 @@
     "chapter": 2,
     "question": "Đại hội đại biểu toàn quốc lần thứ XII của Đảng khẳng định cần chú trọng xây dựng và phát huy vai trò của những lực lượng xã hội nào đáp ứng yêu cầu thời kỳ mới?",
     "options": {
-      "A": "Chỉ riêng giai cấp công nhân trong các tập đoàn kinh tế nhà nước quy mô lớn.",
-      "B": "Chỉ giai cấp công nhân và giai cấp nông dân ở khu vực sản xuất truyền thống.",
-      "C": "Chỉ đội ngũ doanh nhân và các nhà đầu tư nước ngoài trong khu vực kinh tế tư nhân.",
+      "A": "Giai cấp công nhân, giai cấp nông dân và tầng lớp tiểu thương trong khu vực kinh tế hộ gia đình.",
+      "B": "Giai cấp công nhân, đội ngũ trí thức, đội ngũ cán bộ công chức và tầng lớp doanh nhân nhà nước.",
+      "C": "Giai cấp công nhân, giai cấp nông dân và đội ngũ trí thức trong khối liên minh truyền thống.",
       "D": "Giai cấp công nhân, giai cấp nông dân, đội ngũ trí thức và đội ngũ doanh nhân."
     },
     "answer": "D",
@@ -473,9 +473,9 @@
     "question": "Giải pháp thứ nhất trong 5 giải pháp chủ yếu xây dựng giai cấp công nhân Việt Nam hiện nay là gì?",
     "options": {
       "A": "Nâng cao nhận thức, kiên định quan điểm giai cấp công nhân là giai cấp lãnh đạo cách mạng thông qua Đảng Cộng sản Việt Nam.",
-      "B": "Ưu tiên tăng lương tối thiểu hàng năm mà chưa cần gắn với chiến lược phát triển kinh tế - xã hội chung.",
-      "C": "Tập trung hoàn toàn vào việc đào tạo ngoại ngữ cho công nhân đi xuất khẩu lao động ở nước ngoài.",
-      "D": "Giao toàn bộ trách nhiệm chăm lo đời sống công nhân cho riêng tổ chức công đoàn cơ sở đảm nhiệm."
+      "B": "Xây dựng giai cấp công nhân lớn mạnh gắn với phát huy sức mạnh liên minh công - nông - trí thức và đội ngũ doanh nhân.",
+      "C": "Thực hiện chiến lược xây dựng giai cấp công nhân lớn mạnh gắn chặt với chiến lược phát triển KT-XH và hội nhập quốc tế.",
+      "D": "Đào tạo, bồi dưỡng, nâng cao trình độ mọi mặt cho công nhân và đặc biệt quan tâm xây dựng thế hệ công nhân trẻ tri thức."
     },
     "answer": "A",
     "explanation": "Giải pháp thứ nhất là nâng cao nhận thức, kiên định quan điểm giai cấp công nhân là giai cấp lãnh đạo cách mạng thông qua đội tiền phong là Đảng Cộng sản Việt Nam."
@@ -485,10 +485,10 @@
     "chapter": 2,
     "question": "Giải pháp thứ hai về xây dựng giai cấp công nhân Việt Nam lớn mạnh nhấn mạnh việc gắn với khối liên minh nào dưới sự lãnh đạo của Đảng?",
     "options": {
-      "A": "Liên minh giữa giai cấp công nhân với các tập đoàn tài chính đa quốc gia.",
+      "A": "Liên minh giai cấp công nhân với giai cấp nông dân và tầng lớp tiểu chủ ở khu vực đô thị.",
       "B": "Liên minh giai cấp công nhân với giai cấp nông dân, đội ngũ trí thức và doanh nhân.",
-      "C": "Liên minh riêng giữa công nhân khu vực nhà nước với cán bộ hành chính địa phương.",
-      "D": "Liên minh giữa giai cấp công nhân với các tổ chức phi chính phủ hoạt động tự phát."
+      "C": "Liên minh giai cấp công nhân với đội ngũ trí thức, thanh niên và các tổ chức nghề nghiệp.",
+      "D": "Liên minh giai cấp công nhân với giai cấp nông dân và các nhà đầu tư nước ngoài chủ chốt."
     },
     "answer": "B",
     "explanation": "Giải pháp thứ hai là xây dựng giai cấp công nhân lớn mạnh gắn với xây dựng và phát huy sức mạnh của liên minh giai cấp công nhân với giai cấp nông dân, đội ngũ trí thức và doanh nhân dưới sự lãnh đạo của Đảng."
@@ -498,10 +498,10 @@
     "chapter": 2,
     "question": "Trong giải pháp thứ tư về xây dựng giai cấp công nhân Việt Nam, đối tượng nào được đặc biệt quan tâm đào tạo, bồi dưỡng để không ngừng tri thức hóa GCCN?",
     "options": {
-      "A": "Đội ngũ công nhân đã hoàn thành tuổi lao động và chuẩn bị chuyển đổi nghề nghiệp.",
-      "B": "Đội ngũ lao động tự do không ký kết hợp đồng trong các cơ sở sản xuất công nghiệp.",
+      "A": "Đội ngũ công nhân có thâm niên công tác lâu năm trong các doanh nghiệp nhà nước.",
+      "B": "Đội ngũ lao động phổ thông chuyển dịch từ khu vực nông nghiệp sang khu công nghiệp.",
       "C": "Thế hệ công nhân trẻ có học vấn, chuyên môn và kỹ năng nghề nghiệp cao.",
-      "D": "Đội ngũ quản lý cấp cao trong các công ty liên doanh thương mại quốc tế."
+      "D": "Đội ngũ cán bộ quản lý cấp trung và kỹ sư trong các doanh nghiệp có vốn nước ngoài."
     },
     "answer": "C",
     "explanation": "Giải pháp thứ tư: đào tạo, bồi dưỡng, nâng cao trình độ mọi mặt cho công nhân, không ngừng tri thức hóa GCCN; đặc biệt quan tâm xây dựng thế hệ công nhân trẻ có học vấn, chuyên môn và kỹ năng nghề nghiệp cao."
@@ -511,9 +511,9 @@
     "chapter": 2,
     "question": "Theo giải pháp thứ năm, việc xây dựng giai cấp công nhân Việt Nam lớn mạnh là trách nhiệm của những chủ thể nào?",
     "options": {
-      "A": "Chỉ là trách nhiệm riêng của tổ chức Công đoàn Việt Nam và Bộ Lao động.",
-      "B": "Chỉ là trách nhiệm của bản thân người công nhân tự học tập và rèn luyện.",
-      "C": "Chỉ là trách nhiệm của các doanh nghiệp sử dụng lao động trong khu vực tư nhân.",
+      "A": "Của riêng Đảng Cộng sản Việt Nam, tổ chức Công đoàn Việt Nam và các cơ quan quản lý nhà nước về lao động.",
+      "B": "Của cả hệ thống chính trị, tổ chức công đoàn các cấp và riêng khu vực doanh nghiệp nhà nước giữ vai trò chủ đạo.",
+      "C": "Của người sử dụng lao động tại các khu công nghiệp cùng sự tự giác học tập, nâng cao tay nghề của từng công nhân.",
       "D": "Của cả hệ thống chính trị, toàn xã hội, sự nỗ lực của bản thân công nhân và đóng góp của người sử dụng lao động."
     },
     "answer": "D",

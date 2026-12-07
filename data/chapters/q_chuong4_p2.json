@@ -5,9 +5,9 @@
     "question": "Điểm khác biệt cơ bản giữa cách hiểu về 'dân chủ' thời cổ đại và hiện nay nằm ở những yếu tố nào?",
     "options": {
       "A": "Tính chất trực tiếp của mối quan hệ sở hữu quyền lực công cộng và cách hiểu về nội hàm khái niệm 'nhân dân'.",
-      "B": "Thời cổ đại coi dân chủ là quyền lực thuộc về nhân dân, còn hiện nay không còn giữ nội dung đó.",
-      "C": "Thời cổ đại đã có hệ thống bầu cử phổ thông cho mọi tầng lớp kể cả nô lệ, còn hiện nay thì không.",
-      "D": "Thời cổ đại hoàn toàn không có thuật ngữ chỉ quyền lực của nhân dân trong đời sống chính trị."
+      "B": "Tính chất gián tiếp của mối quan hệ sở hữu tư liệu sản xuất và cách hiểu về phạm vi tổ chức bộ máy nhà nước.",
+      "C": "Bản chất cốt lõi của quyền lực thuộc về nhân dân: thời cổ đại thừa nhận còn xã hội hiện đại đã thay đổi hẳn.",
+      "D": "Phạm vi phổ thông của chế độ bầu cử đại biểu: thời cổ đại áp dụng cho cả nô lệ còn hiện đại thì thu hẹp lại."
     },
     "answer": "A",
     "explanation": "Nội dung cơ bản (quyền lực thuộc về nhân dân) vẫn giữ nguyên, nhưng điểm khác biệt giữa thời cổ đại và hiện nay là ở tính chất trực tiếp của mối quan hệ sở hữu quyền lực công cộng và cách hiểu về nội hàm khái niệm nhân dân."
@@ -17,10 +17,10 @@
     "chapter": 4,
     "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, trên phương diện chế độ xã hội và trong lĩnh vực chính trị, dân chủ được hiểu là gì?",
     "options": {
-      "A": "Một quy ước đạo đức tự nguyện không cần gắn với bất kỳ tổ chức nhà nước nào.",
+      "A": "Một nguyên tắc tổ chức hành chính thuần túy, tách rời khỏi chế độ xã hội và hệ thống pháp luật.",
       "B": "Một hình thức hay hình thái nhà nước, là chính thể dân chủ hay chế độ dân chủ.",
-      "C": "Một phương thức sản xuất vật chất độc lập với quan hệ giai cấp trong xã hội.",
-      "D": "Một học thuyết tôn giáo giải thích nguồn gốc quyền lực của các bậc quân vương."
+      "C": "Một phương thức sản xuất vật chất độc lập hoàn toàn với quan hệ giai cấp và nhà nước trong xã hội.",
+      "D": "Một hệ thống chuẩn mực đạo đức tự nguyện không gắn với bất kỳ chính thể hay thiết chế chính trị nào."
     },
     "answer": "B",
     "explanation": "Trên phương diện chế độ xã hội và trong lĩnh vực chính trị, dân chủ là một hình thức hay hình thái nhà nước, là chính thể dân chủ hay chế độ dân chủ."
@@ -30,10 +30,10 @@
     "chapter": 4,
     "question": "Theo cách tiếp cận tổng hợp trong giáo trình, dân chủ đồng thời là ba phạm trù nào sau đây?",
     "options": {
-      "A": "Phạm trù tự nhiên, phạm trù sinh học và phạm trù kỹ thuật công nghiệp.",
-      "B": "Phạm trù tâm lý cá nhân, phạm trù thẩm mỹ và phạm trù tôn giáo.",
+      "A": "Một phạm trù tự nhiên phản ánh bản năng xã hội; một phạm trù kinh tế thuần túy; và một phạm trù vĩnh viễn không đổi.",
+      "B": "Một giá trị đạo đức cá nhân; một phạm trù tâm lý cộng đồng; và một phạm trù tồn tại độc lập với mọi thiết chế nhà nước.",
       "C": "Một giá trị xã hội phản ánh quyền cơ bản của con người; một phạm trù chính trị; và một phạm trù lịch sử.",
-      "D": "Một phạm trù vĩnh viễn không bao giờ thay đổi, không gắn với nhà nước hay lịch sử."
+      "D": "Một quy luật sinh học khách quan; một phạm trù hành chính kỹ thuật; và một phạm trù bất biến trong mọi thời đại."
     },
     "answer": "C",
     "explanation": "Dân chủ là một giá trị xã hội phản ánh những quyền cơ bản của con người; là một phạm trù chính trị gắn với các hình thức tổ chức nhà nước của giai cấp cầm quyền; là một phạm trù lịch sử."
@@ -43,9 +43,9 @@
     "chapter": 4,
     "question": "Trong 'dân chủ nguyên thủy' (dân chủ quân sự) thời cộng sản nguyên thủy, người dân thực hiện quyền bầu thủ lĩnh và quyết định công việc chung bằng hình thức nào?",
     "options": {
-      "A": "Thông qua bỏ phiếu kín tại các điểm bầu cử có sự giám sát của Tòa án tối cao.",
-      "B": "Thông qua sắc lệnh truyền ngôi cha truyền con nối của các vị vua chuyên chế.",
-      "C": "Thông qua hội nghị của riêng giai cấp chủ nô nắm giữ tư liệu sản xuất.",
+      "A": "Thông qua bỏ phiếu kín tại các điểm bầu cử có sự giám sát trực tiếp của Hội đồng trưởng lão thị tộc.",
+      "B": "Thông qua hội nghị kín của các thủ lĩnh quân sự nhằm phân chia quyền lực và ban hành luật thành văn.",
+      "C": "Thông qua sắc lệnh truyền ngôi cha truyền con nối kết hợp với sự chuẩn y của tầng lớp quý tộc thị tộc.",
       "D": "Thông qua 'Đại hội nhân dân', mọi người phát biểu và quyết định bằng cách giơ tay hoặc hoan hô."
     },
     "answer": "D",
@@ -57,9 +57,9 @@
     "question": "Vì sao trong thời kỳ thống trị của nhà nước chuyên chế phong kiến, ý thức về dân chủ và đấu tranh thực hiện quyền làm chủ của người dân hầu như không có bước tiến đáng kể?",
     "options": {
       "A": "Vì sự thống trị giai cấp được khoác áo thần bí của thế lực siêu nhiên; dân xem phục tùng là bổn phận trước đấng tối cao.",
-      "B": "Vì nhà nước phong kiến đã thực hiện đầy đủ quyền bình đẳng tuyệt đối cho mọi nông nô.",
-      "C": "Vì trong chế độ phong kiến hoàn toàn không tồn tại nhà nước hay giai cấp thống trị.",
-      "D": "Vì thời phong kiến đã áp dụng rộng rãi chế độ bầu cử đại biểu Quốc hội theo nhiệm kỳ."
+      "B": "Vì nhà nước phong kiến đã mở rộng quyền bình đẳng chính trị và trao quyền bầu cử nghị viện cho đa số nông nô trong xã hội.",
+      "C": "Vì trong xã hội phong kiến không còn tồn tại mâu thuẫn giai cấp và bộ máy chuyên chế giữa địa chủ với người nông dân.",
+      "D": "Vì chế độ phong kiến duy trì nguyên vẹn mô hình 'Đại hội nhân dân' nên người dân không có nhu cầu đấu tranh đòi dân chủ."
     },
     "answer": "A",
     "explanation": "Dưới nhà nước chuyên chế phong kiến, chế độ dân chủ chủ nô bị thay bằng độc tài chuyên chế khoác áo thần bí siêu nhiên, khiến ý thức dân chủ không có bước tiến đáng kể."
@@ -69,10 +69,10 @@
     "chapter": 4,
     "question": "Nguyên tắc cơ bản xuyên suốt quá trình phát triển của nền dân chủ xã hội chủ nghĩa là gì?",
     "options": {
-      "A": "Thu hẹp dần phạm vi tham gia của người lao động để tập trung quản lý hành chính.",
+      "A": "Từng bước thu hẹp phạm vi tham gia chính trị của người lao động nhằm tăng tính tập trung, thống nhất cho quản lý hành chính.",
       "B": "Không ngừng mở rộng dân chủ, nâng cao mức độ giải phóng cho người lao động, thu hút họ tham gia tự giác vào quản lý nhà nước và xã hội.",
-      "C": "Phủ định sạch trơn mọi giá trị pháp lý và kỹ thuật tổ chức của nền dân chủ tư sản.",
-      "D": "Duy trì cố định một trình độ dân chủ ban đầu mà không cần hoàn thiện theo lịch sử."
+      "C": "Phủ định toàn bộ các giá trị pháp lý, thiết chế nghị viện và kinh nghiệm quản lý hành chính của nền dân chủ tư sản trước đó.",
+      "D": "Duy trì ổn định một trình độ dân chủ cố định từ đầu thời kỳ quá độ mà không cần điều chỉnh theo trình độ phát triển kinh tế."
     },
     "answer": "B",
     "explanation": "Nguyên tắc cơ bản của nền dân chủ XHCN là không ngừng mở rộng dân chủ, nâng cao mức độ giải phóng cho những người lao động, thu hút họ tham gia tự giác vào công việc quản lý nhà nước, quản lý xã hội."
@@ -82,10 +82,10 @@
     "chapter": 4,
     "question": "Đâu KHÔNG phải là yếu tố cần thiết (ngoài sự lãnh đạo của Đảng Cộng sản) để chế độ dân chủ xã hội chủ nghĩa thực sự bảo đảm quyền lực thuộc về nhân dân?",
     "options": {
-      "A": "Trình độ dân trí và xã hội công dân phát triển.",
+      "A": "Trình độ dân trí và xã hội công dân phát triển tương ứng với yêu cầu thời đại.",
       "B": "Cơ chế pháp luật đảm bảo quyền tự do cá nhân, quyền làm chủ và tham gia quyết sách nhà nước.",
       "C": "Duy trì chế độ tư hữu tư bản chủ nghĩa làm nền tảng kinh tế duy nhất.",
-      "D": "Các điều kiện vật chất cần thiết để thực thi dân chủ trong thực tế."
+      "D": "Các điều kiện vật chất và hạ tầng cần thiết để thực thi dân chủ trong thực tế."
     },
     "answer": "C",
     "explanation": "Ngoài lãnh đạo của Đảng Cộng sản, cần trình độ dân trí, xã hội công dân, cơ chế pháp luật đảm bảo quyền công dân và điều kiện vật chất để thực thi dân chủ (nền tảng kinh tế của DC XHCN là công hữu TLSX chủ yếu, không phải tư hữu TBCN)."
@@ -95,9 +95,9 @@
     "chapter": 4,
     "question": "Xét về bản chất kinh tế của nền dân chủ xã hội chủ nghĩa, yếu tố nào phải được coi là 'động lực cơ bản nhất' có sức thúc đẩy kinh tế - xã hội phát triển?",
     "options": {
-      "A": "Mệnh lệnh hành chính cưỡng chế từ các cơ quan quản lý cấp trên.",
-      "B": "Sự tích lũy lợi nhuận độc quyền của các tập đoàn tài chính tư bản.",
-      "C": "Sự bình quân cào bằng thu nhập giữa người làm nhiều và người làm ít.",
+      "A": "Hệ thống mệnh lệnh hành chính cưỡng chế tập trung từ các cơ quan quản lý nhà nước cấp trung ương.",
+      "B": "Sự tích tụ, tập trung vốn và lợi nhuận độc quyền của các tập đoàn tài chính tư bản trong nền kinh tế.",
+      "C": "Chính sách phân phối bình quân cào bằng thu nhập nhằm xóa bỏ hoàn toàn chênh lệch giữa người lao động.",
       "D": "Lợi ích kinh tế của người lao động gắn với quyền làm chủ TLSX, sản xuất, quản lý và phân phối."
     },
     "answer": "D",
@@ -109,9 +109,9 @@
     "question": "Về bản chất chính trị, nền dân chủ xã hội chủ nghĩa mang tính chất chính trị nào?",
     "options": {
       "A": "Tính nhất nguyên về chính trị (sự lãnh đạo của GCCN thông qua Đảng Cộng sản để thực hiện quyền lực của toàn thể nhân dân).",
-      "B": "Tính đa nguyên chính trị, đa đảng cạnh tranh giành quyền lực trong nghị viện.",
-      "C": "Tính phi giai cấp, không gắn với lợi ích của giai cấp công nhân và nhân dân lao động.",
-      "D": "Tính bảo thủ chuyên chế, không cho phép nhân dân giới thiệu đại biểu vào bộ máy chính quyền."
+      "B": "Tính đa nguyên chính trị, đa đảng đối lập cạnh tranh quyền lực trong nghị viện để đại diện cho các tập đoàn tư bản.",
+      "C": "Tính trung lập phi giai cấp, không chịu sự lãnh đạo của chính đảng nào nhằm bảo đảm cân bằng giữa các giai tầng.",
+      "D": "Tính tập quyền hành chính tuyệt đối, chỉ giao quyền quyết định chính sách cho bộ máy chuyên trách không qua bầu cử."
     },
     "answer": "A",
     "explanation": "Với sự lãnh đạo chính trị của GCCN thông qua Đảng Cộng sản đối với toàn xã hội để thực hiện quyền lực và lợi ích toàn thể nhân dân, dân chủ XHCN mang tính nhất nguyên về chính trị."
@@ -121,10 +121,10 @@
     "chapter": 4,
     "question": "Dưới góc độ bản chất tư tưởng - văn hóa - xã hội, nền dân chủ xã hội chủ nghĩa được ví là gì đối với sự phát triển tự do của con người?",
     "options": {
-      "A": "Là một công cụ hành chính thuần túy không liên quan đến đời sống văn hóa tinh thần.",
+      "A": "Là một cơ chế quản lý hành chính thuần túy chỉ tác động đến kinh tế, tách rời đời sống văn hóa - tinh thần.",
       "B": "Là một thành tựu văn hóa, một quá trình sáng tạo văn hóa, thể hiện khát vọng tự do sáng tạo và phát triển của con người.",
-      "C": "Là sự đồng nhất mọi nhu cầu cá nhân và loại bỏ bản sắc văn hóa truyền thống dân tộc.",
-      "D": "Là sự tách rời lợi ích cá nhân ra khỏi lợi ích tập thể và lợi ích của toàn xã hội."
+      "C": "Là quá trình đồng nhất hóa mọi nhu cầu cá nhân và từng bước loại bỏ bản sắc văn hóa truyền thống của các dân tộc.",
+      "D": "Là sự đề cao tuyệt đối lợi ích cá nhân, tách rời quyền tự do cá nhân khỏi lợi ích tập thể và lợi ích xã hội."
     },
     "answer": "B",
     "explanation": "Dưới góc độ văn hóa - xã hội, dân chủ XHCN là một thành tựu văn hóa, một quá trình sáng tạo văn hóa, thể hiện khát vọng tự do được sáng tạo và phát triển của con người, kết hợp hài hòa lợi ích cá nhân - tập thể - xã hội."
@@ -135,7 +135,7 @@
     "question": "Căn cứ vào phạm vi tác động của quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa được chia thành những chức năng nào?",
     "options": {
       "A": "Chức năng giai cấp (trấn áp) và chức năng xã hội (tổ chức, xây dựng).",
-      "B": "Chức năng chính trị, chức năng kinh tế, chức năng văn hóa và chức năng xã hội.",
+      "B": "Chức năng chính trị, kinh tế, văn hóa và chức năng quản lý xã hội.",
       "C": "Chức năng đối nội và chức năng đối ngoại.",
       "D": "Chức năng lập pháp, chức năng hành pháp và chức năng tư pháp."
     },
@@ -147,9 +147,9 @@
     "chapter": 4,
     "question": "Căn cứ vào lĩnh vực tác động của quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa bao gồm những chức năng nào?",
     "options": {
-      "A": "Chức năng đối nội và chức năng đối ngoại.",
-      "B": "Chức năng trấn áp giai cấp và chức năng tổ chức xây dựng.",
-      "C": "Chức năng bầu cử trực tiếp và chức năng bầu cử gián tiếp.",
+      "A": "Chức năng đối nội và chức năng đối ngoại của bộ máy nhà nước.",
+      "B": "Chức năng trấn áp giai cấp và chức năng tổ chức, xây dựng xã hội.",
+      "C": "Chức năng bầu cử trực tiếp và chức năng đại diện gián tiếp.",
       "D": "Chức năng chính trị, kinh tế, văn hóa, xã hội..."
     },
     "answer": "D",
@@ -161,9 +161,9 @@
     "question": "So sánh trọng tâm thực hiện chức năng giữa 'các nhà nước bóc lột trong lịch sử' với 'nhà nước xã hội chủ nghĩa', điểm khác biệt căn bản là gì?",
     "options": {
       "A": "Nhà nước bóc lột lấy chức năng trấn áp làm quyết định; nhà nước XHCN lấy quản lý và xây dựng kinh tế làm then chốt, quyết định.",
-      "B": "Nhà nước bóc lột hoàn toàn không có chức năng trấn áp; nhà nước XHCN chỉ có chức năng trấn áp.",
-      "C": "Nhà nước XHCN xóa bỏ hoàn toàn chức năng trấn áp ngay từ ngày đầu thành lập.",
-      "D": "Cả hai loại nhà nước đều coi trấn áp bằng vũ lực là mục tiêu cao nhất và duy nhất."
+      "B": "Nhà nước bóc lột lấy chức năng tổ chức kinh tế làm quyết định; nhà nước XHCN lấy trấn áp giai cấp làm nhiệm vụ duy nhất.",
+      "C": "Nhà nước bóc lột kết hợp hài hòa giữa trấn áp và xây dựng; nhà nước XHCN xóa bỏ hẳn chức năng trấn áp từ khi thành lập.",
+      "D": "Cả nhà nước bóc lột lẫn nhà nước XHCN đều lấy chức năng trấn áp bằng bạo lực vũ trang làm mục tiêu trung tâm xuyên suốt."
     },
     "answer": "A",
     "explanation": "Với các nhà nước bóc lột, chức năng trấn áp đóng vai trò quyết định; còn trong nhà nước XHCN, dù vẫn còn chức năng trấn áp nhưng vấn đề quản lý và xây dựng kinh tế tạo năng suất cao hơn là then chốt, quyết định."
@@ -173,10 +173,10 @@
     "chapter": 4,
     "question": "Từ năm 1976 (khi đổi tên nước thành Cộng hòa xã hội chủ nghĩa Việt Nam) đến trước Đại hội VI (1986), các văn kiện Đảng thường dùng cụm từ nào thay cho 'dân chủ XHCN'?",
     "options": {
-      "A": "“Xây dựng nhà nước pháp quyền tư sản” gắn với “kinh tế thị trường tự do”.",
+      "A": "“Xây dựng nhà nước pháp quyền tư sản hiện đại” gắn với “phát triển nền kinh tế thị trường tự do”.",
       "B": "“Xây dựng chế độ làm chủ tập thể xã hội chủ nghĩa” gắn với “nắm vững chuyên chính vô sản”.",
-      "C": "“Xây dựng chế độ dân chủ đa nguyên” gắn với “tam quyền phân lập tuyệt đối”.",
-      "D": "“Xây dựng nền dân chủ trực tiếp hoàn toàn” gắn với “xóa bỏ bộ máy nhà nước”."
+      "C": "“Xây dựng nền dân chủ đa nguyên chính trị” gắn với “thực hiện nguyên tắc tam quyền phân lập”.",
+      "D": "“Xây dựng chế độ tự quản cộng đồng toàn diện” gắn với “xóa bỏ ngay chức năng quản lý nhà nước”."
     },
     "answer": "B",
     "explanation": "Giáo trình nêu rõ: năm 1976 đổi tên nước thành CHXHCN Việt Nam, nhưng trong các văn kiện Đảng hầu như chưa dùng cụm từ 'dân chủ XHCN' mà thường nêu 'xây dựng chế độ làm chủ tập thể XHCN' gắn với 'nắm vững chuyên chính vô sản'."
@@ -186,10 +186,10 @@
     "chapter": 4,
     "question": "Trong giai đoạn trước Đổi mới (1986), nhiều lĩnh vực liên quan mật thiết đến dân chủ XHCN ở Việt Nam chưa được đặt đúng vị trí là những lĩnh vực nào?",
     "options": {
-      "A": "Lĩnh vực công nghiệp vũ trụ và thương mại điện tử quốc tế.",
-      "B": "Lĩnh vực quân sự quốc phòng và bảo vệ biên giới lãnh thổ.",
+      "A": "Các lĩnh vực kinh tế số, thương mại điện tử và phát triển hạ tầng công nghệ thông tin toàn cầu.",
+      "B": "Các lĩnh vực quốc phòng, an ninh nhân dân và nhiệm vụ bảo vệ chủ quyền biên giới lãnh thổ.",
       "C": "Các lĩnh vực dân sinh, dân trí, dân quyền và gắn dân chủ với hoàn thiện hệ thống pháp luật, kỷ cương.",
-      "D": "Các lĩnh vực khai thác dầu khí và xuất khẩu nông sản sang châu Âu."
+      "D": "Các lĩnh vực công nghiệp khai khoáng, xuất khẩu nông sản và mở rộng thị trường tài chính quốc tế."
     },
     "answer": "C",
     "explanation": "Giáo trình chỉ rõ: trước đổi mới, việc xây dựng DC XHCN gắn với hoàn thiện pháp luật, kỷ cương chưa được đặt ra cụ thể, nhiều lĩnh vực mật thiết như dân sinh, dân trí, dân quyền chưa được đặt đúng vị trí."
@@ -213,9 +213,9 @@
     "question": "Trong giải pháp hoàn thiện thể chế kinh tế thị trường định hướng XHCN để phát huy dân chủ ở Việt Nam, thể chế cần được hoàn thiện đồng bộ cả ba khâu nào?",
     "options": {
       "A": "Ban hành văn bản quy định; xây dựng cơ chế vận hành thực thi; và hoàn thiện tổ chức bộ máy theo dõi, giám sát, xử lý vi phạm.",
-      "B": "Chỉ ban hành văn bản luật mà không cần cơ chế vận hành hay giám sát xử lý tranh chấp.",
-      "C": "Xóa bỏ sở hữu tư nhân; quốc hữu hóa toàn bộ doanh nghiệp; và phân phối theo tem phiếu.",
-      "D": "Thu thuế cố định; hạn chế doanh nghiệp mới; và đóng cửa thị trường chứng khoán."
+      "B": "Hoạch định chiến lược dài hạn; quốc hữu hóa toàn bộ doanh nghiệp tư nhân; và áp dụng cơ chế phân phối hiện vật tập trung.",
+      "C": "Ban hành luật doanh nghiệp; đơn giản hóa thủ tục thuế khóa; và bãi bỏ cơ quan thanh tra, giải quyết tranh chấp kinh tế.",
+      "D": "Quy hoạch sản xuất tập trung; kiểm soát giá cả bằng mệnh lệnh hành chính; và hạn chế mở rộng các thị trường tài chính."
     },
     "answer": "A",
     "explanation": "Xây dựng và hoàn thiện thể chế đồng bộ cả 3 khâu: (1) ban hành văn bản quy định thể chế; (2) xây dựng cơ chế vận hành, thực thi trong kinh doanh; (3) hoàn thiện bộ máy theo dõi, giám sát, xử lý vi phạm và tranh chấp."
@@ -225,10 +225,10 @@
     "chapter": 4,
     "question": "Trong giải pháp thứ nhất về phát huy dân chủ XHCN ở Việt Nam hiện nay, luật pháp về sở hữu cần được bổ sung hoàn thiện đối với những loại tài sản mới nào?",
     "options": {
-      "A": "Chỉ quy định về quyền sở hữu công cụ sản xuất nông nghiệp truyền thống.",
+      "A": "Quyền sở hữu công cụ sản xuất nông nghiệp truyền thống và tài sản tiêu dùng cá nhân trong hộ gia đình.",
       "B": "Sở hữu trí tuệ, cổ phiếu, trái phiếu... quy định rõ quyền và trách nhiệm của chủ sở hữu đối với xã hội.",
-      "C": "Chỉ quy định về quyền sở hữu đất đai trong phạm vi cơ quan hành chính nhà nước.",
-      "D": "Không công nhận quyền sở hữu hợp pháp đối với tài sản của các loại hình doanh nghiệp tư nhân."
+      "C": "Quyền sở hữu đất đai, tài nguyên khoáng sản chỉ giới hạn trong phạm vi quản lý của các cơ quan hành chính.",
+      "D": "Quyền sở hữu công cộng đối với doanh nghiệp nhà nước, đồng thời hạn chế công nhận tài sản doanh nghiệp tư nhân."
     },
     "answer": "B",
     "explanation": "Giáo trình nêu rõ: xây dựng, hoàn thiện luật pháp về sở hữu đối với các tài sản mới như sở hữu trí tuệ, cổ phiếu, trái phiếu... quy định rõ quyền, trách nhiệm của chủ sở hữu đối với xã hội."
@@ -238,7 +238,7 @@
     "chapter": 4,
     "question": "Đâu KHÔNG phải là một trong 5 giải pháp phát huy dân chủ xã hội chủ nghĩa ở Việt Nam hiện nay được trình bày ở mục 3.3.1?",
     "options": {
-      "A": "Xây dựng, hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "A": "Xây dựng, hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa đồng bộ, hiện đại.",
       "B": "Xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh và Nhà nước pháp quyền XHCN vững mạnh.",
       "C": "Giải thể các tổ chức chính trị - xã hội để giảm bớt hoạt động giám sát, phản biện xã hội.",
       "D": "Xây dựng và từng bước hoàn thiện các hệ thống giám sát, phản biện xã hội, nâng cao dân trí, văn hóa pháp luật."
@@ -251,7 +251,7 @@
     "chapter": 4,
     "question": "Đâu KHÔNG phải là một trong 4 giải pháp tiếp tục xây dựng và hoàn thiện Nhà nước pháp quyền XHCN ở Việt Nam (mục 3.3.2)?",
     "options": {
-      "A": "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa dưới sự lãnh đạo của Đảng.",
+      "A": "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa dưới sự lãnh đạo của Đảng Cộng sản Việt Nam.",
       "B": "Cải cách thể chế và phương thức hoạt động của Nhà nước (kiện toàn Quốc hội, cải cách hành chính).",
       "C": "Xây dựng đội ngũ cán bộ, công chức trong sạch, có năng lực và đấu tranh phòng chống tham nhũng, lãng phí.",
       "D": "Tách rời hoàn toàn Nhà nước pháp quyền khỏi sự lãnh đạo của Đảng Cộng sản Việt Nam."
@@ -265,9 +265,9 @@
     "question": "Theo nội dung mục 1.1.1, dân chủ trong kinh tế và dân chủ trong chính trị còn thể hiện trực tiếp hai loại quyền cơ bản nào của người dân?",
     "options": {
       "A": "Quyền con người (nhân quyền) và quyền công dân (dân quyền).",
-      "B": "Quyền đặc lợi giai cấp và quyền miễn trừ mọi nghĩa vụ pháp lý.",
-      "C": "Quyền độc quyền thị trường và quyền chi phối truyền thông đại chúng.",
-      "D": "Quyền tự trị địa phương và quyền từ chối nộp thuế cho ngân sách."
+      "B": "Quyền sở hữu tư nhân tuyệt đối và quyền miễn trừ nghĩa vụ pháp lý.",
+      "C": "Quyền tự do cạnh tranh độc quyền và quyền chi phối truyền thông.",
+      "D": "Quyền tự trị địa phương và quyền tự quyết chính sách thuế khóa."
     },
     "answer": "A",
     "explanation": "Giáo trình nêu rõ: dân chủ trong kinh tế và dân chủ trong chính trị còn thể hiện trực tiếp quyền con người (nhân quyền) và quyền công dân (dân quyền) của người dân khi dân thực sự là chủ thể xã hội."
@@ -277,10 +277,10 @@
     "chapter": 4,
     "question": "So sánh 'dân chủ gián tiếp' và 'dân chủ trực tiếp' ở Việt Nam, điểm phân biệt cốt lõi là gì?",
     "options": {
-      "A": "Dân chủ gián tiếp là nhân dân tự ban hành luật; dân chủ trực tiếp là nhân dân bầu ra Quốc hội.",
+      "A": "Dân chủ gián tiếp là nhân dân tự ban hành văn bản luật ở cơ sở; dân chủ trực tiếp là nhân dân bầu ra Quốc hội và Hội đồng nhân dân các cấp.",
       "B": "Dân chủ gián tiếp là nhân dân 'ủy quyền' cho tổ chức, đại biểu do mình bầu ra; dân chủ trực tiếp là nhân dân tự thực hiện quyền làm chủ bằng hành động trực tiếp.",
-      "C": "Dân chủ gián tiếp chỉ tồn tại ở cấp xã; dân chủ trực tiếp chỉ tồn tại ở cấp trung ương.",
-      "D": "Dân chủ gián tiếp loại trừ dân chủ trực tiếp nên hai hình thức không thể tồn tại song song."
+      "C": "Dân chủ gián tiếp chỉ áp dụng trong quản lý hành chính cấp xã, phường; dân chủ trực tiếp chỉ thực hiện thông qua các kỳ họp Quốc hội cấp trung ương.",
+      "D": "Dân chủ gián tiếp mang tính pháp lý bắt buộc còn dân chủ trực tiếp chỉ mang tính tham khảo, hai hình thức này loại trừ nhau trong thực tiễn."
     },
     "answer": "B",
     "explanation": "Dân chủ gián tiếp (đại diện) thực hiện qua việc nhân dân ủy quyền cho tổ chức/đại biểu mình bầu ra (như Quốc hội); dân chủ trực tiếp là nhân dân bằng hành động trực tiếp được thông tin, bàn bạc, quyết định dân chủ cơ sở và giám sát."
@@ -290,10 +290,10 @@
     "chapter": 4,
     "question": "Theo mục 1.2.1, vì sao mức độ dân chủ đạt được ở một số nước XHCN hiện nay vẫn còn những hạn chế nhất định so với tiềm năng bản chất của nó?",
     "options": {
-      "A": "Vì bản chất của nền dân chủ xã hội chủ nghĩa thấp hơn về chất so với nền dân chủ tư sản.",
-      "B": "Vì các nước xã hội chủ nghĩa đã có hàng trăm năm phát triển trong hòa bình và giàu có.",
+      "A": "Vì bản chất chính trị của nền dân chủ xã hội chủ nghĩa còn nhiều hạn chế hơn so với mô hình dân chủ nghị viện tư sản phương Tây.",
+      "B": "Vì các nước xã hội chủ nghĩa đã trải qua hàng thế kỷ tích lũy tư bản trong hòa bình nhưng lại thiếu kinh nghiệm tổ chức bộ máy nhà nước.",
       "C": "Vì DC XHCN mới ra đời thời gian ngắn, ở các nước xuất phát điểm KT-XH rất thấp và thường xuyên bị kẻ thù tấn công, gây chiến tranh.",
-      "D": "Vì giai cấp công nhân không có nhu cầu mở rộng quyền làm chủ của nhân dân lao động."
+      "D": "Vì giai cấp công nhân chủ trương tập trung phát triển công nghiệp nặng nên chưa đặt mục tiêu mở rộng quyền làm chủ của nhân dân lao động."
     },
     "answer": "C",
     "explanation": "Nền DC XHCN mới ra đời trong thời gian ngắn, ở các nước có xuất phát điểm KT-XH rất thấp, thường xuyên bị kẻ thù tấn công gây chiến tranh nên mức độ dân chủ đạt được hiện nay còn những hạn chế nhất định."
@@ -303,9 +303,9 @@
     "chapter": 4,
     "question": "Theo định nghĩa tổng hợp ở mục 1.2.1, dân chủ xã hội chủ nghĩa và pháp luật có mối quan hệ như thế nào?",
     "options": {
-      "A": "Đối lập loại trừ nhau hoàn toàn: có pháp luật thì không còn tự do dân chủ.",
-      "B": "Pháp luật chỉ áp dụng cho công dân thường, không áp dụng cho cơ quan nhà nước.",
-      "C": "Dân chủ đứng trên pháp luật nên công dân có thể thực hiện dân chủ bất chấp kỷ cương.",
+      "A": "Dân chủ và pháp luật tồn tại trong quan hệ đối lập loại trừ nhau: pháp luật càng nghiêm minh thì phạm vi tự do dân chủ càng thu hẹp.",
+      "B": "Pháp luật chỉ đóng vai trò công cụ quản lý đối với công dân bình thường, còn các cơ quan nhà nước thực hiện dân chủ không chịu sự ràng buộc.",
+      "C": "Dân chủ giữ vị trí tối thượng đứng trên pháp luật nên nhân dân có thể tự do thực thi quyền làm chủ mà không cần tuân thủ kỷ luật, kỷ cương.",
       "D": "Dân chủ và pháp luật nằm trong sự thống nhất biện chứng, được thực hiện bằng Nhà nước pháp quyền XHCN dưới sự lãnh đạo của Đảng."
     },
     "answer": "D",
@@ -317,9 +317,9 @@
     "question": "Về mặt văn hóa - xã hội, bản chất của nhà nước xã hội chủ nghĩa được xây dựng trên nền tảng tinh thần nào?",
     "options": {
       "A": "Lý luận của chủ nghĩa Mác - Lênin, những giá trị văn hóa tiên tiến của nhân loại và bản sắc riêng của dân tộc.",
-      "B": "Hệ tư tưởng thần quyền trung cổ kết hợp với các tập quán đẳng cấp phong kiến.",
-      "C": "Lối sống thực dụng cá nhân và sự phân hóa sâu sắc giữa các tầng lớp xã hội.",
-      "D": "Chỉ dựa vào kinh nghiệm hành chính cổ điển, tách rời khỏi lý luận Mác - Lênin."
+      "B": "Hệ tư tưởng dân tộc chủ nghĩa truyền thống tách rời chủ nghĩa Mác - Lênin và các giá trị văn hóa hiện đại của nhân loại.",
+      "C": "Chủ nghĩa tự do cá nhân phương Tây kết hợp với các tập quán đẳng cấp phong kiến nhằm duy trì trật tự xã hội ổn định.",
+      "D": "Kinh nghiệm quản lý hành chính cổ điển phương Đông kết hợp với cơ chế đa nguyên tư tưởng không có hệ tư tưởng chủ đạo."
     },
     "answer": "A",
     "explanation": "Về văn hóa - xã hội, nhà nước XHCN xây dựng trên nền tảng tinh thần là lý luận Mác - Lênin, những giá trị văn hóa tiên tiến của nhân loại đồng thời mang bản sắc riêng của dân tộc."
@@ -329,10 +329,10 @@
     "chapter": 4,
     "question": "Trong bản chất chính trị của nền dân chủ xã hội chủ nghĩa, quyền làm chủ các quan hệ chính trị của nhân dân lao động được thể hiện cụ thể qua những hoạt động nào?",
     "options": {
-      "A": "Chỉ đóng thuế đầy đủ cho nhà nước mà không tham gia đóng góp ý kiến chính sách.",
+      "A": "Thực hiện đầy đủ nghĩa vụ nộp thuế và chấp hành quy định hành chính, còn việc xây dựng pháp luật thuộc độc quyền của cơ quan chuyên môn.",
       "B": "Giới thiệu đại biểu vào chính quyền các cấp, góp ý xây dựng chính sách pháp luật, xây dựng bộ máy cán bộ và tham gia quản lý nhà nước.",
-      "C": "Tự ý bãi bỏ các văn bản pháp luật do Quốc hội ban hành mà không cần quy trình pháp lý.",
-      "D": "Chỉ tham gia biểu quyết tại các doanh nghiệp tư nhân, không tham gia xây dựng chính quyền."
+      "C": "Trực tiếp bãi bỏ bất kỳ đạo luật nào do Quốc hội ban hành tại cộng đồng dân cư mà không cần tuân theo trình tự, thủ tục lập pháp.",
+      "D": "Tham gia biểu quyết phương án phân chia lợi nhuận tại doanh nghiệp tư nhân nhưng không có quyền tham gia xây dựng bộ máy nhà nước."
     },
     "answer": "B",
     "explanation": "Trong nền DC XHCN, nhân dân có quyền giới thiệu đại biểu vào bộ máy chính quyền từ trung ương đến địa phương, đóng góp ý kiến xây dựng chính sách pháp luật, xây dựng bộ máy cán bộ và tham gia quản lý nhà nước."
@@ -343,7 +343,7 @@
     "question": "Đâu KHÔNG phải là nội dung của bản chất dân chủ xã hội chủ nghĩa ở Việt Nam được liệt kê trong mục 3.1.2?",
     "options": {
       "A": "Dân chủ là mục tiêu, là bản chất và là động lực để xây dựng chủ nghĩa xã hội.",
-      "B": "Dân chủ gắn với pháp luật, đi đôi với kỷ luật, kỷ cương.",
+      "B": "Dân chủ gắn liền với pháp luật, phải đi đôi với kỷ luật, kỷ cương nghiêm minh.",
       "C": "Dân chủ chỉ thực hiện trên lĩnh vực chính trị ở cấp trung ương, không thực hiện ở cơ sở.",
       "D": "Dân chủ phải được thực hiện trong thực tiễn ở tất cả các cấp, mọi lĩnh vực kinh tế, chính trị, văn hóa, xã hội."
     },
@@ -355,9 +355,9 @@
     "chapter": 4,
     "question": "Khi nói đến vai trò của Quốc hội trong giải pháp cải cách thể chế nhà nước (mục 3.3.2), ngoài quyền lập hiến và lập pháp, Quốc hội còn thực hiện quyền giám sát nào?",
     "options": {
-      "A": "Chỉ giám sát hoạt động của các doanh nghiệp tư nhân vừa và nhỏ.",
-      "B": "Không có quyền giám sát hoạt động của các cơ quan nhà nước cấp trung ương.",
-      "C": "Chỉ giám sát hoạt động của chính quyền cấp xã và cấp phường.",
+      "A": "Quyền giám sát trực tiếp đối với hoạt động kinh doanh của mọi doanh nghiệp tư nhân.",
+      "B": "Quyền giám sát hành chính nội bộ giới hạn trong phạm vi các bộ, ngành thuộc Chính phủ.",
+      "C": "Quyền giám sát gián tiếp chỉ áp dụng đối với chính quyền địa phương cấp xã và phường.",
       "D": "Quyền giám sát tối cao đối với toàn bộ hoạt động của Nhà nước."
     },
     "answer": "D",
@@ -369,9 +369,9 @@
     "question": "Chủ tịch Hồ Chí Minh khẳng định người dân phải làm chủ một cách toàn diện trên ba phạm vi nào?",
     "options": {
       "A": "Làm chủ nhà nước, làm chủ xã hội và làm chủ chính bản thân mình.",
-      "B": "Chỉ làm chủ trong phạm vi gia đình, dòng họ và làng xã cổ truyền.",
-      "C": "Làm chủ doanh nghiệp nước ngoài, làm chủ thị trường quốc tế và làm chủ tài chính.",
-      "D": "Chỉ làm chủ trong ngày đi bỏ phiếu bầu cử định kỳ 5 năm một lần."
+      "B": "Làm chủ gia đình, làm chủ dòng họ và làm chủ cộng đồng làng xã cổ truyền.",
+      "C": "Làm chủ doanh nghiệp nhà nước, làm chủ thị trường vốn và làm chủ thương mại.",
+      "D": "Làm chủ trong bầu cử Quốc hội, làm chủ trong quốc phòng và làm chủ đối ngoại."
     },
     "answer": "A",
     "explanation": "Theo quan điểm Hồ Chí Minh, dân phải thực sự là chủ thể xã hội và làm chủ toàn diện: làm chủ nhà nước, làm chủ xã hội và làm chủ chính bản thân mình."
@@ -381,10 +381,10 @@
     "chapter": 4,
     "question": "Cương lĩnh xây dựng đất nước của Đảng ta nêu rõ Nhà nước pháp quyền cần có cơ chế và biện pháp kiểm soát, ngăn ngừa và trừng trị những tệ nạn nào trong bộ máy?",
     "options": {
-      "A": "Chỉ xử lý các sai phạm trong lĩnh vực kinh doanh tư nhân ngoài nhà nước.",
+      "A": "Các hành vi cạnh tranh không lành mạnh và vi phạm hợp đồng kinh tế của doanh nghiệp tư nhân ngoài nhà nước.",
       "B": "Tệ quan liêu, tham nhũng, lộng quyền, vô trách nhiệm, xâm phạm quyền dân chủ của công dân.",
-      "C": "Các hoạt động giám sát và góp ý xây dựng chính sách của người dân.",
-      "D": "Các phong trào cải cách thủ tục hành chính và xã hội hóa dịch vụ công."
+      "C": "Các hoạt động giám sát, phản biện xã hội và đóng góp ý kiến xây dựng chính sách của các tầng lớp nhân dân.",
+      "D": "Các chủ trương cải cách thủ tục hành chính, phân cấp quản lý và đẩy mạnh xã hội hóa dịch vụ công ở cơ sở."
     },
     "answer": "B",
     "explanation": "Cương lĩnh nêu rõ: Nhà nước pháp quyền có cơ chế và biện pháp kiểm soát, ngăn ngừa và trừng trị tệ quan liêu, tham nhũng, lộng quyền, vô trách nhiệm, xâm phạm quyền dân chủ của công dân."

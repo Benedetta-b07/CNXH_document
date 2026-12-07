@@ -43,9 +43,9 @@
     "chapter": 5,
     "question": "Theo mục 3.1, cả nước Việt Nam bước vào thời kỳ quá độ lên chủ nghĩa xã hội sau sự kiện lịch sử trọng đại nào?",
     "options": {
-      "A": "Sau sự ra đời của giai cấp công nhân Việt Nam đầu thế kỷ XX.",
-      "B": "Sau Hội nghị đại biểu các Đảng Cộng sản tại Matxcơva năm 1957.",
-      "C": "Sau khi Việt Nam gia nhập liên minh khu vực ASEAN.",
+      "A": "Sau thắng lợi của Cách mạng Tháng Tám năm 1945, thành lập nước Việt Nam Dân chủ Cộng hòa và tiến hành tổng tuyển cử toàn quốc.",
+      "B": "Sau thắng lợi của chiến dịch Điện Biên Phủ năm 1954, ký kết Hiệp định Giơnevơ và hoàn toàn giải phóng miền Bắc bước vào xây dựng CNXH.",
+      "C": "Sau khi Đại hội đại biểu toàn quốc lần thứ VI năm 1986 đề ra đường lối đổi mới toàn diện và mở cửa hội nhập kinh tế quốc tế.",
       "D": "Sau thắng lợi của cuộc cách mạng dân tộc dân chủ nhân dân, đánh đuổi thực dân đế quốc và thống nhất đất nước."
     },
     "answer": "D",
@@ -59,7 +59,7 @@
       "A": "Đại hội VI (năm 1986).",
       "B": "Đại hội IV (năm 1976).",
       "C": "Đại hội VII (năm 1991).",
-      "D": "Đại hội XII (năm 2016)."
+      "D": "Đại hội VIII (năm 1996)."
     },
     "answer": "A",
     "explanation": "Mục 3.1 ghi rõ: Từ Đại hội VI (1986), dưới sự lãnh đạo của Đảng, Việt Nam chuyển mạnh sang cơ chế thị trường phát triển kinh tế nhiều thành phần định hướng XHCN, thay thế cơ cấu xã hội đơn giản trước đổi mới."
@@ -82,10 +82,10 @@
     "chapter": 5,
     "question": "Theo phương hướng thứ năm (mục 3.2.2), tổ chức đại diện nào của giới khoa học - công nghệ được nêu đích danh cần phối hợp chặt chẽ với Mặt trận Tổ quốc Việt Nam?",
     "options": {
-      "A": "Viện Hàn lâm Nghệ thuật Quốc tế.",
-      "B": "Hội đồng Thương mại Thế giới.",
+      "A": "Viện Hàn lâm Khoa học và Công nghệ Việt Nam.",
+      "B": "Liên hiệp các Hội Văn học Nghệ thuật Việt Nam.",
       "C": "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam.",
-      "D": "Hiệp hội Nông sản Xuất khẩu châu Á."
+      "D": "Hội đồng Lý luận và Khoa học kỹ thuật quốc gia."
     },
     "answer": "C",
     "explanation": "Phương hướng thứ năm nêu rõ Mặt trận Tổ quốc thường xuyên phối hợp chặt chẽ với Công đoàn, Hội Nông dân, Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam, đội ngũ doanh nhân..."
@@ -109,9 +109,9 @@
     "question": "Trong chính sách đối với thế hệ trẻ ở phương hướng thứ hai (mục 3.2.2), thanh niên cần được giáo dục ý thức tôn trọng và nghiêm chỉnh chấp hành những văn bản pháp lý nền tảng nào?",
     "options": {
       "A": "Hiến pháp và pháp luật.",
-      "B": "Hương ước cổ truyền và lệ làng.",
-      "C": "Điều lệ riêng của các hiệp hội thương mại tư nhân.",
-      "D": "Quy ước tự phát của từng nhóm nghề nghiệp."
+      "B": "Hương ước và quy ước dân cư.",
+      "C": "Điều lệ các hiệp hội nghề nghiệp.",
+      "D": "Nội quy lao động và quy chế cơ sở."
     },
     "answer": "A",
     "explanation": "Chính sách đối với thế hệ trẻ nhấn mạnh giáo dục chính trị tư tưởng, bồi dưỡng lý tưởng cách mạng, đạo đức, lối sống lành mạnh, ý thức tôn trọng và nghiêm chỉnh chấp hành Hiến pháp và pháp luật."
@@ -121,10 +121,10 @@
     "chapter": 5,
     "question": "Trong chính sách xã hội tổng thể đối với giai cấp công nhân (mục 3.2.2), các chế độ bảo hiểm nào được nêu đích danh cần sửa đổi, bổ sung chính sách pháp luật để bảo vệ quyền lợi công nhân?",
     "options": {
-      "A": "Bảo hiểm nhân thọ tư nhân và bảo hiểm tài sản doanh nghiệp.",
+      "A": "Bảo hiểm nhân thọ tư nhân và bảo hiểm tài sản.",
       "B": "Bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp.",
-      "C": "Bảo hiểm hàng hải quốc tế và bảo hiểm nông sản xuất khẩu.",
-      "D": "Bảo hiểm tín dụng thương mại và bảo hiểm đầu tư cổ phiếu."
+      "C": "Bảo hiểm thương mại và bảo hiểm hàng xuất khẩu.",
+      "D": "Bảo hiểm tín dụng và bảo hiểm rủi ro đầu tư."
     },
     "answer": "B",
     "explanation": "Phương hướng thứ hai (đối với GCCN) nêu rõ: sửa đổi bổ sung các chính sách, pháp luật về tiền lương, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp... để bảo vệ quyền lợi công nhân."
