@@ -1,0 +1,418 @@
+[
+  {
+    "id": "c6_sv_01",
+    "chapter": 6,
+    "question": "Sắp xếp đúng trình tự phát triển của các hình thức cộng đồng người trong lịch sử:",
+    "options": {
+      "A": "Thị tộc, bộ lạc, bộ tộc, dân tộc",
+      "B": "Thị tộc, bộ tộc, bộ lạc, dân tộc",
+      "C": "Bộ lạc, bộ tộc, thị tộc, dân tộc",
+      "D": "Bộ lạc, thị tộc, bộ tộc, dân tộc"
+    },
+    "answer": "A",
+    "explanation": "Theo chủ nghĩa Mác - Lênin, lịch sử phát triển các hình thức cộng đồng người trải qua trình tự từ thấp đến cao: thị tộc → bộ lạc → bộ tộc → dân tộc."
+  },
+  {
+    "id": "c6_sv_02",
+    "chapter": 6,
+    "question": "Cơ sở tạo nên sự khác nhau trong quá trình hình thành dân tộc ở phương Tây và phương Đông dựa trên:",
+    "options": {
+      "A": "Sự khác nhau về quy mô dân cư và diện tích lãnh thổ cư trú",
+      "B": "Sự khác nhau về yếu tố kinh tế, xã hội và ý thức tộc người",
+      "C": "Sự khác nhau về vị trí địa lý, khí hậu và điều kiện tự nhiên",
+      "D": "Sự khác nhau về mật độ dân cư và mức độ giao lưu ngôn ngữ"
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng CNXHKH, dân tộc phương Tây gắn liền với phương thức sản xuất tư bản chủ nghĩa, còn phương Đông hình thành trên nền tảng văn hóa, tâm lý dân tộc chín muồi cùng điều kiện kinh tế - xã hội đặc thù."
+  },
+  {
+    "id": "c6_sv_03",
+    "chapter": 6,
+    "question": "Yếu tố đóng vai trò quyết định đến việc hình thành dân tộc ở phương Tây là:",
+    "options": {
+      "A": "Sự xuất hiện của phương thức sản xuất cộng sản nguyên thủy",
+      "B": "Sự xuất hiện của phương thức sản xuất chiếm hữu nô lệ",
+      "C": "Sự xuất hiện của phương thức sản xuất tư bản chủ nghĩa",
+      "D": "Sự xuất hiện của phương thức sản xuất phong kiến"
+    },
+    "answer": "C",
+    "explanation": "Theo Bài giảng CNXHKH (mục 6.1.1), ở phương Tây, dân tộc xuất hiện gắn liền với sự hình thành và phát triển của phương thức sản xuất tư bản chủ nghĩa."
+  },
+  {
+    "id": "c6_sv_04",
+    "chapter": 6,
+    "question": "Dân tộc ra đời ở phương Tây gắn liền với phương thức sản xuất tư bản chủ nghĩa thuộc loại hình:",
+    "options": {
+      "A": "Dân tộc tiền phong kiến",
+      "B": "Dân tộc tiền tư bản",
+      "C": "Dân tộc xã hội chủ nghĩa",
+      "D": "Dân tộc tư sản"
+    },
+    "answer": "D",
+    "explanation": "Vì ra đời cùng với sự hình thành phương thức sản xuất tư bản chủ nghĩa và giai cấp tư sản giữ vai trò lãnh đạo, các dân tộc phương Tây thuộc loại hình dân tộc tư sản."
+  },
+  {
+    "id": "c6_sv_05",
+    "chapter": 6,
+    "question": "Trong nghiên cứu lịch sử hình thành dân tộc, loại hình dân tộc tiền tư bản dùng để chỉ:",
+    "options": {
+      "A": "Dân tộc ra đời ở châu Á",
+      "B": "Dân tộc ra đời ở châu Âu",
+      "C": "Dân tộc ra đời ở tất cả các châu lục",
+      "D": "Dân tộc ra đời ở châu Mỹ"
+    },
+    "answer": "A",
+    "explanation": "Dân tộc tiền tư bản chỉ các dân tộc hình thành từ sớm trước khi chủ nghĩa tư bản xuất hiện, tiêu biểu là các dân tộc ở phương Đông (châu Á) như Việt Nam, Trung Quốc, Ấn Độ."
+  },
+  {
+    "id": "c6_sv_06",
+    "chapter": 6,
+    "question": "Khái niệm dùng để chỉ một cộng đồng người ổn định làm thành nhân dân một nước, có lãnh thổ riêng, nền kinh tế thống nhất, có ngôn ngữ chung và có ý thức về sự thống nhất của mình được hiểu là:",
+    "options": {
+      "A": "Dân tộc - tộc người",
+      "B": "Quốc gia - dân tộc",
+      "C": "Dân tộc đa số",
+      "D": "Dân tộc thiểu số"
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng CNXHKH (mục 6.1.1), dân tộc hiểu theo nghĩa rộng (nation) là quốc gia - dân tộc, cộng đồng chính trị - xã hội ổn định hợp thành nhân dân một nước."
+  },
+  {
+    "id": "c6_sv_07",
+    "chapter": 6,
+    "question": "Khái niệm dùng để chỉ một cộng đồng người được hình thành lâu dài trong lịch sử, có mối liên hệ chặt chẽ và bền vững, có chung ý thức tự giác tộc người, ngôn ngữ và văn hóa được hiểu là:",
+    "options": {
+      "A": "Dân tộc thiểu số",
+      "B": "Dân tộc đa số",
+      "C": "Dân tộc - tộc người",
+      "D": "Dân tộc vùng cao"
+    },
+    "answer": "C",
+    "explanation": "Theo Giáo trình và Bài giảng CNXHKH, dân tộc hiểu theo nghĩa hẹp (ethnies) là dân tộc - tộc người, được xác định bởi ba đặc trưng cơ bản: ngôn ngữ, văn hóa và ý thức tự giác tộc người."
+  },
+  {
+    "id": "c6_sv_08",
+    "chapter": 6,
+    "question": "Không gian sinh tồn và vị trí địa lý mà mỗi dân tộc được quyền sở hữu là dấu hiệu xác định đặc trưng nào của dân tộc?",
+    "options": {
+      "A": "Ngôn ngữ",
+      "B": "Văn hóa",
+      "C": "Dân cư",
+      "D": "Lãnh thổ"
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.2), lãnh thổ chung ổn định không bị chia cắt là địa bàn sinh tồn và phát triển của cộng đồng quốc gia - dân tộc."
+  },
+  {
+    "id": "c6_sv_09",
+    "chapter": 6,
+    "question": "Tổ chức có vai trò quản lý dân tộc - quốc gia là:",
+    "options": {
+      "A": "Nhà nước",
+      "B": "Đảng chính trị",
+      "C": "Công đoàn",
+      "D": "Mặt trận Tổ quốc"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.2), một trong năm đặc trưng cơ bản của quốc gia - dân tộc là có sự quản lý của một nhà nước (nhà nước - dân tộc độc lập)."
+  },
+  {
+    "id": "c6_sv_10",
+    "chapter": 6,
+    "question": "Thiết chế chính trị đại diện cho dân tộc trong quan hệ giữa các dân tộc - quốc gia là:",
+    "options": {
+      "A": "Đảng chính trị",
+      "B": "Nhà nước",
+      "C": "Công đoàn",
+      "D": "Các hiệp hội"
+    },
+    "answer": "B",
+    "explanation": "Nhà nước là thiết chế chính trị có chủ quyền, thực hiện chức năng quản lý xã hội và đại diện chính thức cho quốc gia - dân tộc trong quan hệ quốc tế."
+  },
+  {
+    "id": "c6_sv_11",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của V.I. Lênin: \"Trong quá trình phát triển của (...) có hai xu hướng (...) trong vấn đề (...)\".",
+    "options": {
+      "A": "chủ nghĩa tư bản / lịch sử / dân tộc",
+      "B": "lịch sử / tất yếu / dân tộc",
+      "C": "chủ nghĩa tư bản / khách quan / dân tộc",
+      "D": "dân tộc / khách quan / phát triển"
+    },
+    "answer": "C",
+    "explanation": "Nghiên cứu vấn đề dân tộc trong thời đại tư bản chủ nghĩa, V.I. Lênin khái quát hai xu hướng khách quan: tách ra lập dân tộc độc lập và liên hiệp các dân tộc lại với nhau."
+  },
+  {
+    "id": "c6_sv_12",
+    "chapter": 6,
+    "question": "Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin được khái quát và xây dựng trực tiếp bởi:",
+    "options": {
+      "A": "J. Xtalin",
+      "B": "C. Mác",
+      "C": "Ph. Ăngghen",
+      "D": "V.I. Lênin"
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.1.3), V.I. Lênin đã khái quát Cương lĩnh dân tộc gồm ba nội dung: các dân tộc hoàn toàn bình đẳng, được quyền tự quyết và liên hiệp công nhân tất cả các dân tộc."
+  },
+  {
+    "id": "c6_sv_13",
+    "chapter": 6,
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, mối quan hệ về thời điểm xuất hiện giữa giai cấp và dân tộc là:",
+    "options": {
+      "A": "Giai cấp xuất hiện trước dân tộc",
+      "B": "Dân tộc xuất hiện trước giai cấp",
+      "C": "Dân tộc và giai cấp xuất hiện cùng nhau",
+      "D": "Không xác định được yếu tố nào xuất hiện trước"
+    },
+    "answer": "A",
+    "explanation": "Trong lịch sử, giai cấp ra đời khi chế độ công xã nguyên thủy tan rã (bước sang chiếm hữu nô lệ), còn dân tộc hình thành muộn hơn nhiều trong lịch sử phát triển cộng đồng người."
+  },
+  {
+    "id": "c6_sv_14",
+    "chapter": 6,
+    "question": "Câu nói của C. Mác: \"Một dân tộc mà đã nô dịch một dân tộc khác, thì đó chính là tai họa của dân tộc ấy\" phản ánh mối quan hệ nào?",
+    "options": {
+      "A": "Dân tộc với quốc tế",
+      "B": "Dân tộc với giai cấp",
+      "C": "Dân tộc với sắc tộc",
+      "D": "Dân tộc với chủng tộc"
+    },
+    "answer": "B",
+    "explanation": "Luận điểm của C. Mác phản ánh mối quan hệ giữa dân tộc với giai cấp: khi giai cấp thống trị đi nô dịch dân tộc khác, nó đồng thời củng cố ách áp bức đối với chính giai cấp công nhân và nhân dân lao động trong nước."
+  },
+  {
+    "id": "c6_sv_15",
+    "chapter": 6,
+    "question": "Xét theo lịch sử hình thành dân tộc, dân tộc Việt Nam thuộc loại hình:",
+    "options": {
+      "A": "Dân tộc tư bản",
+      "B": "Dân tộc chiếm hữu nô lệ",
+      "C": "Dân tộc tiền tư bản",
+      "D": "Dân tộc nguyên thủy"
+    },
+    "answer": "C",
+    "explanation": "Dân tộc Việt Nam hình thành từ rất sớm gắn với yêu cầu trị thủy và đấu tranh chống ngoại xâm trước khi có chủ nghĩa tư bản, do đó thuộc loại hình dân tộc tiền tư bản (phương Đông)."
+  },
+  {
+    "id": "c6_sv_16",
+    "chapter": 6,
+    "question": "Theo quan điểm của Hồ Chí Minh, con đường để giải phóng dân tộc Việt Nam khỏi tình trạng nước thuộc địa nửa phong kiến là:",
+    "options": {
+      "A": "Cách mạng văn hóa",
+      "B": "Cách mạng tư sản",
+      "C": "Cách mạng ruộng đất",
+      "D": "Cách mạng vô sản"
+    },
+    "answer": "D",
+    "explanation": "Từ thực tiễn lịch sử và tiếp thu chủ nghĩa Mác - Lênin, Hồ Chí Minh khẳng định muốn cứu nước và giải phóng dân tộc không có con đường nào khác ngoài con đường cách mạng vô sản."
+  },
+  {
+    "id": "c6_sv_17",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của Hồ Chí Minh: \"(...) cho đồng bào tôi, (...) cho Tổ quốc tôi, đấy là tất cả những điều tôi muốn, đấy là tất cả những điều tôi hiểu\".",
+    "options": {
+      "A": "Tự do / độc lập",
+      "B": "Sung sướng / hạnh phúc",
+      "C": "Giải phóng / giàu mạnh",
+      "D": "Hạnh phúc / độc lập"
+    },
+    "answer": "A",
+    "explanation": "Luận điểm nổi tiếng của Chủ tịch Hồ Chí Minh khẳng định khát vọng thiêng liêng: \"Tự do cho đồng bào tôi, độc lập cho Tổ quốc tôi, đấy là tất cả những điều tôi muốn, đấy là tất cả những điều tôi hiểu\"."
+  },
+  {
+    "id": "c6_sv_18",
+    "chapter": 6,
+    "question": "Theo quan điểm của Hồ Chí Minh, giữa độc lập dân tộc và chủ nghĩa xã hội thống nhất với nhau ở mục tiêu:",
+    "options": {
+      "A": "Phát triển nhanh nền kinh tế xã hội chủ nghĩa",
+      "B": "Giải phóng con người khỏi áp bức, bất công",
+      "C": "Mở rộng giao lưu kinh tế, văn hóa, xã hội quốc tế",
+      "D": "Nâng cao vị thế và trình độ dân trí của dân tộc"
+    },
+    "answer": "B",
+    "explanation": "Theo Hồ Chí Minh, độc lập dân tộc gắn liền với chủ nghĩa xã hội đều hướng tới mục tiêu cao nhất là giải phóng con người khỏi áp bức, bóc lột, bất công, đem lại ấm no, tự do, hạnh phúc cho nhân dân."
+  },
+  {
+    "id": "c6_sv_19",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm trong Văn kiện Đại hội đại biểu toàn quốc lần thứ XI của Đảng: \"Độc lập dân tộc là điều kiện (...) để thực hiện chủ nghĩa xã hội và chủ nghĩa xã hội là (...) bảo đảm vững chắc cho độc lập dân tộc\".",
+    "options": {
+      "A": "quyết định / cơ sở",
+      "B": "then chốt / điều kiện",
+      "C": "tiên quyết / cơ sở",
+      "D": "căn bản / nền tảng"
+    },
+    "answer": "C",
+    "explanation": "Văn kiện Đại hội XI khẳng định mối quan hệ biện chứng giữa độc lập dân tộc và CNXH: độc lập dân tộc là điều kiện tiên quyết để thực hiện CNXH và CNXH là cơ sở bảo đảm vững chắc cho độc lập dân tộc."
+  },
+  {
+    "id": "c6_sv_20",
+    "chapter": 6,
+    "question": "Tại Hội nghị lần thứ bảy (khóa IX) năm 2003, Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam đã ban hành Nghị quyết số 24-NQ/TW về:",
+    "options": {
+      "A": "Công tác tôn giáo",
+      "B": "Công tác dân vận",
+      "C": "Công tác tư tưởng, chính trị",
+      "D": "Công tác dân tộc"
+    },
+    "answer": "D",
+    "explanation": "Tại Hội nghị Trung ương 7 khóa IX (tháng 3/2003), Đảng ban hành Nghị quyết số 24-NQ/TW về công tác dân tộc (cùng đợt với Nghị quyết số 25-NQ/TW về công tác tôn giáo)."
+  },
+  {
+    "id": "c6_sv_21",
+    "chapter": 6,
+    "question": "Giữ gìn và phát huy giá trị văn hóa truyền thống của các tộc người, phát triển ngôn ngữ, xây dựng đời sống văn hóa ở cơ sở và nâng cao trình độ văn hóa cho nhân dân các dân tộc là nội dung nào trong chính sách dân tộc của Nhà nước Việt Nam?",
+    "options": {
+      "A": "Về văn hóa",
+      "B": "Về chính trị",
+      "C": "Về kinh tế",
+      "D": "Về an ninh - quốc phòng"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.3.2), các nhiệm vụ giữ gìn bản sắc truyền thống, phát triển ngôn ngữ và nâng cao đời sống văn hóa cơ sở thuộc nội dung về văn hóa trong chính sách dân tộc."
+  },
+  {
+    "id": "c6_sv_22",
+    "chapter": 6,
+    "question": "Tôn giáo với tư cách là một chỉnh thể hoàn chỉnh (gồm giáo lý, giáo luật, lễ nghi, bộ máy nhân sự, hệ thống tín đồ và cơ sở thờ tự) xuất hiện từ khi:",
+    "options": {
+      "A": "Xuất hiện loài người nguyên thủy",
+      "B": "Xuất hiện chế độ chiếm hữu nô lệ",
+      "C": "Xuất hiện chế độ phong kiến",
+      "D": "Xuất hiện chế độ tư bản chủ nghĩa"
+    },
+    "answer": "B",
+    "explanation": "Khi xã hội bước vào chế độ chiếm hữu nô lệ với sự phân chia giai cấp và chữ viết ra đời, tôn giáo mới định hình đầy đủ như một chỉnh thể có giáo lý, giáo luật, cơ sở thờ tự và bộ máy tổ chức."
+  },
+  {
+    "id": "c6_sv_23",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của C. Mác: \"Tôn giáo là (...) của con người chưa tìm được bản thân mình hoặc đã lại để mất bản thân mình một lần nữa\".",
+    "options": {
+      "A": "sự tư duy và sự tưởng tượng",
+      "B": "sự suy ngẫm và sự tin tưởng",
+      "C": "sự tự ý thức và sự tự cảm giác",
+      "D": "sự tự cảm nhận và sự kỳ vọng"
+    },
+    "answer": "C",
+    "explanation": "Trong tác phẩm Góp phần phê phán triết học pháp quyền của Hêghen (Lời nói đầu), C. Mác chỉ rõ: \"Tôn giáo là sự tự ý thức và sự tự cảm giác của con người chưa tìm được bản thân mình hoặc đã lại để mất bản thân mình một lần nữa\"."
+  },
+  {
+    "id": "c6_sv_24",
+    "chapter": 6,
+    "question": "So với khái niệm \"tín ngưỡng\", khái niệm \"tôn giáo\" có nội hàm:",
+    "options": {
+      "A": "Rộng hơn",
+      "B": "Trùng khít nhau",
+      "C": "Hoàn toàn khác nhau",
+      "D": "Hẹp hơn"
+    },
+    "answer": "D",
+    "explanation": "Tôn giáo và tín ngưỡng có giao thoa nhưng tôn giáo đòi hỏi đầy đủ các tiêu chí chặt chẽ (giáo thuyết, cơ sở thờ tự, tổ chức nhân sự, tín đồ...), nên xét về phạm vi bao quát, khái niệm tôn giáo hẹp hơn tín ngưỡng."
+  },
+  {
+    "id": "c6_sv_25",
+    "chapter": 6,
+    "question": "Việc người dân được tự do lựa chọn theo đạo, đổi đạo hay không theo đạo là biểu hiện của nguyên tắc nào khi giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": {
+      "A": "Tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của nhân dân",
+      "B": "Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo gắn với cải tạo xã hội cũ, xây dựng xã hội mới",
+      "C": "Phân biệt hai mặt chính trị và tư tưởng của tôn giáo trong quá trình giải quyết vấn đề tôn giáo",
+      "D": "Quán triệt quan điểm lịch sử cụ thể trong giải quyết các vấn đề tín ngưỡng và tôn giáo"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.1.2), nguyên tắc tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng khẳng định việc theo đạo, đổi đạo hay không theo đạo là quyền tự do lựa chọn của mỗi công dân."
+  },
+  {
+    "id": "c6_sv_26",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của V.I. Lênin: \"(...) trong cuộc đấu tranh của giai cấp bị bóc lột chống bọn bóc lột tất nhiên đẻ ra lòng tin vào cuộc đời đẹp hơn ở thế giới bên kia, cũng giống y như sự bất lực của con người dã man trong cuộc đấu tranh chống thiên nhiên đẻ ra lòng tin vào thần thánh, ma quỷ và những phép màu\".",
+    "options": {
+      "A": "Sự thất bại",
+      "B": "Sự bất lực",
+      "C": "Sự kiêu ngạo",
+      "D": "Sự thắng lợi"
+    },
+    "answer": "B",
+    "explanation": "Trong tác phẩm Chủ nghĩa xã hội và tôn giáo, V.I. Lênin chỉ rõ nguồn gốc xã hội của tôn giáo bắt nguồn từ sự bất lực của giai cấp bị bóc lột trước thế lực áp bức."
+  },
+  {
+    "id": "c6_sv_27",
+    "chapter": 6,
+    "question": "Khi còn những hiện tượng tự nhiên và xã hội mà khoa học chưa giải thích được thì con người thường lý giải chúng qua lăng kính duy tâm trong:",
+    "options": {
+      "A": "Văn học",
+      "B": "Triết học",
+      "C": "Tôn giáo",
+      "D": "Pháp luật"
+    },
+    "answer": "C",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.1.1 - Nguồn gốc nhận thức), khi khoảng cách giữa \"biết\" và \"chưa biết\" còn tồn tại, những điều khoa học chưa lý giải được thường được giải thích thông qua lăng kính các tôn giáo."
+  },
+  {
+    "id": "c6_sv_28",
+    "chapter": 6,
+    "question": "Nhận định \"Sự sợ hãi sinh ra thần linh\" đề cập trực tiếp đến nguồn gốc nào của tôn giáo?",
+    "options": {
+      "A": "Nhận thức",
+      "B": "Tự nhiên, kinh tế - xã hội",
+      "C": "Văn hóa",
+      "D": "Tâm lý"
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.1.1 - Nguồn gốc tâm lý), sự sợ hãi trước các hiện tượng tự nhiên, xã hội, ốm đau, may rủi là yếu tố tâm lý khiến con người tìm đến và sáng tạo ra thần linh, tôn giáo."
+  },
+  {
+    "id": "c6_sv_29",
+    "chapter": 6,
+    "question": "Tôn giáo ra đời, tồn tại, phát triển trong những giai đoạn lịch sử nhất định và biến đổi khi các điều kiện kinh tế - xã hội thay đổi phản ánh tính chất nào của tôn giáo?",
+    "options": {
+      "A": "Tính lịch sử của tôn giáo",
+      "B": "Tính quần chúng của tôn giáo",
+      "C": "Tính chính trị của tôn giáo",
+      "D": "Tính bảo thủ của tôn giáo"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.1.1), tính lịch sử của tôn giáo thể hiện ở việc tôn giáo có quá trình hình thành, tồn tại, phát triển và biến đổi theo sự thay đổi của điều kiện kinh tế - xã hội, lịch sử."
+  },
+  {
+    "id": "c6_sv_30",
+    "chapter": 6,
+    "question": "Câu nói \"Không được tuyên bố chiến tranh với tôn giáo\" là quan điểm của ai?",
+    "options": {
+      "A": "Ph. Ăngghen",
+      "B": "V.I. Lênin",
+      "C": "C. Mác",
+      "D": "J. Xtalin"
+    },
+    "answer": "B",
+    "explanation": "V.I. Lênin khẳng định không được tuyên bố chiến tranh hay dùng mệnh lệnh hành chính cấm đoán tôn giáo, mà phải giải quyết vấn đề tôn giáo một cách khoa học, thận trọng gắn với cải tạo xã hội."
+  },
+  {
+    "id": "c6_sv_31",
+    "chapter": 6,
+    "question": "Theo Chủ tịch Hồ Chí Minh, lý tưởng cộng sản và các học thuyết tôn giáo chân chính có điểm chung cơ bản nào?",
+    "options": {
+      "A": "Cùng xây dựng chế độ công hữu tư liệu sản xuất và kinh tế kế hoạch",
+      "B": "Cùng phát động cuộc đấu tranh giai cấp để giành chính quyền nhà nước",
+      "C": "Cùng hướng tới xóa bỏ áp bức, bất công, xây dựng cuộc sống hòa bình",
+      "D": "Cùng đặt mục tiêu tối thượng là phát triển sản xuất vật chất hiện đại"
+    },
+    "answer": "C",
+    "explanation": "Chủ tịch Hồ Chí Minh chỉ rõ lý tưởng cộng sản và giá trị nhân văn của các tôn giáo chân chính gặp nhau ở khát vọng xóa bỏ áp bức, bất công, xây dựng cuộc sống hòa bình, hữu nghị và hạnh phúc cho con người."
+  },
+  {
+    "id": "c6_sv_32",
+    "chapter": 6,
+    "question": "Xác định luận điểm đúng về đặc điểm tôn giáo ở Việt Nam:",
+    "options": {
+      "A": "Việt Nam là một quốc gia chỉ có một tôn giáo duy nhất",
+      "B": "Tôn giáo ở Việt Nam hoàn toàn là các tôn giáo nội sinh",
+      "C": "Tôn giáo ở Việt Nam hoàn toàn là các tôn giáo ngoại sinh",
+      "D": "Việt Nam là một quốc gia có nhiều tôn giáo cùng tồn tại"
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.2.1), Việt Nam là một quốc gia có nhiều tôn giáo, bao gồm cả các tôn giáo du nhập từ bên ngoài (Phật giáo, Công giáo...) và các tôn giáo nội sinh (Cao Đài, Hòa Hảo...)."
+  }
+]

@@ -1,0 +1,223 @@
+[
+  {
+    "id": "c3_sv_01",
+    "chapter": 3,
+    "question": "Cách hiểu nào sau đây KHÔNG đúng về chủ nghĩa xã hội?",
+    "options": {
+      "A": "Là khoa học nghiên cứu những quy luật vận động chung nhất của tự nhiên, xã hội và tư duy.",
+      "B": "Là phong trào thực tiễn, phong trào đấu tranh của nhân dân lao động chống giai cấp thống trị và bất công.",
+      "C": "Là một chế độ xã hội tốt đẹp trong hiện thực, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa.",
+      "D": "Là một khoa học — Chủ nghĩa xã hội khoa học, nghiên cứu về sứ mệnh lịch sử thế giới của giai cấp công nhân."
+    },
+    "answer": "A",
+    "explanation": "Theo giáo trình Chương 3 (mục 1), chủ nghĩa xã hội được hiểu theo 4 nghĩa (phong trào thực tiễn, trào lưu tư tưởng, khoa học về sứ mệnh lịch sử của giai cấp công nhân và chế độ xã hội); còn khoa học nghiên cứu quy luật chung nhất của tự nhiên, xã hội và tư duy là Triết học Mác - Lênin."
+  },
+  {
+    "id": "c3_sv_02",
+    "chapter": 3,
+    "question": "Trong quá trình lãnh đạo xây dựng chủ nghĩa xã hội hiện thực, nhà kinh điển nào đã đặt vấn đề phải học tập kinh nghiệm tổ chức, quản lý kinh tế của chủ nghĩa tư bản để cải tạo nền kinh tế tiểu nông lạc hậu trong thời kỳ quá độ?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "Ph. Ăngghen.",
+      "C": "V.I. Lênin.",
+      "D": "J. Xtalin."
+    },
+    "answer": "C",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.1.3), từ thực tiễn xây dựng CNXH ở nước Nga tiểu nông, V.I. Lênin khẳng định cần 'bắc những chiếc cầu nhỏ vững chắc' xuyên qua CNTB nhà nước và 'dùng cả hai tay mà lấy những cái tốt của nước ngoài'."
+  },
+  {
+    "id": "c3_sv_03",
+    "chapter": 3,
+    "question": "Xét về mặt thực tiễn lịch sử, thời kỳ quá độ lên chủ nghĩa xã hội ở các quốc gia khác nhau có đặc điểm như thế nào?",
+    "options": {
+      "A": "Hoàn toàn giống nhau về thời gian thực hiện, dù khác nhau về điều kiện kinh tế và bối cảnh chính trị.",
+      "B": "Hoàn toàn giống nhau về hình thức tổ chức thực hiện, không phụ thuộc vào trình độ lực lượng sản xuất.",
+      "C": "Hoàn toàn giống nhau về xuất phát điểm lịch sử và lộ trình cải biến các lĩnh vực của đời sống xã hội.",
+      "D": "Không hoàn toàn giống nhau cả về thời gian, hình thức tiến hành lẫn điểm xuất phát."
+    },
+    "answer": "D",
+    "explanation": "Theo giáo trình Chương 3 (mục 2.1), mỗi quốc gia có điều kiện lịch sử và trình độ phát triển khác nhau (quá độ trực tiếp hoặc gián tiếp), nên thời kỳ quá độ lên CNXH không hoàn toàn giống nhau về thời gian, hình thức và xuất phát điểm."
+  },
+  {
+    "id": "c3_sv_04",
+    "chapter": 3,
+    "question": "Sự khác nhau về chất giữa xã hội xã hội chủ nghĩa với các hình thái kinh tế - xã hội ra đời trước đó thể hiện rõ nhất ở điểm nào?",
+    "options": {
+      "A": "Tập trung phát triển kinh tế hàng hóa quy mô lớn và mở rộng giao thương quốc tế trong mọi lĩnh vực sản xuất.",
+      "B": "Giải phóng giai cấp, dân tộc, xã hội và con người, tạo điều kiện để mỗi người phát triển toàn diện.",
+      "C": "Tập trung xây dựng hệ thống thiết chế văn hóa, giáo dục nhằm nâng cao trình độ dân trí của toàn xã hội.",
+      "D": "Tập trung củng cố bộ máy quyền lực nhà nước nhằm giữ vững ổn định chính trị và trật tự an toàn xã hội."
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.1.3), sự khác biệt về chất của hình thái kinh tế - xã hội cộng sản chủ nghĩa so với các hình thái trước đó thể hiện ở bản chất nhân văn: giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người và tạo điều kiện con người phát triển toàn diện."
+  },
+  {
+    "id": "c3_sv_05",
+    "chapter": 3,
+    "question": "Điền cụm từ thích hợp vào dấu (...) để hoàn thiện luận điểm của C. Mác và Ph. Ăngghen: \"Đối với chúng ta, chủ nghĩa cộng sản không phải là một (...) cần sáng tạo ra, không phải là một (...) mà hiện thực phải khuôn theo. Chúng ta gọi chủ nghĩa cộng sản là một phong trào (...), nó xóa bỏ trạng thái hiện nay\".",
+    "options": {
+      "A": "trạng thái / lý tưởng / hiện thực.",
+      "B": "trạng thái / hiện thực / lý tưởng.",
+      "C": "lý tưởng / trạng thái / hiện thực.",
+      "D": "hiện thực / trạng thái / lý tưởng."
+    },
+    "answer": "A",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.2.1), C. Mác và Ph. Ăngghen khẳng định chủ nghĩa cộng sản không phải là một 'trạng thái' cần sáng tạo ra hay một 'lý tưởng' mà hiện thực phải tuân theo, mà là một phong trào 'hiện thực' xóa bỏ trạng thái hiện nay."
+  },
+  {
+    "id": "c3_sv_06",
+    "chapter": 3,
+    "question": "Luận điểm: \"Với sự giúp đỡ của giai cấp vô sản các nước tiên tiến, các nước lạc hậu có thể tiến tới chế độ Xô viết, và qua những giai đoạn phát triển nhất định, tiến tới chủ nghĩa cộng sản, không phải trải qua giai đoạn phát triển tư bản chủ nghĩa\" là của ai?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "Ph. Ăngghen.",
+      "C": "V.I. Lênin.",
+      "D": "J. Xtalin."
+    },
+    "answer": "C",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.2.1), sau Cách mạng Tháng Mười Nga, V.I. Lênin đã vận dụng và phát triển quan điểm của C. Mác và Ph. Ăngghen, khẳng định các nước lạc hậu có thể tiến tới CNCS không phải trải qua giai đoạn phát triển TBCN với sự giúp đỡ của giai cấp vô sản các nước tiên tiến."
+  },
+  {
+    "id": "c3_sv_07",
+    "chapter": 3,
+    "question": "Câu nói: \"Người ta chỉ có thể trở thành người cộng sản khi biết làm giàu trí óc của mình bằng sự hiểu biết tất cả những kho tàng tri thức mà nhân loại đã tạo ra\" là của ai?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "V.I. Lênin.",
+      "C": "Ph. Ăngghen.",
+      "D": "Mao Trạch Đông."
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.1.3 — đặc trưng về văn hóa), V.I. Lênin nhấn mạnh người cộng sản phải biết kế thừa tinh hoa văn hóa và tri thức nhân loại để xây dựng nền văn hóa mới xã hội chủ nghĩa."
+  },
+  {
+    "id": "c3_sv_08",
+    "chapter": 3,
+    "question": "Câu nói nổi tiếng \"Chủ nghĩa xã hội hay là chết\" là của nhà lãnh đạo cách mạng nào?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "V.I. Lênin.",
+      "C": "Ph. Ăngghen.",
+      "D": "Fidel Castro."
+    },
+    "answer": "D",
+    "explanation": "Câu nói 'Chủ nghĩa xã hội hay là chết' (Socialismo o Muerte) là khẩu hiệu nổi tiếng của lãnh tụ cách mạng Cuba Fidel Castro, thể hiện quyết tâm kiên định con đường xã hội chủ nghĩa."
+  },
+  {
+    "id": "c3_sv_09",
+    "chapter": 3,
+    "question": "Ai là người đưa ra luận điểm: \"Chủ nghĩa xã hội là lời tuyên bố cách mạng không ngừng, là chuyên chính giai cấp của giai cấp vô sản, coi đó là giai đoạn quá độ tất yếu để đi đến xóa bỏ những sự khác biệt giai cấp nói chung\"?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "Ph. Ăngghen.",
+      "C": "V.I. Lênin.",
+      "D": "Hồ Chí Minh."
+    },
+    "answer": "A",
+    "explanation": "Đây là luận điểm của C. Mác trong tác phẩm 'Đấu tranh giai cấp ở Pháp (1848 - 1850)', khẳng định vai trò của chuyên chính vô sản là giai đoạn quá độ tất yếu để xóa bỏ sự khác biệt giai cấp."
+  },
+  {
+    "id": "c3_sv_10",
+    "chapter": 3,
+    "question": "Ai là người đưa ra luận điểm: \"Từ cách mạng dân chủ, chúng ta sẽ bắt đầu chuyển lên ngay và chính tùy theo lực lượng của giai cấp vô sản có tổ chức, mà chuyển ngay lên cách mạng xã hội chủ nghĩa. Chúng ta chủ trương làm cách mạng không ngừng, chúng ta quyết không dừng lại nửa chừng\"?",
+    "options": {
+      "A": "J. Xtalin.",
+      "B": "Fidel Castro.",
+      "C": "V.I. Lênin.",
+      "D": "Mao Trạch Đông."
+    },
+    "answer": "C",
+    "explanation": "Đây là luận điểm của V.I. Lênin trong tác phẩm 'Thái độ của Đảng Dân chủ - Xã hội đối với phong trào nông dân' (1905), thể hiện tư tưởng cách mạng không ngừng chuyển từ cách mạng dân chủ lên cách mạng XHCN."
+  },
+  {
+    "id": "c3_sv_11",
+    "chapter": 3,
+    "question": "Con đường phát triển của cách mạng Việt Nam được Chủ tịch Hồ Chí Minh nêu trong \"Chánh cương vắn tắt\" của Đảng (năm 1930) là gì?",
+    "options": {
+      "A": "Làm cách mạng dân chủ nhân dân để tiến thẳng lên chế độ cộng sản chủ nghĩa không qua giai đoạn trung gian.",
+      "B": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản.",
+      "C": "Làm thổ địa cách mạng trước rồi mới tiến hành tư sản dân quyền cách mạng để đi tới xã hội cộng sản.",
+      "D": "Làm tư sản dân quyền và thổ địa cách mạng để đi thẳng tới xã hội xã hội chủ nghĩa và cộng sản chủ nghĩa."
+    },
+    "answer": "B",
+    "explanation": "Trong Chánh cương vắn tắt của Đảng (2/1930), Nguyễn Ái Quốc - Hồ Chí Minh đã xác định phương hướng chiến lược của cách mạng Việt Nam là 'làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản'."
+  },
+  {
+    "id": "c3_sv_12",
+    "chapter": 3,
+    "question": "Việt Nam bắt đầu bước vào thời kỳ quá độ lên chủ nghĩa xã hội trên phạm vi cả nước vào thời điểm nào?",
+    "options": {
+      "A": "Năm 1945.",
+      "B": "Năm 1954.",
+      "C": "Năm 1975.",
+      "D": "Năm 1986."
+    },
+    "answer": "C",
+    "explanation": "Từ năm 1954, miền Bắc bước vào thời kỳ quá độ lên CNXH; sau Đại thắng mùa Xuân năm 1975, đất nước thống nhất, cả nước Việt Nam cùng bước vào thời kỳ quá độ lên chủ nghĩa xã hội."
+  },
+  {
+    "id": "c3_sv_13",
+    "chapter": 3,
+    "question": "Luận điểm của Đảng Cộng sản Việt Nam khẳng định nước ta chuyển sang \"thời kỳ phát triển mới - đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước\" được đề ra tại kỳ Đại hội nào?",
+    "options": {
+      "A": "Đại hội VI (năm 1986).",
+      "B": "Đại hội VIII (năm 1996).",
+      "C": "Đại hội IX (năm 2001).",
+      "D": "Đại hội X (năm 2006)."
+    },
+    "answer": "B",
+    "explanation": "Tại Đại hội VIII (năm 1996), Đảng ta nhận định nước ta đã ra khỏi khủng hoảng kinh tế - xã hội và khẳng định bước sang thời kỳ phát triển mới — đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
+  },
+  {
+    "id": "c3_sv_14",
+    "chapter": 3,
+    "question": "Nội dung nào dưới đây KHÔNG phải là một trong các mối quan hệ lớn được Đảng Cộng sản Việt Nam xác định trong Cương lĩnh (bổ sung, phát triển năm 2011) tại Đại hội XI?",
+    "options": {
+      "A": "Giữa đổi mới, ổn định và phát triển.",
+      "B": "Giữa đổi mới kinh tế và đổi mới chính trị.",
+      "C": "Giữa kinh tế thị trường và định hướng xã hội chủ nghĩa.",
+      "D": "Giữa giữ gìn bản sắc dân tộc và tiếp thu văn hóa cũ."
+    },
+    "answer": "D",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.3.2), Cương lĩnh 2011 (Đại hội XI) xác định 8 mối quan hệ lớn, trong đó có các quan hệ ở A, B, C; không có mối quan hệ giữa giữ gìn bản sắc dân tộc và tiếp thu văn hóa cũ."
+  },
+  {
+    "id": "c3_sv_15",
+    "chapter": 3,
+    "question": "Ai là người đưa ra tư tưởng \"độc lập dân tộc gắn liền với chủ nghĩa xã hội\" làm sợi chỉ đỏ xuyên suốt cách mạng Việt Nam?",
+    "options": {
+      "A": "Hồ Chí Minh.",
+      "B": "V.I. Lênin.",
+      "C": "C. Mác.",
+      "D": "Ph. Ăngghen."
+    },
+    "answer": "A",
+    "explanation": "Chủ tịch Hồ Chí Minh đã vận dụng sáng tạo chủ nghĩa Mác - Lênin vào thực tiễn Việt Nam, đề ra tư tưởng 'độc lập dân tộc gắn liền với chủ nghĩa xã hội' — đường lối nhất quán của cách mạng Việt Nam."
+  },
+  {
+    "id": "c3_sv_16",
+    "chapter": 3,
+    "question": "Đường lối đổi mới toàn diện đất nước được Đảng Cộng sản Việt Nam đề ra tại kỳ Đại hội nào?",
+    "options": {
+      "A": "Đại hội VI (năm 1986).",
+      "B": "Đại hội VII (năm 1991).",
+      "C": "Đại hội IX (năm 2001).",
+      "D": "Đại hội XI (năm 2011)."
+    },
+    "answer": "A",
+    "explanation": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng Cộng sản Việt Nam (năm 1986) đã khởi xướng đường lối đổi mới toàn diện đất nước, mở ra bước ngoặt lịch sử trong sự nghiệp xây dựng CNXH ở Việt Nam."
+  },
+  {
+    "id": "c3_sv_17",
+    "chapter": 3,
+    "question": "Năm mục tiêu tổng quát của chủ nghĩa xã hội Việt Nam \"Dân giàu, nước mạnh, dân chủ, công bằng, văn minh\" được Đảng ta chính thức xác định tại kỳ Đại hội nào?",
+    "options": {
+      "A": "Đại hội VI (năm 1986).",
+      "B": "Đại hội VII (năm 1991).",
+      "C": "Đại hội IX (năm 2001).",
+      "D": "Đại hội XI (năm 2011)."
+    },
+    "answer": "D",
+    "explanation": "Theo giáo trình Chương 3 (mục 3.2.1), tại Đại hội XI (năm 2011), Cương lĩnh (bổ sung, phát triển) đã chính thức xác định đặc trưng mục tiêu đầu tiên của CNXH Việt Nam là 'Dân giàu, nước mạnh, dân chủ, công bằng, văn minh'."
+  }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "id": "c2_sv_01",
+    "chapter": 2,
+    "question": "Điền cụm từ còn thiếu vào dấu (...) để hoàn thiện luận điểm của C. Mác và Ph. Ăngghen: \"Lịch sử của cuộc đấu tranh giai cấp đó hiện nay đã phát triển tới giai đoạn trong đó giai cấp bị bóc lột và bị áp bức, tức là (...), không còn có thể tự giải phóng khỏi ách của giai cấp bóc lột và áp bức mình, tức là (...), mà không đồng thời và vĩnh viễn giải phóng toàn xã hội khỏi ách bóc lột, áp bức, khỏi tình trạng phân chia giai cấp và đấu tranh giai cấp.\"",
+    "options": {
+      "A": "giai cấp nông dân / giai cấp chủ nô chiếm hữu",
+      "B": "giai cấp nông dân / giai cấp địa chủ phong kiến",
+      "C": "giai cấp vô sản / giai cấp tư sản",
+      "D": "giai cấp nông dân / giai cấp tư sản đương thời"
+    },
+    "answer": "C",
+    "explanation": "Trong Tuyên ngôn của Đảng Cộng sản (Lời tựa xuất bản tiếng Đức năm 1883), Ph. Ăngghen khẳng định giai cấp vô sản chỉ có thể tự giải phóng khỏi giai cấp tư sản khi đồng thời giải phóng toàn xã hội khỏi áp bức, bóc lột."
+  },
+  {
+    "id": "c2_sv_02",
+    "chapter": 2,
+    "question": "Xét trên phạm vi chung của chủ nghĩa tư bản, nguồn gốc xuất thân của giai cấp công nhân là gì?",
+    "options": {
+      "A": "Xuất thân chủ yếu từ giai cấp nông dân mất ruộng đất ở nông thôn.",
+      "B": "Xuất thân chủ yếu từ tầng lớp thợ thủ công bị phá sản tại đô thị.",
+      "C": "Xuất thân chủ yếu từ tầng lớp tiểu tư sản và trí thức làm thuê.",
+      "D": "Có thể xuất thân từ nhiều giai cấp, tầng lớp xã hội khác nhau."
+    },
+    "answer": "D",
+    "explanation": "Theo quan điểm của chủ nghĩa Mác - Lênin, cùng với sự phát triển của nền đại công nghiệp, giai cấp công nhân được bổ sung từ nhiều giai cấp, tầng lớp xã hội khác nhau bị vô sản hóa."
+  },
+  {
+    "id": "c2_sv_03",
+    "chapter": 2,
+    "question": "Luận điểm của C. Mác và Ph. Ăngghen: \"được tuyển mộ trong tất cả các giai cấp của dân cư\" đề cập đến giai cấp nào?",
+    "options": {
+      "A": "Giai cấp công nhân.",
+      "B": "Giai cấp nông dân.",
+      "C": "Giai cấp tiểu tư sản.",
+      "D": "Giai cấp địa chủ."
+    },
+    "answer": "A",
+    "explanation": "Trong Tuyên ngôn của Đảng Cộng sản, C. Mác và Ph. Ăngghen chỉ rõ giai cấp vô sản (giai cấp công nhân) được tuyển mộ trong tất cả các giai cấp của dân cư do quá trình phân hóa của nền đại công nghiệp."
+  },
+  {
+    "id": "c2_sv_04",
+    "chapter": 2,
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, nguồn gốc chủ yếu của giá trị thặng dư và sự giàu có của giai cấp tư sản là từ đâu?",
+    "options": {
+      "A": "Quá trình lưu thông, trao đổi và mua bán hàng hóa trên thị trường.",
+      "B": "Lao động sống và lao động thặng dư của công nhân làm thuê.",
+      "C": "Máy móc, thiết bị và toàn bộ tư liệu sản xuất trong nhà máy.",
+      "D": "Khả năng quản lý sản xuất và đầu tư tài chính của nhà tư bản."
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng CNXHKH (mục 2.1.1.a), lao động sống của công nhân là nguồn gốc giá trị thặng dư và sự giàu có của giai cấp tư sản chủ yếu nhờ vào việc bóc lột ngày càng nhiều hơn giá trị thặng dư."
+  },
+  {
+    "id": "c2_sv_05",
+    "chapter": 2,
+    "question": "Điền cụm từ còn thiếu vào dấu (...) để hoàn thiện luận điểm của C. Mác và Ph. Ăngghen: \"Những (...) ấy, buộc phải tự bán mình để kiếm ăn từng bữa một, là một hàng hóa, tức là một món hàng đem bán như bất cứ món hàng nào khác.\"",
+    "options": {
+      "A": "nông dân",
+      "B": "nô lệ",
+      "C": "thợ thủ công",
+      "D": "công nhân"
+    },
+    "answer": "D",
+    "explanation": "Trích từ Tuyên ngôn của Đảng Cộng sản: trong chế độ tư bản chủ nghĩa, công nhân không sở hữu tư liệu sản xuất chủ yếu nên phải tự do bán sức lao động như một hàng hóa để kiếm sống."
+  },
+  {
+    "id": "c2_sv_06",
+    "chapter": 2,
+    "question": "Luận điểm: \"Các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của đại công nghiệp, còn giai cấp vô sản lại là sản phẩm của bản thân nền đại công nghiệp\" là của ai?",
+    "options": {
+      "A": "Ph. Ăngghen.",
+      "B": "C. Mác.",
+      "C": "C. Mác và Ph. Ăngghen.",
+      "D": "V.I. Lênin."
+    },
+    "answer": "C",
+    "explanation": "Đây là luận điểm kinh điển của C. Mác và Ph. Ăngghen trong Tuyên ngôn của Đảng Cộng sản (1848), khẳng định giai cấp công nhân là sản phẩm trực tiếp của nền đại công nghiệp hiện đại."
+  },
+  {
+    "id": "c2_sv_07",
+    "chapter": 2,
+    "question": "Nhận định nào sau đây KHÔNG đúng về sứ mệnh lịch sử của giai cấp công nhân?",
+    "options": {
+      "A": "Là giai cấp có lý tưởng giải phóng giai cấp, giải phóng dân tộc và giải phóng toàn nhân loại.",
+      "B": "Là lực lượng xã hội tiến bộ nhưng chỉ đấu tranh để bảo vệ lợi ích cho riêng giai cấp mình.",
+      "C": "Là giai cấp lãnh đạo quần chúng nhân dân đấu tranh chống giai cấp tư sản và chủ nghĩa tư bản.",
+      "D": "Là giai cấp đại biểu cho lực lượng sản xuất tiên tiến và phương thức sản xuất của thời đại."
+    },
+    "answer": "B",
+    "explanation": "Theo giáo trình CNXHKH (mục 1.3.2), sứ mệnh lịch sử của giai cấp công nhân là cuộc cách mạng của đại đa số, mưu lợi ích cho tuyệt đại đa số nhân dân lao động chứ không chỉ cho riêng giai cấp mình."
+  },
+  {
+    "id": "c2_sv_08",
+    "chapter": 2,
+    "question": "Luận điểm: \"Giai cấp vô sản dùng sự thống trị chính trị của mình để từng bước một đoạt lấy toàn bộ tư bản trong tay giai cấp tư sản, để tập trung tất cả những công cụ sản xuất vào tay nhà nước, tức là trong tay giai cấp vô sản đã được tổ chức thành giai cấp thống trị, và để tăng thật nhanh số lượng những lực lượng sản xuất\" là của ai?",
+    "options": {
+      "A": "C. Mác và Ph. Ăngghen.",
+      "B": "V.I. Lênin.",
+      "C": "Hồ Chí Minh.",
+      "D": "Đảng Cộng sản Việt Nam."
+    },
+    "answer": "A",
+    "explanation": "Đây là luận điểm kinh điển của C. Mác và Ph. Ăngghen trong Tuyên ngôn của Đảng Cộng sản, chỉ rõ vai trò của nhà nước vô sản trong việc cải tạo quan hệ sản xuất và phát triển nhanh lực lượng sản xuất."
+  },
+  {
+    "id": "c2_sv_09",
+    "chapter": 2,
+    "question": "C. Mác và Ph. Ăngghen viết: \"Cùng với sự phát triển của đại công nghiệp (...) giai cấp tư sản sinh ra những người đào huyệt chôn chính nó.\" Luận điểm này muốn khẳng định điều gì?",
+    "options": {
+      "A": "Tính tất yếu về sự ra đời và mở rộng nhanh chóng của đội ngũ công nhân trong nền đại công nghiệp.",
+      "B": "Tính tất yếu khách quan của sứ mệnh lịch sử thế giới thuộc về giai cấp công nhân.",
+      "C": "Tính tất yếu của sự tồn tại lâu dài và khả năng tự điều chỉnh của phương thức sản xuất tư bản.",
+      "D": "Tính tất yếu xuất hiện của các phong trào đấu tranh tự phát của quần chúng nhân dân lao động."
+    },
+    "answer": "B",
+    "explanation": "Theo giáo trình CNXHKH (mục 1.3.2), quá trình sản xuất mang tính xã hội hóa trong lòng chủ nghĩa tư bản vừa tạo tiền đề vật chất vừa sản sinh, rèn luyện giai cấp công nhân thành chủ thể tất yếu thực hiện sứ mệnh lịch sử lật đổ chủ nghĩa tư bản."
+  },
+  {
+    "id": "c2_sv_10",
+    "chapter": 2,
+    "question": "C. Mác và Ph. Ăngghen đề cập đến phương pháp cách mạng \"bằng cách dùng bạo lực lật đổ giai cấp tư sản\" để thiết lập sự thống trị của mình là của giai cấp nào?",
+    "options": {
+      "A": "Giai cấp nô lệ.",
+      "B": "Giai cấp nông dân.",
+      "C": "Giai cấp tiểu tư sản.",
+      "D": "Giai cấp công nhân."
+    },
+    "answer": "D",
+    "explanation": "Trong Tuyên ngôn của Đảng Cộng sản, C. Mác và Ph. Ăngghen khẳng định giai cấp vô sản (giai cấp công nhân) dùng bạo lực cách mạng lật đổ quyền thống trị của giai cấp tư sản để thiết lập nhà nước kiểu mới."
+  },
+  {
+    "id": "c2_sv_11",
+    "chapter": 2,
+    "question": "Giai cấp công nhân có thể liên minh với các giai cấp, tầng lớp lao động bị bóc lột khác trong quá trình thực hiện sứ mệnh lịch sử là vì lý do nào?",
+    "options": {
+      "A": "Có sự thống nhất tuyệt đối với nhau về mọi lợi ích kinh tế và chính trị.",
+      "B": "Giai cấp công nhân là giai cấp nắm quyền lãnh đạo mọi giai cấp, tầng lớp xã hội khác.",
+      "C": "Có sự thống nhất với nhau về lợi ích cơ bản trong cuộc đấu tranh giải phóng.",
+      "D": "Giai cấp công nhân là giai cấp có hệ thống tổ chức chính trị - xã hội đông đảo nhất."
+    },
+    "answer": "C",
+    "explanation": "Theo giáo trình CNXHKH (mục 1.3.2), sự thống nhất cơ bản về lợi ích giữa giai cấp công nhân với giai cấp nông dân và nhân dân lao động là cơ sở khách quan để xây dựng khối liên minh giai cấp."
+  },
+  {
+    "id": "c2_sv_12",
+    "chapter": 2,
+    "question": "Trong bối cảnh phát triển kinh tế tri thức hiện nay, \"trí thức hóa giai cấp công nhân\" được hiểu chính xác là gì?",
+    "options": {
+      "A": "Chuyển đổi toàn bộ giai cấp công nhân sang trở thành một bộ phận của đội ngũ trí thức.",
+      "B": "Chuyển đổi đội ngũ trí thức hiện có sang lao động trực tiếp để trở thành giai cấp công nhân.",
+      "C": "Nâng cao trình độ về mọi mặt, đặc biệt là trình độ khoa học - công nghệ cho công nhân.",
+      "D": "Mở rộng khối liên minh chặt chẽ giữa đội ngũ trí thức với giai cấp công nhân hiện đại."
+    },
+    "answer": "C",
+    "explanation": "Theo giáo trình CNXHKH (mục 3.3.2), không ngừng trí thức hóa giai cấp công nhân là đào tạo, bồi dưỡng nâng cao trình độ mọi mặt — đặc biệt là học vấn, chuyên môn và làm chủ khoa học - công nghệ hiện đại cho công nhân."
+  },
+  {
+    "id": "c2_sv_13",
+    "chapter": 2,
+    "question": "Điền cụm từ còn thiếu vào dấu (...) để hoàn thiện định nghĩa về giai cấp công nhân Việt Nam trong Văn kiện Hội nghị Trung ương 6 khóa X của Đảng Cộng sản Việt Nam: \"Giai cấp công nhân Việt Nam là một lực lượng (...) to lớn, đang phát triển, bao gồm những người lao động (...) và (...), làm công hưởng lương trong các loại hình sản xuất kinh doanh và dịch vụ công nghiệp hoặc sản xuất, kinh doanh, dịch vụ có tính chất công nghiệp.\"",
+    "options": {
+      "A": "xã hội / chân tay / trí óc",
+      "B": "xã hội / cơ bắp / trí tuệ",
+      "C": "chính trị / thủ công / trí óc",
+      "D": "kinh tế / giản đơn / cơ khí"
+    },
+    "answer": "A",
+    "explanation": "Nghị quyết Hội nghị Trung ương 6 khóa X (2008) của Đảng Cộng sản Việt Nam xác định giai cấp công nhân Việt Nam là một lực lượng xã hội to lớn, đang phát triển, bao gồm những người lao động chân tay và trí óc, làm công hưởng lương trong các ngành công nghiệp và dịch vụ có tính chất công nghiệp."
+  }
+]

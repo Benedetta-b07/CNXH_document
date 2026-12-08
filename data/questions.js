@@ -10400,5 +10400,1721 @@ const QUESTION_BANK = [
     },
     "answer": "B",
     "explanation": "Bài giảng CNXHKH PTIT (mục 7.3.2 - Tác động của khoa học và công nghệ, nhất là công nghệ số) chỉ rõ các thách thức lớn: khó quản lý, kiểm soát luồng thông tin trái chiều, độc hại trên mạng; quan hệ gia đình lỏng lẻo do dành nhiều thời gian trong thế giới ảo; gia tăng lạm dụng công nghệ vào chức năng sinh sản, lựa chọn giới tính khi sinh."
+  },
+  {
+    "id": "c1_sv_01",
+    "chapter": 1,
+    "question": "Chủ nghĩa xã hội khoa học ra đời vào thời gian nào?",
+    "options": {
+      "A": "Những năm 40 của thế kỷ XVI.",
+      "B": "Những năm 40 của thế kỷ XVII.",
+      "C": "Những năm 40 của thế kỷ XVIII.",
+      "D": "Những năm 40 của thế kỷ XIX."
+    },
+    "answer": "D",
+    "explanation": "Giáo trình và Bài giảng (mục 1.1.1a) nêu rõ: Chủ nghĩa xã hội khoa học ra đời vào những năm 40 của thế kỷ XIX, gắn liền với sự phát triển mạnh mẽ của cách mạng công nghiệp và sự ra đời tác phẩm Tuyên ngôn của Đảng Cộng sản (2/1848)."
+  },
+  {
+    "id": "c1_sv_02",
+    "chapter": 1,
+    "question": "Điều kiện chủ quan (điều kiện đủ) quyết định trực tiếp sự ra đời của Chủ nghĩa xã hội khoa học là gì?",
+    "options": {
+      "A": "Vai trò sáng tạo và thiên tài cách mạng của C.Mác và Ph.Ăngghen.",
+      "B": "Sự phát triển kinh tế - xã hội của châu Âu những năm 40 của thế kỷ XIX.",
+      "C": "Tiền đề khoa học tự nhiên và tư tưởng lý luận cuối thế kỷ XVIII đầu thế kỷ XIX.",
+      "D": "Sự phát triển mạnh mẽ của phong trào công nhân châu Âu giữa thế kỷ XIX."
+    },
+    "answer": "A",
+    "explanation": "Bài giảng (mục 1.1.2) khẳng định: Điều kiện kinh tế - xã hội và các tiền đề khoa học tự nhiên, tư tưởng lý luận là điều kiện cần, còn điều kiện đủ (nhân tố chủ quan) để học thuyết khoa học, cách mạng ra đời chính là vai trò của C.Mác và Ph.Ăngghen."
+  },
+  {
+    "id": "c1_sv_03",
+    "chapter": 1,
+    "question": "Chỉ ra con đường để thực hiện bước chuyển biến từ hình thái kinh tế - xã hội tư bản chủ nghĩa lên hình thái kinh tế - xã hội cộng sản chủ nghĩa là phát hiện trực tiếp của môn khoa học nào?",
+    "options": {
+      "A": "Triết học Mác - Lênin về quy luật vận động chung nhất.",
+      "B": "Kinh tế chính trị Mác - Lênin về giá trị thặng dư.",
+      "C": "Chủ nghĩa xã hội khoa học.",
+      "D": "Chủ nghĩa xã hội không tưởng phê phán đầu thế kỷ XIX."
+    },
+    "answer": "C",
+    "explanation": "Bài giảng (mục 1.3.1) nêu rõ: Nếu Triết học và Kinh tế chính trị luận giải tính tất yếu về triết học và kinh tế học, thì chỉ có Chủ nghĩa xã hội khoa học trả lời câu hỏi 'bằng con đường nào' để thực hiện bước chuyển biến lên CNXH và CNCS."
+  },
+  {
+    "id": "c1_sv_04",
+    "chapter": 1,
+    "question": "Luận điểm của Ph.Ăngghen: 'là sự khái quát lý luận về những điều kiện giải phóng của giai cấp vô sản' đề cập đến nội dung cơ bản của môn khoa học nào?",
+    "options": {
+      "A": "Triết học Mác - Lênin về thế giới quan duy vật.",
+      "B": "Chủ nghĩa xã hội khoa học.",
+      "C": "Kinh tế chính trị Mác - Lênin về sản xuất tư bản.",
+      "D": "Tư tưởng Hồ Chí Minh về giải phóng dân tộc."
+    },
+    "answer": "B",
+    "explanation": "Trong tác phẩm Chống Đuyrinh và các luận giải về đối tượng nghiên cứu (Chương 1), Ph.Ăngghen khẳng định Chủ nghĩa xã hội khoa học là sự khái quát lý luận về những điều kiện giải phóng của giai cấp vô sản."
+  },
+  {
+    "id": "c1_sv_05",
+    "chapter": 1,
+    "question": "Đâu KHÔNG phải là điều kiện kinh tế - xã hội cho sự ra đời của Chủ nghĩa xã hội khoa học?",
+    "options": {
+      "A": "Chủ nghĩa xã hội không tưởng, đặc biệt là chủ nghĩa xã hội không tưởng phê phán Pháp.",
+      "B": "Cách mạng công nghiệp thúc đẩy sự phát triển mạnh mẽ của nền đại công nghiệp những năm 40 thế kỷ XIX.",
+      "C": "Mâu thuẫn giữa lực lượng sản xuất xã hội hóa với quan hệ sản xuất tư bản chủ nghĩa.",
+      "D": "Mâu thuẫn gay gắt về lợi ích kinh tế và chính trị giữa giai cấp công nhân với giai cấp tư sản."
+    },
+    "answer": "A",
+    "explanation": "Theo mục 1.1.1 của Giáo trình và Bài giảng, chủ nghĩa xã hội không tưởng phê phán thuộc 'tiền đề tư tưởng lý luận' chứ không phải 'điều kiện kinh tế - xã hội' cho sự ra đời của CNXHKH."
+  },
+  {
+    "id": "c1_sv_06",
+    "chapter": 1,
+    "question": "Phong trào đấu tranh nào sau đây KHÔNG thuộc hoàn cảnh lịch sử trực tiếp dẫn đến sự ra đời của Chủ nghĩa xã hội khoa học nửa đầu thế kỷ XIX?",
+    "options": {
+      "A": "Phong trào công nhân dệt thành phố Lyon (Pháp) năm 1831 và 1834.",
+      "B": "Phong trào công nhân dệt thành phố Xi-lê-di (Đức) năm 1844.",
+      "C": "Phong trào Hiến chương của người lao động nước Anh (1836 - 1848).",
+      "D": "Phong trào đấu tranh của công nhân thành phố Chicago (Mỹ)."
+    },
+    "answer": "D",
+    "explanation": "Giáo trình (mục 1.1.1) liệt kê 3 phong trào công nhân tiêu biểu nửa đầu thế kỷ XIX là phong trào công nhân dệt Lyon (Pháp, 1831 & 1834), phong trào Hiến chương (Anh, 1836–1848) và phong trào công nhân dệt Xi-lê-di (Đức, 1844); phong trào Chicago (Mỹ, 1886) diễn ra về sau."
+  },
+  {
+    "id": "c2_sv_01",
+    "chapter": 2,
+    "question": "Điền cụm từ còn thiếu vào dấu (...) để hoàn thiện luận điểm của C. Mác và Ph. Ăngghen: \"Lịch sử của cuộc đấu tranh giai cấp đó hiện nay đã phát triển tới giai đoạn trong đó giai cấp bị bóc lột và bị áp bức, tức là (...), không còn có thể tự giải phóng khỏi ách của giai cấp bóc lột và áp bức mình, tức là (...), mà không đồng thời và vĩnh viễn giải phóng toàn xã hội khỏi ách bóc lột, áp bức, khỏi tình trạng phân chia giai cấp và đấu tranh giai cấp.\"",
+    "options": {
+      "A": "giai cấp nông dân / giai cấp chủ nô chiếm hữu",
+      "B": "giai cấp nông dân / giai cấp địa chủ phong kiến",
+      "C": "giai cấp vô sản / giai cấp tư sản",
+      "D": "giai cấp nông dân / giai cấp tư sản đương thời"
+    },
+    "answer": "C",
+    "explanation": "Trong Tuyên ngôn của Đảng Cộng sản (Lời tựa xuất bản tiếng Đức năm 1883), Ph. Ăngghen khẳng định giai cấp vô sản chỉ có thể tự giải phóng khỏi giai cấp tư sản khi đồng thời giải phóng toàn xã hội khỏi áp bức, bóc lột."
+  },
+  {
+    "id": "c2_sv_02",
+    "chapter": 2,
+    "question": "Xét trên phạm vi chung của chủ nghĩa tư bản, nguồn gốc xuất thân của giai cấp công nhân là gì?",
+    "options": {
+      "A": "Xuất thân chủ yếu từ giai cấp nông dân mất ruộng đất ở nông thôn.",
+      "B": "Xuất thân chủ yếu từ tầng lớp thợ thủ công bị phá sản tại đô thị.",
+      "C": "Xuất thân chủ yếu từ tầng lớp tiểu tư sản và trí thức làm thuê.",
+      "D": "Có thể xuất thân từ nhiều giai cấp, tầng lớp xã hội khác nhau."
+    },
+    "answer": "D",
+    "explanation": "Theo quan điểm của chủ nghĩa Mác - Lênin, cùng với sự phát triển của nền đại công nghiệp, giai cấp công nhân được bổ sung từ nhiều giai cấp, tầng lớp xã hội khác nhau bị vô sản hóa."
+  },
+  {
+    "id": "c2_sv_03",
+    "chapter": 2,
+    "question": "Luận điểm của C. Mác và Ph. Ăngghen: \"được tuyển mộ trong tất cả các giai cấp của dân cư\" đề cập đến giai cấp nào?",
+    "options": {
+      "A": "Giai cấp công nhân.",
+      "B": "Giai cấp nông dân.",
+      "C": "Giai cấp tiểu tư sản.",
+      "D": "Giai cấp địa chủ."
+    },
+    "answer": "A",
+    "explanation": "Trong Tuyên ngôn của Đảng Cộng sản, C. Mác và Ph. Ăngghen chỉ rõ giai cấp vô sản (giai cấp công nhân) được tuyển mộ trong tất cả các giai cấp của dân cư do quá trình phân hóa của nền đại công nghiệp."
+  },
+  {
+    "id": "c2_sv_04",
+    "chapter": 2,
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, nguồn gốc chủ yếu của giá trị thặng dư và sự giàu có của giai cấp tư sản là từ đâu?",
+    "options": {
+      "A": "Quá trình lưu thông, trao đổi và mua bán hàng hóa trên thị trường.",
+      "B": "Lao động sống và lao động thặng dư của công nhân làm thuê.",
+      "C": "Máy móc, thiết bị và toàn bộ tư liệu sản xuất trong nhà máy.",
+      "D": "Khả năng quản lý sản xuất và đầu tư tài chính của nhà tư bản."
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng CNXHKH (mục 2.1.1.a), lao động sống của công nhân là nguồn gốc giá trị thặng dư và sự giàu có của giai cấp tư sản chủ yếu nhờ vào việc bóc lột ngày càng nhiều hơn giá trị thặng dư."
+  },
+  {
+    "id": "c2_sv_05",
+    "chapter": 2,
+    "question": "Điền cụm từ còn thiếu vào dấu (...) để hoàn thiện luận điểm của C. Mác và Ph. Ăngghen: \"Những (...) ấy, buộc phải tự bán mình để kiếm ăn từng bữa một, là một hàng hóa, tức là một món hàng đem bán như bất cứ món hàng nào khác.\"",
+    "options": {
+      "A": "nông dân",
+      "B": "nô lệ",
+      "C": "thợ thủ công",
+      "D": "công nhân"
+    },
+    "answer": "D",
+    "explanation": "Trích từ Tuyên ngôn của Đảng Cộng sản: trong chế độ tư bản chủ nghĩa, công nhân không sở hữu tư liệu sản xuất chủ yếu nên phải tự do bán sức lao động như một hàng hóa để kiếm sống."
+  },
+  {
+    "id": "c2_sv_06",
+    "chapter": 2,
+    "question": "Luận điểm: \"Các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của đại công nghiệp, còn giai cấp vô sản lại là sản phẩm của bản thân nền đại công nghiệp\" là của ai?",
+    "options": {
+      "A": "Ph. Ăngghen.",
+      "B": "C. Mác.",
+      "C": "C. Mác và Ph. Ăngghen.",
+      "D": "V.I. Lênin."
+    },
+    "answer": "C",
+    "explanation": "Đây là luận điểm kinh điển của C. Mác và Ph. Ăngghen trong Tuyên ngôn của Đảng Cộng sản (1848), khẳng định giai cấp công nhân là sản phẩm trực tiếp của nền đại công nghiệp hiện đại."
+  },
+  {
+    "id": "c2_sv_07",
+    "chapter": 2,
+    "question": "Nhận định nào sau đây KHÔNG đúng về sứ mệnh lịch sử của giai cấp công nhân?",
+    "options": {
+      "A": "Là giai cấp có lý tưởng giải phóng giai cấp, giải phóng dân tộc và giải phóng toàn nhân loại.",
+      "B": "Là lực lượng xã hội tiến bộ nhưng chỉ đấu tranh để bảo vệ lợi ích cho riêng giai cấp mình.",
+      "C": "Là giai cấp lãnh đạo quần chúng nhân dân đấu tranh chống giai cấp tư sản và chủ nghĩa tư bản.",
+      "D": "Là giai cấp đại biểu cho lực lượng sản xuất tiên tiến và phương thức sản xuất của thời đại."
+    },
+    "answer": "B",
+    "explanation": "Theo giáo trình CNXHKH (mục 1.3.2), sứ mệnh lịch sử của giai cấp công nhân là cuộc cách mạng của đại đa số, mưu lợi ích cho tuyệt đại đa số nhân dân lao động chứ không chỉ cho riêng giai cấp mình."
+  },
+  {
+    "id": "c2_sv_08",
+    "chapter": 2,
+    "question": "Luận điểm: \"Giai cấp vô sản dùng sự thống trị chính trị của mình để từng bước một đoạt lấy toàn bộ tư bản trong tay giai cấp tư sản, để tập trung tất cả những công cụ sản xuất vào tay nhà nước, tức là trong tay giai cấp vô sản đã được tổ chức thành giai cấp thống trị, và để tăng thật nhanh số lượng những lực lượng sản xuất\" là của ai?",
+    "options": {
+      "A": "C. Mác và Ph. Ăngghen.",
+      "B": "V.I. Lênin.",
+      "C": "Hồ Chí Minh.",
+      "D": "Đảng Cộng sản Việt Nam."
+    },
+    "answer": "A",
+    "explanation": "Đây là luận điểm kinh điển của C. Mác và Ph. Ăngghen trong Tuyên ngôn của Đảng Cộng sản, chỉ rõ vai trò của nhà nước vô sản trong việc cải tạo quan hệ sản xuất và phát triển nhanh lực lượng sản xuất."
+  },
+  {
+    "id": "c2_sv_09",
+    "chapter": 2,
+    "question": "C. Mác và Ph. Ăngghen viết: \"Cùng với sự phát triển của đại công nghiệp (...) giai cấp tư sản sinh ra những người đào huyệt chôn chính nó.\" Luận điểm này muốn khẳng định điều gì?",
+    "options": {
+      "A": "Tính tất yếu về sự ra đời và mở rộng nhanh chóng của đội ngũ công nhân trong nền đại công nghiệp.",
+      "B": "Tính tất yếu khách quan của sứ mệnh lịch sử thế giới thuộc về giai cấp công nhân.",
+      "C": "Tính tất yếu của sự tồn tại lâu dài và khả năng tự điều chỉnh của phương thức sản xuất tư bản.",
+      "D": "Tính tất yếu xuất hiện của các phong trào đấu tranh tự phát của quần chúng nhân dân lao động."
+    },
+    "answer": "B",
+    "explanation": "Theo giáo trình CNXHKH (mục 1.3.2), quá trình sản xuất mang tính xã hội hóa trong lòng chủ nghĩa tư bản vừa tạo tiền đề vật chất vừa sản sinh, rèn luyện giai cấp công nhân thành chủ thể tất yếu thực hiện sứ mệnh lịch sử lật đổ chủ nghĩa tư bản."
+  },
+  {
+    "id": "c2_sv_10",
+    "chapter": 2,
+    "question": "C. Mác và Ph. Ăngghen đề cập đến phương pháp cách mạng \"bằng cách dùng bạo lực lật đổ giai cấp tư sản\" để thiết lập sự thống trị của mình là của giai cấp nào?",
+    "options": {
+      "A": "Giai cấp nô lệ.",
+      "B": "Giai cấp nông dân.",
+      "C": "Giai cấp tiểu tư sản.",
+      "D": "Giai cấp công nhân."
+    },
+    "answer": "D",
+    "explanation": "Trong Tuyên ngôn của Đảng Cộng sản, C. Mác và Ph. Ăngghen khẳng định giai cấp vô sản (giai cấp công nhân) dùng bạo lực cách mạng lật đổ quyền thống trị của giai cấp tư sản để thiết lập nhà nước kiểu mới."
+  },
+  {
+    "id": "c2_sv_11",
+    "chapter": 2,
+    "question": "Giai cấp công nhân có thể liên minh với các giai cấp, tầng lớp lao động bị bóc lột khác trong quá trình thực hiện sứ mệnh lịch sử là vì lý do nào?",
+    "options": {
+      "A": "Có sự thống nhất tuyệt đối với nhau về mọi lợi ích kinh tế và chính trị.",
+      "B": "Giai cấp công nhân là giai cấp nắm quyền lãnh đạo mọi giai cấp, tầng lớp xã hội khác.",
+      "C": "Có sự thống nhất với nhau về lợi ích cơ bản trong cuộc đấu tranh giải phóng.",
+      "D": "Giai cấp công nhân là giai cấp có hệ thống tổ chức chính trị - xã hội đông đảo nhất."
+    },
+    "answer": "C",
+    "explanation": "Theo giáo trình CNXHKH (mục 1.3.2), sự thống nhất cơ bản về lợi ích giữa giai cấp công nhân với giai cấp nông dân và nhân dân lao động là cơ sở khách quan để xây dựng khối liên minh giai cấp."
+  },
+  {
+    "id": "c2_sv_12",
+    "chapter": 2,
+    "question": "Trong bối cảnh phát triển kinh tế tri thức hiện nay, \"trí thức hóa giai cấp công nhân\" được hiểu chính xác là gì?",
+    "options": {
+      "A": "Chuyển đổi toàn bộ giai cấp công nhân sang trở thành một bộ phận của đội ngũ trí thức.",
+      "B": "Chuyển đổi đội ngũ trí thức hiện có sang lao động trực tiếp để trở thành giai cấp công nhân.",
+      "C": "Nâng cao trình độ về mọi mặt, đặc biệt là trình độ khoa học - công nghệ cho công nhân.",
+      "D": "Mở rộng khối liên minh chặt chẽ giữa đội ngũ trí thức với giai cấp công nhân hiện đại."
+    },
+    "answer": "C",
+    "explanation": "Theo giáo trình CNXHKH (mục 3.3.2), không ngừng trí thức hóa giai cấp công nhân là đào tạo, bồi dưỡng nâng cao trình độ mọi mặt — đặc biệt là học vấn, chuyên môn và làm chủ khoa học - công nghệ hiện đại cho công nhân."
+  },
+  {
+    "id": "c2_sv_13",
+    "chapter": 2,
+    "question": "Điền cụm từ còn thiếu vào dấu (...) để hoàn thiện định nghĩa về giai cấp công nhân Việt Nam trong Văn kiện Hội nghị Trung ương 6 khóa X của Đảng Cộng sản Việt Nam: \"Giai cấp công nhân Việt Nam là một lực lượng (...) to lớn, đang phát triển, bao gồm những người lao động (...) và (...), làm công hưởng lương trong các loại hình sản xuất kinh doanh và dịch vụ công nghiệp hoặc sản xuất, kinh doanh, dịch vụ có tính chất công nghiệp.\"",
+    "options": {
+      "A": "xã hội / chân tay / trí óc",
+      "B": "xã hội / cơ bắp / trí tuệ",
+      "C": "chính trị / thủ công / trí óc",
+      "D": "kinh tế / giản đơn / cơ khí"
+    },
+    "answer": "A",
+    "explanation": "Nghị quyết Hội nghị Trung ương 6 khóa X (2008) của Đảng Cộng sản Việt Nam xác định giai cấp công nhân Việt Nam là một lực lượng xã hội to lớn, đang phát triển, bao gồm những người lao động chân tay và trí óc, làm công hưởng lương trong các ngành công nghiệp và dịch vụ có tính chất công nghiệp."
+  },
+  {
+    "id": "c3_sv_01",
+    "chapter": 3,
+    "question": "Cách hiểu nào sau đây KHÔNG đúng về chủ nghĩa xã hội?",
+    "options": {
+      "A": "Là khoa học nghiên cứu những quy luật vận động chung nhất của tự nhiên, xã hội và tư duy.",
+      "B": "Là phong trào thực tiễn, phong trào đấu tranh của nhân dân lao động chống giai cấp thống trị và bất công.",
+      "C": "Là một chế độ xã hội tốt đẹp trong hiện thực, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa.",
+      "D": "Là một khoa học — Chủ nghĩa xã hội khoa học, nghiên cứu về sứ mệnh lịch sử thế giới của giai cấp công nhân."
+    },
+    "answer": "A",
+    "explanation": "Theo giáo trình Chương 3 (mục 1), chủ nghĩa xã hội được hiểu theo 4 nghĩa (phong trào thực tiễn, trào lưu tư tưởng, khoa học về sứ mệnh lịch sử của giai cấp công nhân và chế độ xã hội); còn khoa học nghiên cứu quy luật chung nhất của tự nhiên, xã hội và tư duy là Triết học Mác - Lênin."
+  },
+  {
+    "id": "c3_sv_02",
+    "chapter": 3,
+    "question": "Trong quá trình lãnh đạo xây dựng chủ nghĩa xã hội hiện thực, nhà kinh điển nào đã đặt vấn đề phải học tập kinh nghiệm tổ chức, quản lý kinh tế của chủ nghĩa tư bản để cải tạo nền kinh tế tiểu nông lạc hậu trong thời kỳ quá độ?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "Ph. Ăngghen.",
+      "C": "V.I. Lênin.",
+      "D": "J. Xtalin."
+    },
+    "answer": "C",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.1.3), từ thực tiễn xây dựng CNXH ở nước Nga tiểu nông, V.I. Lênin khẳng định cần 'bắc những chiếc cầu nhỏ vững chắc' xuyên qua CNTB nhà nước và 'dùng cả hai tay mà lấy những cái tốt của nước ngoài'."
+  },
+  {
+    "id": "c3_sv_03",
+    "chapter": 3,
+    "question": "Xét về mặt thực tiễn lịch sử, thời kỳ quá độ lên chủ nghĩa xã hội ở các quốc gia khác nhau có đặc điểm như thế nào?",
+    "options": {
+      "A": "Hoàn toàn giống nhau về thời gian thực hiện, dù khác nhau về điều kiện kinh tế và bối cảnh chính trị.",
+      "B": "Hoàn toàn giống nhau về hình thức tổ chức thực hiện, không phụ thuộc vào trình độ lực lượng sản xuất.",
+      "C": "Hoàn toàn giống nhau về xuất phát điểm lịch sử và lộ trình cải biến các lĩnh vực của đời sống xã hội.",
+      "D": "Không hoàn toàn giống nhau cả về thời gian, hình thức tiến hành lẫn điểm xuất phát."
+    },
+    "answer": "D",
+    "explanation": "Theo giáo trình Chương 3 (mục 2.1), mỗi quốc gia có điều kiện lịch sử và trình độ phát triển khác nhau (quá độ trực tiếp hoặc gián tiếp), nên thời kỳ quá độ lên CNXH không hoàn toàn giống nhau về thời gian, hình thức và xuất phát điểm."
+  },
+  {
+    "id": "c3_sv_04",
+    "chapter": 3,
+    "question": "Sự khác nhau về chất giữa xã hội xã hội chủ nghĩa với các hình thái kinh tế - xã hội ra đời trước đó thể hiện rõ nhất ở điểm nào?",
+    "options": {
+      "A": "Tập trung phát triển kinh tế hàng hóa quy mô lớn và mở rộng giao thương quốc tế trong mọi lĩnh vực sản xuất.",
+      "B": "Giải phóng giai cấp, dân tộc, xã hội và con người, tạo điều kiện để mỗi người phát triển toàn diện.",
+      "C": "Tập trung xây dựng hệ thống thiết chế văn hóa, giáo dục nhằm nâng cao trình độ dân trí của toàn xã hội.",
+      "D": "Tập trung củng cố bộ máy quyền lực nhà nước nhằm giữ vững ổn định chính trị và trật tự an toàn xã hội."
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.1.3), sự khác biệt về chất của hình thái kinh tế - xã hội cộng sản chủ nghĩa so với các hình thái trước đó thể hiện ở bản chất nhân văn: giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người và tạo điều kiện con người phát triển toàn diện."
+  },
+  {
+    "id": "c3_sv_05",
+    "chapter": 3,
+    "question": "Điền cụm từ thích hợp vào dấu (...) để hoàn thiện luận điểm của C. Mác và Ph. Ăngghen: \"Đối với chúng ta, chủ nghĩa cộng sản không phải là một (...) cần sáng tạo ra, không phải là một (...) mà hiện thực phải khuôn theo. Chúng ta gọi chủ nghĩa cộng sản là một phong trào (...), nó xóa bỏ trạng thái hiện nay\".",
+    "options": {
+      "A": "trạng thái / lý tưởng / hiện thực.",
+      "B": "trạng thái / hiện thực / lý tưởng.",
+      "C": "lý tưởng / trạng thái / hiện thực.",
+      "D": "hiện thực / trạng thái / lý tưởng."
+    },
+    "answer": "A",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.2.1), C. Mác và Ph. Ăngghen khẳng định chủ nghĩa cộng sản không phải là một 'trạng thái' cần sáng tạo ra hay một 'lý tưởng' mà hiện thực phải tuân theo, mà là một phong trào 'hiện thực' xóa bỏ trạng thái hiện nay."
+  },
+  {
+    "id": "c3_sv_06",
+    "chapter": 3,
+    "question": "Luận điểm: \"Với sự giúp đỡ của giai cấp vô sản các nước tiên tiến, các nước lạc hậu có thể tiến tới chế độ Xô viết, và qua những giai đoạn phát triển nhất định, tiến tới chủ nghĩa cộng sản, không phải trải qua giai đoạn phát triển tư bản chủ nghĩa\" là của ai?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "Ph. Ăngghen.",
+      "C": "V.I. Lênin.",
+      "D": "J. Xtalin."
+    },
+    "answer": "C",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.2.1), sau Cách mạng Tháng Mười Nga, V.I. Lênin đã vận dụng và phát triển quan điểm của C. Mác và Ph. Ăngghen, khẳng định các nước lạc hậu có thể tiến tới CNCS không phải trải qua giai đoạn phát triển TBCN với sự giúp đỡ của giai cấp vô sản các nước tiên tiến."
+  },
+  {
+    "id": "c3_sv_07",
+    "chapter": 3,
+    "question": "Câu nói: \"Người ta chỉ có thể trở thành người cộng sản khi biết làm giàu trí óc của mình bằng sự hiểu biết tất cả những kho tàng tri thức mà nhân loại đã tạo ra\" là của ai?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "V.I. Lênin.",
+      "C": "Ph. Ăngghen.",
+      "D": "Mao Trạch Đông."
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.1.3 — đặc trưng về văn hóa), V.I. Lênin nhấn mạnh người cộng sản phải biết kế thừa tinh hoa văn hóa và tri thức nhân loại để xây dựng nền văn hóa mới xã hội chủ nghĩa."
+  },
+  {
+    "id": "c3_sv_08",
+    "chapter": 3,
+    "question": "Câu nói nổi tiếng \"Chủ nghĩa xã hội hay là chết\" là của nhà lãnh đạo cách mạng nào?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "V.I. Lênin.",
+      "C": "Ph. Ăngghen.",
+      "D": "Fidel Castro."
+    },
+    "answer": "D",
+    "explanation": "Câu nói 'Chủ nghĩa xã hội hay là chết' (Socialismo o Muerte) là khẩu hiệu nổi tiếng của lãnh tụ cách mạng Cuba Fidel Castro, thể hiện quyết tâm kiên định con đường xã hội chủ nghĩa."
+  },
+  {
+    "id": "c3_sv_09",
+    "chapter": 3,
+    "question": "Ai là người đưa ra luận điểm: \"Chủ nghĩa xã hội là lời tuyên bố cách mạng không ngừng, là chuyên chính giai cấp của giai cấp vô sản, coi đó là giai đoạn quá độ tất yếu để đi đến xóa bỏ những sự khác biệt giai cấp nói chung\"?",
+    "options": {
+      "A": "C. Mác.",
+      "B": "Ph. Ăngghen.",
+      "C": "V.I. Lênin.",
+      "D": "Hồ Chí Minh."
+    },
+    "answer": "A",
+    "explanation": "Đây là luận điểm của C. Mác trong tác phẩm 'Đấu tranh giai cấp ở Pháp (1848 - 1850)', khẳng định vai trò của chuyên chính vô sản là giai đoạn quá độ tất yếu để xóa bỏ sự khác biệt giai cấp."
+  },
+  {
+    "id": "c3_sv_10",
+    "chapter": 3,
+    "question": "Ai là người đưa ra luận điểm: \"Từ cách mạng dân chủ, chúng ta sẽ bắt đầu chuyển lên ngay và chính tùy theo lực lượng của giai cấp vô sản có tổ chức, mà chuyển ngay lên cách mạng xã hội chủ nghĩa. Chúng ta chủ trương làm cách mạng không ngừng, chúng ta quyết không dừng lại nửa chừng\"?",
+    "options": {
+      "A": "J. Xtalin.",
+      "B": "Fidel Castro.",
+      "C": "V.I. Lênin.",
+      "D": "Mao Trạch Đông."
+    },
+    "answer": "C",
+    "explanation": "Đây là luận điểm của V.I. Lênin trong tác phẩm 'Thái độ của Đảng Dân chủ - Xã hội đối với phong trào nông dân' (1905), thể hiện tư tưởng cách mạng không ngừng chuyển từ cách mạng dân chủ lên cách mạng XHCN."
+  },
+  {
+    "id": "c3_sv_11",
+    "chapter": 3,
+    "question": "Con đường phát triển của cách mạng Việt Nam được Chủ tịch Hồ Chí Minh nêu trong \"Chánh cương vắn tắt\" của Đảng (năm 1930) là gì?",
+    "options": {
+      "A": "Làm cách mạng dân chủ nhân dân để tiến thẳng lên chế độ cộng sản chủ nghĩa không qua giai đoạn trung gian.",
+      "B": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản.",
+      "C": "Làm thổ địa cách mạng trước rồi mới tiến hành tư sản dân quyền cách mạng để đi tới xã hội cộng sản.",
+      "D": "Làm tư sản dân quyền và thổ địa cách mạng để đi thẳng tới xã hội xã hội chủ nghĩa và cộng sản chủ nghĩa."
+    },
+    "answer": "B",
+    "explanation": "Trong Chánh cương vắn tắt của Đảng (2/1930), Nguyễn Ái Quốc - Hồ Chí Minh đã xác định phương hướng chiến lược của cách mạng Việt Nam là 'làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản'."
+  },
+  {
+    "id": "c3_sv_12",
+    "chapter": 3,
+    "question": "Việt Nam bắt đầu bước vào thời kỳ quá độ lên chủ nghĩa xã hội trên phạm vi cả nước vào thời điểm nào?",
+    "options": {
+      "A": "Năm 1945.",
+      "B": "Năm 1954.",
+      "C": "Năm 1975.",
+      "D": "Năm 1986."
+    },
+    "answer": "C",
+    "explanation": "Từ năm 1954, miền Bắc bước vào thời kỳ quá độ lên CNXH; sau Đại thắng mùa Xuân năm 1975, đất nước thống nhất, cả nước Việt Nam cùng bước vào thời kỳ quá độ lên chủ nghĩa xã hội."
+  },
+  {
+    "id": "c3_sv_13",
+    "chapter": 3,
+    "question": "Luận điểm của Đảng Cộng sản Việt Nam khẳng định nước ta chuyển sang \"thời kỳ phát triển mới - đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước\" được đề ra tại kỳ Đại hội nào?",
+    "options": {
+      "A": "Đại hội VI (năm 1986).",
+      "B": "Đại hội VIII (năm 1996).",
+      "C": "Đại hội IX (năm 2001).",
+      "D": "Đại hội X (năm 2006)."
+    },
+    "answer": "B",
+    "explanation": "Tại Đại hội VIII (năm 1996), Đảng ta nhận định nước ta đã ra khỏi khủng hoảng kinh tế - xã hội và khẳng định bước sang thời kỳ phát triển mới — đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
+  },
+  {
+    "id": "c3_sv_14",
+    "chapter": 3,
+    "question": "Nội dung nào dưới đây KHÔNG phải là một trong các mối quan hệ lớn được Đảng Cộng sản Việt Nam xác định trong Cương lĩnh (bổ sung, phát triển năm 2011) tại Đại hội XI?",
+    "options": {
+      "A": "Giữa đổi mới, ổn định và phát triển.",
+      "B": "Giữa đổi mới kinh tế và đổi mới chính trị.",
+      "C": "Giữa kinh tế thị trường và định hướng xã hội chủ nghĩa.",
+      "D": "Giữa giữ gìn bản sắc dân tộc và tiếp thu văn hóa cũ."
+    },
+    "answer": "D",
+    "explanation": "Theo Bài giảng Chương 3 (mục 3.3.2), Cương lĩnh 2011 (Đại hội XI) xác định 8 mối quan hệ lớn, trong đó có các quan hệ ở A, B, C; không có mối quan hệ giữa giữ gìn bản sắc dân tộc và tiếp thu văn hóa cũ."
+  },
+  {
+    "id": "c3_sv_15",
+    "chapter": 3,
+    "question": "Ai là người đưa ra tư tưởng \"độc lập dân tộc gắn liền với chủ nghĩa xã hội\" làm sợi chỉ đỏ xuyên suốt cách mạng Việt Nam?",
+    "options": {
+      "A": "Hồ Chí Minh.",
+      "B": "V.I. Lênin.",
+      "C": "C. Mác.",
+      "D": "Ph. Ăngghen."
+    },
+    "answer": "A",
+    "explanation": "Chủ tịch Hồ Chí Minh đã vận dụng sáng tạo chủ nghĩa Mác - Lênin vào thực tiễn Việt Nam, đề ra tư tưởng 'độc lập dân tộc gắn liền với chủ nghĩa xã hội' — đường lối nhất quán của cách mạng Việt Nam."
+  },
+  {
+    "id": "c3_sv_16",
+    "chapter": 3,
+    "question": "Đường lối đổi mới toàn diện đất nước được Đảng Cộng sản Việt Nam đề ra tại kỳ Đại hội nào?",
+    "options": {
+      "A": "Đại hội VI (năm 1986).",
+      "B": "Đại hội VII (năm 1991).",
+      "C": "Đại hội IX (năm 2001).",
+      "D": "Đại hội XI (năm 2011)."
+    },
+    "answer": "A",
+    "explanation": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng Cộng sản Việt Nam (năm 1986) đã khởi xướng đường lối đổi mới toàn diện đất nước, mở ra bước ngoặt lịch sử trong sự nghiệp xây dựng CNXH ở Việt Nam."
+  },
+  {
+    "id": "c3_sv_17",
+    "chapter": 3,
+    "question": "Năm mục tiêu tổng quát của chủ nghĩa xã hội Việt Nam \"Dân giàu, nước mạnh, dân chủ, công bằng, văn minh\" được Đảng ta chính thức xác định tại kỳ Đại hội nào?",
+    "options": {
+      "A": "Đại hội VI (năm 1986).",
+      "B": "Đại hội VII (năm 1991).",
+      "C": "Đại hội IX (năm 2001).",
+      "D": "Đại hội XI (năm 2011)."
+    },
+    "answer": "D",
+    "explanation": "Theo giáo trình Chương 3 (mục 3.2.1), tại Đại hội XI (năm 2011), Cương lĩnh (bổ sung, phát triển) đã chính thức xác định đặc trưng mục tiêu đầu tiên của CNXH Việt Nam là 'Dân giàu, nước mạnh, dân chủ, công bằng, văn minh'."
+  },
+  {
+    "id": "c4_sv_01",
+    "chapter": 4,
+    "question": "Luận điểm sau đây là của ai: \"Bước thứ nhất trong cuộc cách mạng công nhân là giai cấp vô sản biến thành giai cấp thống trị, là giành lấy dân chủ\"?",
+    "options": {
+      "A": "C. Mác và Ph. Ăngghen",
+      "B": "V.I. Lênin và J. Xtalin",
+      "C": "Chủ tịch Hồ Chí Minh",
+      "D": "C. Mác và V.I. Lênin"
+    },
+    "answer": "A",
+    "explanation": "Đây là luận điểm kinh điển của C. Mác và Ph. Ăngghen trong tác phẩm Tuyên ngôn của Đảng Cộng sản (1848) về mục tiêu giành chính quyền và thiết lập nền dân chủ vô sản."
+  },
+  {
+    "id": "c4_sv_02",
+    "chapter": 4,
+    "question": "Luận điểm: \"Chế độ dân chủ là chế độ thống trị của đa số đối với thiểu số (chứ không phải trái lại, như bọn tư bản vẫn mong muốn)\" là của nhà tư tưởng nào?",
+    "options": {
+      "A": "C. Mác",
+      "B": "V.I. Lênin",
+      "C": "Ph. Ăngghen",
+      "D": "Hồ Chí Minh"
+    },
+    "answer": "B",
+    "explanation": "Luận điểm này là của V.I. Lênin khi khẳng định bản chất chính trị của nền dân chủ xã hội chủ nghĩa là sự thống trị của đa số nhân dân lao động đối với thiểu số bóc lột."
+  },
+  {
+    "id": "c4_sv_03",
+    "chapter": 4,
+    "question": "Trong lịch sử phát triển của xã hội loài người, nền dân chủ nào dưới đây là nền dân chủ rộng rãi nhất?",
+    "options": {
+      "A": "Nền dân chủ nguyên thủy quân sự",
+      "B": "Nền dân chủ chiếm hữu nô lệ",
+      "C": "Nền dân chủ xã hội chủ nghĩa",
+      "D": "Nền dân chủ tư sản hiện đại"
+    },
+    "answer": "C",
+    "explanation": "Theo giáo trình và bài giảng Chương 4, dân chủ xã hội chủ nghĩa là nền dân chủ cao hơn về chất và rộng rãi nhất trong lịch sử vì thực hiện quyền lực, bảo vệ lợi ích cho đại đa số nhân dân lao động."
+  },
+  {
+    "id": "c4_sv_04",
+    "chapter": 4,
+    "question": "Luận điểm: \"Chế độ dân chủ vô sản so với bất cứ chế độ dân chủ tư sản nào, cũng dân chủ hơn gấp triệu lần\" là của ai?",
+    "options": {
+      "A": "C. Mác",
+      "B": "Ph. Ăngghen",
+      "C": "Hồ Chí Minh",
+      "D": "V.I. Lênin"
+    },
+    "answer": "D",
+    "explanation": "Đây là luận điểm của V.I. Lênin trong tác phẩm Cách mạng vô sản và tên phản bội Cauxky (1918), nhấn mạnh tính ưu việt về chất của dân chủ vô sản so với dân chủ tư sản."
+  },
+  {
+    "id": "c4_sv_05",
+    "chapter": 4,
+    "question": "Xã hội đầu tiên trong lịch sử nhân loại xuất hiện nhà nước dân chủ là xã hội nào?",
+    "options": {
+      "A": "Xã hội chiếm hữu nô lệ",
+      "B": "Xã hội cộng sản nguyên thủy",
+      "C": "Xã hội phong kiến trung cổ",
+      "D": "Xã hội tư bản chủ nghĩa"
+    },
+    "answer": "A",
+    "explanation": "Theo mục 1.1.2 giáo trình Chương 4, khi chế độ tư hữu và giai cấp ra đời, nền dân chủ chủ nô được tổ chức thành nhà nước — là nền dân chủ gắn với nhà nước đầu tiên trong lịch sử."
+  },
+  {
+    "id": "c4_sv_06",
+    "chapter": 4,
+    "question": "Điền cụm từ thích hợp vào dấu (...) để hoàn thiện luận điểm của C. Mác: \"Quyền không bao giờ có thể ở mức độ cao hơn chế độ (...) và sự phát triển văn hóa của xã hội do chế độ (...) đó quyết định\".",
+    "options": {
+      "A": "kinh tế, chính trị",
+      "B": "kinh tế, kinh tế",
+      "C": "chính trị, chính trị",
+      "D": "xã hội, chính trị"
+    },
+    "answer": "B",
+    "explanation": "Trong Phê phán Cương lĩnh Gôta (1875), C. Mác khẳng định cơ sở kinh tế quyết định trình độ thực hiện quyền và sự phát triển văn hóa của xã hội: \"chế độ kinh tế... do chế độ kinh tế đó quyết định\"."
+  },
+  {
+    "id": "c4_sv_07",
+    "chapter": 4,
+    "question": "Trong lý luận Chủ nghĩa xã hội khoa học, khái niệm \"dân chủ xã hội chủ nghĩa\" đồng nghĩa với khái niệm nào dưới đây?",
+    "options": {
+      "A": "Dân chủ nguyên thủy",
+      "B": "Dân chủ chiếm hữu nô lệ",
+      "C": "Dân chủ vô sản",
+      "D": "Dân chủ tư sản"
+    },
+    "answer": "C",
+    "explanation": "Theo mục 1.1.2 giáo trình và mục 4.1.1 bài giảng Chương 4, sau Cách mạng Tháng Mười Nga (1917), giai cấp công nhân thiết lập nền dân chủ vô sản, còn gọi là dân chủ xã hội chủ nghĩa."
+  },
+  {
+    "id": "c4_sv_08",
+    "chapter": 4,
+    "question": "Luận điểm: \"Trước hết cán bộ, đảng viên, đoàn viên, phải làm đầu tàu gương mẫu..., làm sao cho nhân dân biết hưởng quyền dân chủ, biết dùng quyền dân chủ của mình, dám nói, dám làm\" là của ai?",
+    "options": {
+      "A": "Đồng chí Trường Chinh",
+      "B": "Đồng chí Lê Duẩn",
+      "C": "Đồng chí Lê Khả Phiêu",
+      "D": "Chủ tịch Hồ Chí Minh"
+    },
+    "answer": "D",
+    "explanation": "Đây là lời căn dặn của Chủ tịch Hồ Chí Minh nhằm đề cao vai trò gương mẫu của cán bộ, đảng viên trong việc hướng dẫn và bảo đảm để nhân dân thực thi quyền dân chủ trên thực tế."
+  },
+  {
+    "id": "c4_sv_09",
+    "chapter": 4,
+    "question": "Phương châm \"Dân biết, dân bàn, dân làm, dân kiểm tra\" được Đảng Cộng sản Việt Nam đề cập lần đầu tiên tại Đại hội nào?",
+    "options": {
+      "A": "Đại hội VI (năm 1986)",
+      "B": "Đại hội VII (năm 1991)",
+      "C": "Đại hội VIII (năm 1996)",
+      "D": "Đại hội IX (năm 2001)"
+    },
+    "answer": "A",
+    "explanation": "Tại Đại hội VI (năm 1986), cùng với tư tưởng \"lấy dân làm gốc\", Đảng ta đã nêu phương châm \"Dân biết, dân bàn, dân làm, dân kiểm tra\" để phát huy quyền làm chủ của nhân dân."
+  },
+  {
+    "id": "c4_sv_10",
+    "chapter": 4,
+    "question": "Điền cụm từ thích hợp vào dấu (...) để hoàn thiện luận điểm của Chủ tịch Hồ Chí Minh: \"(...) là chìa khóa vạn năng có thể giải quyết mọi khó khăn\".",
+    "options": {
+      "A": "Lý thuyết dân chủ",
+      "B": "Thực hành dân chủ",
+      "C": "Khát vọng dân chủ",
+      "D": "Phát triển dân chủ"
+    },
+    "answer": "B",
+    "explanation": "Chủ tịch Hồ Chí Minh nhấn mạnh \"Thực hành dân chủ là cái chìa khóa vạn năng có thể giải quyết mọi khó khăn\", khẳng định dân chủ phải được thực thi thiết thực trong đời sống."
+  },
+  {
+    "id": "c4_sv_11",
+    "chapter": 4,
+    "question": "Điền các cụm từ còn thiếu vào quan điểm của Đảng Cộng sản Việt Nam: \"Dân chủ gắn liền với (...) xã hội phải được thực hiện trong thực tế cuộc sống trên tất cả các lĩnh vực chính trị, kinh tế, văn hóa, xã hội thông qua hoạt động của nhà nước do nhân dân cử ra và bằng các hình thức dân chủ (...)\".",
+    "options": {
+      "A": "bình đẳng; trực tiếp",
+      "B": "công bằng; gián tiếp",
+      "C": "công bằng; trực tiếp",
+      "D": "bình đẳng; gián tiếp"
+    },
+    "answer": "C",
+    "explanation": "Theo mục 1.1.1 giáo trình Chương 4, Đảng khẳng định dân chủ gắn liền với công bằng xã hội, được thực hiện thông qua hoạt động của nhà nước do nhân dân cử ra và bằng các hình thức dân chủ trực tiếp."
+  },
+  {
+    "id": "c4_sv_12",
+    "chapter": 4,
+    "question": "Đảng Cộng sản Việt Nam lần đầu tiên bổ sung yếu tố \"dân chủ\" vào hệ mục tiêu tổng quát của cách mạng nước ta (\"dân giàu, nước mạnh, xã hội công bằng, dân chủ, văn minh\") tại Đại hội nào?",
+    "options": {
+      "A": "Đại hội VII (năm 1991)",
+      "B": "Đại hội VIII (năm 1996)",
+      "C": "Đại hội X (năm 2006)",
+      "D": "Đại hội IX (năm 2001)"
+    },
+    "answer": "D",
+    "explanation": "Tại Đại hội IX (năm 2001), Đảng ta chính thức bổ sung thành tố \"dân chủ\" vào mục tiêu tổng quát, hình thành công thức \"dân giàu, nước mạnh, xã hội công bằng, dân chủ, văn minh\"."
+  },
+  {
+    "id": "c4_sv_13",
+    "chapter": 4,
+    "question": "Đại hội nào của Đảng Cộng sản Việt Nam khẳng định rõ: \"Dân chủ xã hội chủ nghĩa vừa là mục tiêu, vừa là động lực của công cuộc đổi mới\"?",
+    "options": {
+      "A": "Đại hội X (năm 2006)",
+      "B": "Đại hội XI (năm 2011)",
+      "C": "Đại hội XII (năm 2016)",
+      "D": "Đại hội XIII (năm 2021)"
+    },
+    "answer": "A",
+    "explanation": "Văn kiện Đại hội X (năm 2006) của Đảng xác định rõ dân chủ xã hội chủ nghĩa vừa là mục tiêu, vừa là động lực của công cuộc đổi mới, xây dựng và bảo vệ Tổ quốc."
+  },
+  {
+    "id": "c4_sv_14",
+    "chapter": 4,
+    "question": "Đại hội nào của Đảng Cộng sản Việt Nam nhấn mạnh định hướng lớn: \"Thực hành và phát huy rộng rãi dân chủ xã hội chủ nghĩa, quyền làm chủ và vai trò tự quản của nhân dân\"?",
+    "options": {
+      "A": "Đại hội X (năm 2006)",
+      "B": "Đại hội XIII (năm 2021)",
+      "C": "Đại hội XI (năm 2011)",
+      "D": "Đại hội XII (năm 2016)"
+    },
+    "answer": "B",
+    "explanation": "Văn kiện Đại hội XIII (năm 2021) xác định một trong các định hướng phát triển đất nước giai đoạn 2021 - 2030 là thực hành và phát huy rộng rãi dân chủ xã hội chủ nghĩa, quyền làm chủ và vai trò tự quản của nhân dân."
+  },
+  {
+    "id": "c4_sv_15",
+    "chapter": 4,
+    "question": "Quan điểm: \"Phát huy dân chủ xã hội chủ nghĩa, bảo đảm quyền làm chủ của nhân dân. Tiếp tục cụ thể hóa, hoàn thiện thể chế thực hành dân chủ theo tinh thần Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (Bổ sung, phát triển năm 2011) và Hiến pháp năm 2013, bảo đảm tất cả quyền lực nhà nước thuộc về nhân dân\" được thể hiện tại Đại hội nào?",
+    "options": {
+      "A": "Đại hội X (năm 2006)",
+      "B": "Đại hội XI (năm 2011)",
+      "C": "Đại hội XIII (năm 2021)",
+      "D": "Đại hội XII (năm 2016)"
+    },
+    "answer": "C",
+    "explanation": "Đây là quan điểm chỉ đạo trong Văn kiện Đại hội XIII (năm 2021) về tiếp tục cụ thể hóa, hoàn thiện thể chế thực hành dân chủ theo Cương lĩnh (bổ sung, phát triển năm 2011) và Hiến pháp năm 2013."
+  },
+  {
+    "id": "c4_sv_16",
+    "chapter": 4,
+    "question": "Điền cụm từ thích hợp vào dấu (...) để hoàn thiện quan điểm của Đảng Cộng sản Việt Nam tại Đại hội XIII: \"(...) quyền con người, quyền và nghĩa vụ của công dân theo Hiến pháp năm 2013; gắn quyền công dân với nghĩa vụ và trách nhiệm công dân đối với xã hội\".",
+    "options": {
+      "A": "Nhận thức, thực hiện, bảo vệ",
+      "B": "Tôn trọng, thực hiện, phát triển",
+      "C": "Nhận thức, thực hiện, bảo đảm",
+      "D": "Tôn trọng, bảo đảm, bảo vệ"
+    },
+    "answer": "D",
+    "explanation": "Văn kiện Đại hội XIII khẳng định yêu cầu \"Tôn trọng, bảo đảm, bảo vệ quyền con người, quyền và nghĩa vụ của công dân theo Hiến pháp năm 2013\", gắn liền quyền với nghĩa vụ và trách nhiệm công dân."
+  },
+  {
+    "id": "c4_sv_17",
+    "chapter": 4,
+    "question": "Trong xã hội có sự phân chia giai cấp, nhà nước luôn mang bản chất của giai cấp nào?",
+    "options": {
+      "A": "Giai cấp thống trị xã hội",
+      "B": "Giai cấp đông đảo nhất xã hội",
+      "C": "Giai cấp có trình độ cao nhất",
+      "D": "Giai cấp có tinh thần cách mạng"
+    },
+    "answer": "A",
+    "explanation": "Theo quan điểm của chủ nghĩa Mác - Lênin (mục 4.1.1 và 4.2.1 bài giảng Chương 4), trong xã hội có giai cấp, nhà nước là công cụ quyền lực chính trị và luôn mang bản chất của giai cấp thống trị."
+  },
+  {
+    "id": "c4_sv_18",
+    "chapter": 4,
+    "question": "Nguyên nhân sâu xa và trực tiếp dẫn tới sự xuất hiện của nhà nước trong lịch sử xã hội loài người là gì?",
+    "options": {
+      "A": "Sự xuất hiện của phân công lao động tự nhiên",
+      "B": "Sự xuất hiện của chế độ tư hữu và phân chia giai cấp",
+      "C": "Sự gia tăng dân số và mở rộng giao lưu thương mại",
+      "D": "Sự ra đời của tôn giáo và luật tục cộng đồng cổ đại"
+    },
+    "answer": "B",
+    "explanation": "Khi lực lượng sản xuất phát triển dẫn đến chế độ tư hữu và sự phân chia xã hội thành các giai cấp đối kháng không thể điều hòa, nhà nước ra đời để duy trì trật tự theo ý chí giai cấp thống trị."
+  },
+  {
+    "id": "c4_sv_19",
+    "chapter": 4,
+    "question": "Kiểu nhà nước nào xuất hiện sớm nhất trong lịch sử xã hội loài người?",
+    "options": {
+      "A": "Nhà nước phong kiến",
+      "B": "Nhà nước tư sản",
+      "C": "Nhà nước chủ nô",
+      "D": "Nhà nước vô sản"
+    },
+    "answer": "C",
+    "explanation": "Cùng với sự tan rã của chế độ cộng sản nguyên thủy và sự ra đời của chế độ chiếm hữu nô lệ, nhà nước chủ nô là kiểu nhà nước đầu tiên xuất hiện trong lịch sử."
+  },
+  {
+    "id": "c4_sv_20",
+    "chapter": 4,
+    "question": "Luận điểm: \"Bất cứ một nhà nước nào cũng có nghĩa là dùng bạo lực; nhưng toàn bộ sự khác nhau là dùng bạo lực đối với những người bị bóc lột hay đối với kẻ bóc lột\" là của ai?",
+    "options": {
+      "A": "C. Mác",
+      "B": "Ph. Ăngghen",
+      "C": "J. Xtalin",
+      "D": "V.I. Lênin"
+    },
+    "answer": "D",
+    "explanation": "Đây là luận điểm của V.I. Lênin phân biệt bản chất giữa nhà nước bóc lột (dùng bạo lực trấn áp đa số nhân dân lao động) với nhà nước xã hội chủ nghĩa (trấn áp thiểu số bóc lột chống đối)."
+  },
+  {
+    "id": "c4_sv_21",
+    "chapter": 4,
+    "question": "Trong lý luận của chủ nghĩa Mác - Lênin, cụm từ \"Nhà nước kiểu mới\" là tên gọi dùng để chỉ kiểu nhà nước nào?",
+    "options": {
+      "A": "Nhà nước vô sản",
+      "B": "Nhà nước tư sản",
+      "C": "Nhà nước phong kiến",
+      "D": "Nhà nước chủ nô"
+    },
+    "answer": "A",
+    "explanation": "Nhà nước xã hội chủ nghĩa (nhà nước vô sản) được gọi là \"nhà nước kiểu mới\" vì mang bản chất giai cấp công nhân, phục vụ đại đa số nhân dân lao động và không còn là nhà nước bóc lột theo nguyên nghĩa cũ."
+  },
+  {
+    "id": "c4_sv_22",
+    "chapter": 4,
+    "question": "Chức năng trấn áp bằng bạo lực của nhà nước xã hội chủ nghĩa trong thời kỳ quá độ lên chủ nghĩa xã hội được hiểu là gì?",
+    "options": {
+      "A": "Sự trấn áp của thiểu số nắm tư liệu sản xuất đối với đại đa số nhân dân lao động bị bóc lột",
+      "B": "Sự trấn áp của giai cấp công nhân và nhân dân lao động đối với giai cấp bóc lột bị lật đổ và phần tử chống đối",
+      "C": "Sự trấn áp của đội ngũ cán bộ quản lý hành chính đối với mọi giai cấp và tầng lớp xã hội",
+      "D": "Sự trấn áp của lực lượng lao động có trình độ kỹ thuật cao đối với lực lượng lao động thủ công"
+    },
+    "answer": "B",
+    "explanation": "Theo mục 2.1.2 giáo trình Chương 4, sự thống trị chính trị của nhà nước xã hội chủ nghĩa là sự thống trị, trấn áp của đa số nhân dân lao động đối với thiểu số giai cấp bóc lột đã bị lật đổ và các phần tử chống đối."
+  },
+  {
+    "id": "c4_sv_23",
+    "chapter": 4,
+    "question": "Chức năng xã hội chủ yếu (tổ chức và xây dựng) của nhà nước xã hội chủ nghĩa hướng tới mục tiêu cốt lõi nào?",
+    "options": {
+      "A": "Duy trì ổn định trật tự bằng biện pháp cưỡng chế hành chính",
+      "B": "Mở rộng riêng lĩnh vực giáo dục để nâng cao trình độ dân trí",
+      "C": "Cải tạo xã hội cũ và xây dựng thành công chủ nghĩa xã hội",
+      "D": "Tập trung toàn bộ nguồn lực cho hoạt động đối ngoại quốc tế"
+    },
+    "answer": "C",
+    "explanation": "Theo mục 2.1.3 giáo trình Chương 4, bên cạnh chức năng giai cấp (trấn áp), chức năng xã hội (tổ chức và xây dựng) của nhà nước xã hội chủ nghĩa có nhiệm vụ trọng tâm là cải tạo xã hội cũ, xây dựng xã hội mới."
+  },
+  {
+    "id": "c4_sv_24",
+    "chapter": 4,
+    "question": "Điền cụm từ thích hợp vào dấu (...) để hoàn thiện luận điểm của C. Mác: \"Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội nọ sang xã hội kia. Thích ứng với thời kỳ ấy không thể là cái gì khác hơn là nền chuyên chính cách mạng của (...)\".",
+    "options": {
+      "A": "giai cấp chủ nô",
+      "B": "giai cấp địa chủ",
+      "C": "giai cấp tư sản",
+      "D": "giai cấp vô sản"
+    },
+    "answer": "D",
+    "explanation": "Trong tác phẩm Phê phán Cương lĩnh Gôta (1875), C. Mác khẳng định nhà nước trong thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản tất yếu là nền chuyên chính cách mạng của giai cấp vô sản."
+  },
+  {
+    "id": "c4_sv_25",
+    "chapter": 4,
+    "question": "Thuật ngữ và chủ trương xây dựng \"Nhà nước pháp quyền Việt Nam của nhân dân, do nhân dân, vì nhân dân\" được Đảng ta chính thức đưa vào văn kiện đại hội/hội nghị toàn quốc lần đầu tiên tại đâu?",
+    "options": {
+      "A": "Hội nghị đại biểu toàn quốc giữa nhiệm kỳ khóa VII (năm 1994)",
+      "B": "Hội nghị Ban Chấp hành Trung ương lần thứ 3 khóa VI (năm 1987)",
+      "C": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng (năm 1986)",
+      "D": "Đại hội đại biểu toàn quốc lần thứ VII của Đảng (năm 1991)"
+    },
+    "answer": "A",
+    "explanation": "Tại Hội nghị đại biểu toàn quốc giữa nhiệm kỳ khóa VII (tháng 1/1994), Đảng ta lần đầu tiên chính thức đưa chủ trương xây dựng Nhà nước pháp quyền Việt Nam của nhân dân, do nhân dân, vì nhân dân vào văn kiện toàn quốc."
+  },
+  {
+    "id": "c4_sv_26",
+    "chapter": 4,
+    "question": "\"Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân dưới sự lãnh đạo của Đảng Cộng sản\" lần đầu tiên được Đảng ta bổ sung thành một đặc trưng cơ bản của chủ nghĩa xã hội ở Việt Nam tại Đại hội nào?",
+    "options": {
+      "A": "Đại hội IX (năm 2001)",
+      "B": "Đại hội X (năm 2006)",
+      "C": "Đại hội XII (năm 2016)",
+      "D": "Đại hội XIII (năm 2021)"
+    },
+    "answer": "B",
+    "explanation": "Tại Đại hội X (năm 2006), Đảng ta bổ sung từ 6 lên 8 đặc trưng của chủ nghĩa xã hội ở Việt Nam, lần đầu tiên khẳng định đặc trưng có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân."
+  },
+  {
+    "id": "c4_sv_27",
+    "chapter": 4,
+    "question": "Tổ chức nào giữ vai trò trụ cột trong hệ thống chính trị xã hội chủ nghĩa ở Việt Nam hiện nay?",
+    "options": {
+      "A": "Tổng Liên đoàn Lao động Việt Nam",
+      "B": "Mặt trận Tổ quốc Việt Nam các cấp",
+      "C": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "D": "Hội Liên hiệp Phụ nữ và các đoàn thể nhân dân"
+    },
+    "answer": "C",
+    "explanation": "Trong hệ thống chính trị Việt Nam, Đảng Cộng sản Việt Nam là hạt nhân lãnh đạo, còn Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam đóng vai trò trụ cột, là công cụ chủ yếu thực thi quyền lực của nhân dân."
+  },
+  {
+    "id": "c4_sv_28",
+    "chapter": 4,
+    "question": "Quan điểm của Đảng Cộng sản Việt Nam: \"Quyền lực nhà nước là thống nhất, có sự phân công rành mạch, phối hợp chặt chẽ và tăng cường kiểm soát quyền lực nhà nước\" được nhấn mạnh tại Đại hội nào?",
+    "options": {
+      "A": "Đại hội X (năm 2006)",
+      "B": "Đại hội XI (năm 2011)",
+      "C": "Đại hội XII (năm 2016)",
+      "D": "Đại hội XIII (năm 2021)"
+    },
+    "answer": "D",
+    "explanation": "Văn kiện Đại hội XIII (năm 2021) đã phát triển nguyên tắc tổ chức quyền lực nhà nước với điểm mới nhấn mạnh \"phân công rành mạch, phối hợp chặt chẽ và tăng cường kiểm soát quyền lực nhà nước\"."
+  },
+  {
+    "id": "c5_sv_01",
+    "chapter": 5,
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, yếu tố giữ vai trò quyết định đến sự biến đổi cơ cấu xã hội là:",
+    "options": {
+      "A": "Đấu tranh chính trị xã hội",
+      "B": "Đời sống tinh thần xã hội",
+      "C": "Hoạt động cải tạo xã hội",
+      "D": "Sản xuất kinh tế"
+    },
+    "answer": "D",
+    "explanation": "Ph.Ăngghen chỉ rõ (Bài giảng CNXHKH, mục 5.1.2): trong mọi thời đại lịch sử, cơ cấu xã hội tất yếu phải do sản xuất kinh tế mà ra; sản xuất kinh tế quyết định sự biến đổi cơ cấu xã hội."
+  },
+  {
+    "id": "c5_sv_02",
+    "chapter": 5,
+    "question": "Căn cứ cơ bản để xây dựng chính sách phát triển kinh tế, văn hóa, xã hội của mỗi xã hội trong từng giai đoạn lịch sử cụ thể là:",
+    "options": {
+      "A": "Cơ cấu xã hội - nghề nghiệp",
+      "B": "Cơ cấu xã hội - giai cấp",
+      "C": "Cơ cấu xã hội - tôn giáo",
+      "D": "Cơ cấu xã hội - lao động"
+    },
+    "answer": "B",
+    "explanation": "Giáo trình CNXHKH (mục 1.1.2) khẳng định: cơ cấu xã hội - giai cấp là căn cứ cơ bản để từ đó xây dựng chính sách phát triển kinh tế, văn hóa, xã hội của mỗi xã hội trong từng giai đoạn lịch sử cụ thể."
+  },
+  {
+    "id": "c5_sv_03",
+    "chapter": 5,
+    "question": "Lực lượng giữ vai trò chủ đạo trong cơ cấu xã hội - giai cấp ở thời kỳ quá độ lên chủ nghĩa xã hội là:",
+    "options": {
+      "A": "Giai cấp công nhân",
+      "B": "Giai cấp nông dân",
+      "C": "Tầng lớp trí thức",
+      "D": "Tầng lớp thanh niên"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.2), trong cơ cấu xã hội - giai cấp thời kỳ quá độ lên CNXH, giai cấp công nhân — lực lượng tiêu biểu cho phương thức sản xuất mới — giữ vai trò chủ đạo, tiên phong."
+  },
+  {
+    "id": "c5_sv_04",
+    "chapter": 5,
+    "question": "Cơ sở quan trọng và quyết định nhất của khối liên minh giữa giai cấp công nhân với các giai cấp, tầng lớp xã hội khác trong thời kỳ quá độ lên chủ nghĩa xã hội là:",
+    "options": {
+      "A": "Thống nhất về trình độ học vấn",
+      "B": "Thống nhất về bản sắc văn hóa",
+      "C": "Thống nhất về lợi ích cơ bản",
+      "D": "Thống nhất về tổ chức chính trị"
+    },
+    "answer": "C",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2), khối liên minh giai cấp, tầng lớp hình thành xuất phát từ nhu cầu và sự thống nhất về lợi ích cơ bản của các chủ thể trong quá trình xây dựng chủ nghĩa xã hội."
+  },
+  {
+    "id": "c5_sv_05",
+    "chapter": 5,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của V.I. Lênin: \"Trong thời đại chuyên chính vô sản ... vẫn tồn tại, nhưng bộ mặt của mỗi một giai cấp đều có thay đổi, quan hệ qua lại giữa các giai cấp cũng biến đổi. Cuộc đấu tranh giai cấp chưa chấm dứt dưới thời chuyên chính vô sản, nó chỉ diễn biến ra dưới những hình thức khác mà thôi\".",
+    "options": {
+      "A": "Các dân tộc",
+      "B": "Các giai cấp",
+      "C": "Các tầng lớp",
+      "D": "Các tôn giáo"
+    },
+    "answer": "B",
+    "explanation": "V.I. Lênin khẳng định trong thời đại chuyên chính vô sản (thời kỳ quá độ lên CNXH), các giai cấp vẫn tồn tại nhưng địa vị, bộ mặt và quan hệ qua lại giữa chúng biến đổi, đấu tranh giai cấp diễn ra dưới hình thức mới."
+  },
+  {
+    "id": "c5_sv_06",
+    "chapter": 5,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của V.I. Lênin: \"Nếu không liên minh với ... thì không thể có được chính quyền của giai cấp vô sản, không thể nghĩ được đến việc duy trì chính quyền đó\".",
+    "options": {
+      "A": "Thanh niên",
+      "B": "Trí thức",
+      "C": "Thợ thủ công",
+      "D": "Nông dân"
+    },
+    "answer": "D",
+    "explanation": "Giáo trình CNXHKH (mục 2) trích dẫn V.I. Lênin nhấn mạnh: liên minh công - nông là vấn đề mang tính nguyên tắc; nếu không liên minh với nông dân thì không thể có và duy trì chính quyền của giai cấp vô sản."
+  },
+  {
+    "id": "c5_sv_07",
+    "chapter": 5,
+    "question": "Câu nói: \"Chuyên chính vô sản là một hình thức đặc biệt của liên minh giai cấp giữa giai cấp vô sản, đội tiền phong của những người lao động với đông đảo những tầng lớp lao động không phải vô sản\" là của ai?",
+    "options": {
+      "A": "C. Mác",
+      "B": "Ph. Ăngghen",
+      "C": "V.I. Lênin",
+      "D": "Hồ Chí Minh"
+    },
+    "answer": "C",
+    "explanation": "Bài giảng CNXHKH (mục 5.2.1) trích dẫn luận điểm này từ V.I. Lênin Toàn tập, tập 38, khẳng định chuyên chính vô sản là hình thức đặc biệt của liên minh giai cấp trong suốt quá trình xây dựng CNXH."
+  },
+  {
+    "id": "c5_sv_08",
+    "chapter": 5,
+    "question": "Luận điểm: \"Ở nước nông nghiệp mà chưa có dự trữ lương thực và năng lượng thì không thể xây dựng nền công nghiệp hiện đại\" là của ai?",
+    "options": {
+      "A": "V.I. Lênin",
+      "B": "Ph. Ăngghen",
+      "C": "C. Mác",
+      "D": "J. Xtalin"
+    },
+    "answer": "A",
+    "explanation": "Đây là luận điểm của V.I. Lênin khi phân tích tính tất yếu kinh tế của liên minh công - nông trong thời kỳ quá độ lên CNXH ở nước nông nghiệp, nhấn mạnh sự gắn bó giữa nông nghiệp và công nghiệp."
+  },
+  {
+    "id": "c5_sv_09",
+    "chapter": 5,
+    "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, giai cấp công nhân liên minh với các giai cấp, tầng lớp xã hội khác trên những lĩnh vực nào?",
+    "options": {
+      "A": "Chỉ giới hạn trong lĩnh vực kinh tế và sản xuất hàng hóa",
+      "B": "Trên các lĩnh vực kinh tế, chính trị, văn hóa - xã hội",
+      "C": "Chỉ tập trung trong lĩnh vực văn hóa, tư tưởng và giáo dục",
+      "D": "Chỉ thực hiện trong lĩnh vực an ninh, quốc phòng và đối ngoại"
+    },
+    "answer": "B",
+    "explanation": "Theo Giáo trình CNXHKH (mục 3.2.1), nội dung của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH được thực hiện toàn diện trên ba lĩnh vực cơ bản: kinh tế, chính trị và văn hóa - xã hội."
+  },
+  {
+    "id": "c5_sv_10",
+    "chapter": 5,
+    "question": "Yếu tố giữ vai trò quyết định đến sự liên minh chặt chẽ, lâu dài giữa giai cấp công nhân với giai cấp nông dân và tầng lớp trí thức là:",
+    "options": {
+      "A": "Yêu cầu khách quan của cuộc đấu tranh giải phóng dân tộc trước đây",
+      "B": "Mong muốn chủ quan và nỗ lực đơn phương của bản thân giai cấp công nhân",
+      "C": "Ưu tiên đặt lợi ích kinh tế của tầng lớp trí thức lên vị trí cao nhất",
+      "D": "Thống nhất lợi ích cơ bản giữa ba giai tầng và với lợi ích dân tộc"
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2 và 3.2), sự thống nhất về lợi ích cơ bản giữa công nhân, nông dân, trí thức gắn liền với lợi ích chung của dân tộc là nhân tố quyết định sự bền chặt, lâu dài của khối liên minh."
+  },
+  {
+    "id": "c5_sv_11",
+    "chapter": 5,
+    "question": "Câu nói: \"Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại\" là của ai?",
+    "options": {
+      "A": "Ph. Ăngghen",
+      "B": "C. Mác",
+      "C": "V.I. Lênin",
+      "D": "J. Xtalin"
+    },
+    "answer": "C",
+    "explanation": "V.I. Lênin đã phát triển khẩu hiệu của C. Mác và Ph. Ăngghen thành \"Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại\", mở rộng khối liên minh cách mạng trong thời đại đế quốc chủ nghĩa."
+  },
+  {
+    "id": "c5_sv_12",
+    "chapter": 5,
+    "question": "Trong cơ cấu xã hội - giai cấp ở Việt Nam thời kỳ đổi mới, đã xuất hiện thêm lực lượng xã hội mới nào sau đây?",
+    "options": {
+      "A": "Đội ngũ doanh nhân",
+      "B": "Đội ngũ trí thức",
+      "C": "Giai cấp nông dân",
+      "D": "Tầng lớp thợ thủ công"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 3.1), từ sau Đại hội VI (1986), cơ cấu xã hội - giai cấp Việt Nam chuyển từ đơn giản (công nhân, nông dân, trí thức) sang đa dạng, xuất hiện các tầng lớp mới như đội ngũ doanh nhân."
+  },
+  {
+    "id": "c5_sv_13",
+    "chapter": 5,
+    "question": "Nghị quyết \"Về xây dựng đội ngũ trí thức trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước\" được Đảng Cộng sản Việt Nam ban hành tại:",
+    "options": {
+      "A": "Hội nghị TW8 khóa X",
+      "B": "Hội nghị TW7 khóa X",
+      "C": "Hội nghị TW9 khóa X",
+      "D": "Hội nghị TW10 khóa X"
+    },
+    "answer": "B",
+    "explanation": "Nghị quyết số 27-NQ/TW ngày 6/8/2008 về xây dựng đội ngũ trí thức trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước được ban hành tại Hội nghị Trung ương 7 khóa X."
+  },
+  {
+    "id": "c5_sv_14",
+    "chapter": 5,
+    "question": "Hiện nay, giai cấp, tầng lớp nào không còn tồn tại trong cơ cấu xã hội - giai cấp ở Việt Nam?",
+    "options": {
+      "A": "Thanh niên",
+      "B": "Nông dân",
+      "C": "Địa chủ",
+      "D": "Thợ thủ công"
+    },
+    "answer": "C",
+    "explanation": "Sau thắng lợi của cách mạng dân tộc dân chủ nhân dân và cải cách ruộng đất, giai cấp địa chủ phong kiến đã bị xóa bỏ và không còn tồn tại trong cơ cấu xã hội - giai cấp ở Việt Nam hiện nay."
+  },
+  {
+    "id": "c5_sv_15",
+    "chapter": 5,
+    "question": "Quan điểm về liên minh giữa giai cấp công nhân với giai cấp nông dân và tầng lớp trí thức được Đảng Cộng sản Việt Nam nêu ra từ Đại hội nào?",
+    "options": {
+      "A": "Đại hội II (năm 1951)",
+      "B": "Đại hội III (năm 1960)",
+      "C": "Đại hội VI (năm 1986)",
+      "D": "Đại hội VII (năm 1991)"
+    },
+    "answer": "A",
+    "explanation": "Tại Đại hội đại biểu toàn quốc lần thứ II (tháng 2/1951), Chính cương Đảng Lao động Việt Nam lần đầu tiên chính thức xác định nền tảng của khối đại đoàn kết là liên minh công nhân, nông dân và lao động trí óc (trí thức)."
+  },
+  {
+    "id": "c5_sv_16",
+    "chapter": 5,
+    "question": "Luận điểm sau là của ai? \"Chỉ có khối liên minh công nông do giai cấp công nhân lãnh đạo mới có thể kiên quyết và triệt để đánh đổ các thế lực phản động, giành lấy và củng cố chính quyền của nhân dân lao động, hoàn thành nhiệm vụ lịch sử của cách mạng dân tộc, dân chủ và tiến lên chủ nghĩa xã hội\".",
+    "options": {
+      "A": "Trần Phú",
+      "B": "Trường Chinh",
+      "C": "Nguyễn Phú Trọng",
+      "D": "Hồ Chí Minh"
+    },
+    "answer": "D",
+    "explanation": "Đây là luận điểm của Chủ tịch Hồ Chí Minh khẳng định vai trò quyết định của khối liên minh công - nông do giai cấp công nhân lãnh đạo trong cách mạng dân tộc dân chủ và tiến lên chủ nghĩa xã hội ở Việt Nam."
+  },
+  {
+    "id": "c5_sv_17",
+    "chapter": 5,
+    "question": "Thực hiện đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước gắn với phát triển kinh tế tri thức theo định hướng xã hội chủ nghĩa ở Việt Nam là nội dung của liên minh giữa giai cấp công nhân với các giai cấp, tầng lớp xã hội:",
+    "options": {
+      "A": "Trên lĩnh vực kinh tế",
+      "B": "Trên lĩnh vực chính trị",
+      "C": "Trên lĩnh vực văn hóa - tư tưởng",
+      "D": "Trên lĩnh vực xã hội"
+    },
+    "answer": "A",
+    "explanation": "Theo Bài giảng CNXHKH (mục 5.3.2a), đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước gắn với phát triển kinh tế tri thức là nhiệm vụ xuyên suốt thuộc nội dung kinh tế của khối liên minh ở Việt Nam."
+  },
+  {
+    "id": "c5_sv_18",
+    "chapter": 5,
+    "question": "Thực hiện liên minh về xã hội giữa giai cấp công nhân với các giai cấp, tầng lớp xã hội trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là:",
+    "options": {
+      "A": "Phát triển kinh tế thị trường, không ngừng cải thiện đời sống vật chất cho nhân dân",
+      "B": "Thực hiện xóa đói giảm nghèo, chính sách an sinh xã hội và nâng cao dân trí",
+      "C": "Tiếp thu văn hóa nhân loại, bảo tồn bản sắc dân tộc và nâng cao đời sống tinh thần",
+      "D": "Nâng cao ý thức cảnh giác cách mạng và bản lĩnh chính trị cho các giai cấp, tầng lớp"
+    },
+    "answer": "B",
+    "explanation": "Theo Giáo trình CNXHKH (mục 3.2.1), nội dung văn hóa - xã hội của liên minh ở Việt Nam về mặt xã hội bao gồm xóa đói giảm nghèo, thực hiện tốt các chính sách xã hội, an sinh xã hội và nâng cao dân trí."
+  },
+  {
+    "id": "c6_sv_01",
+    "chapter": 6,
+    "question": "Sắp xếp đúng trình tự phát triển của các hình thức cộng đồng người trong lịch sử:",
+    "options": {
+      "A": "Thị tộc, bộ lạc, bộ tộc, dân tộc",
+      "B": "Thị tộc, bộ tộc, bộ lạc, dân tộc",
+      "C": "Bộ lạc, bộ tộc, thị tộc, dân tộc",
+      "D": "Bộ lạc, thị tộc, bộ tộc, dân tộc"
+    },
+    "answer": "A",
+    "explanation": "Theo chủ nghĩa Mác - Lênin, lịch sử phát triển các hình thức cộng đồng người trải qua trình tự từ thấp đến cao: thị tộc → bộ lạc → bộ tộc → dân tộc."
+  },
+  {
+    "id": "c6_sv_02",
+    "chapter": 6,
+    "question": "Cơ sở tạo nên sự khác nhau trong quá trình hình thành dân tộc ở phương Tây và phương Đông dựa trên:",
+    "options": {
+      "A": "Sự khác nhau về quy mô dân cư và diện tích lãnh thổ cư trú",
+      "B": "Sự khác nhau về yếu tố kinh tế, xã hội và ý thức tộc người",
+      "C": "Sự khác nhau về vị trí địa lý, khí hậu và điều kiện tự nhiên",
+      "D": "Sự khác nhau về mật độ dân cư và mức độ giao lưu ngôn ngữ"
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng CNXHKH, dân tộc phương Tây gắn liền với phương thức sản xuất tư bản chủ nghĩa, còn phương Đông hình thành trên nền tảng văn hóa, tâm lý dân tộc chín muồi cùng điều kiện kinh tế - xã hội đặc thù."
+  },
+  {
+    "id": "c6_sv_03",
+    "chapter": 6,
+    "question": "Yếu tố đóng vai trò quyết định đến việc hình thành dân tộc ở phương Tây là:",
+    "options": {
+      "A": "Sự xuất hiện của phương thức sản xuất cộng sản nguyên thủy",
+      "B": "Sự xuất hiện của phương thức sản xuất chiếm hữu nô lệ",
+      "C": "Sự xuất hiện của phương thức sản xuất tư bản chủ nghĩa",
+      "D": "Sự xuất hiện của phương thức sản xuất phong kiến"
+    },
+    "answer": "C",
+    "explanation": "Theo Bài giảng CNXHKH (mục 6.1.1), ở phương Tây, dân tộc xuất hiện gắn liền với sự hình thành và phát triển của phương thức sản xuất tư bản chủ nghĩa."
+  },
+  {
+    "id": "c6_sv_04",
+    "chapter": 6,
+    "question": "Dân tộc ra đời ở phương Tây gắn liền với phương thức sản xuất tư bản chủ nghĩa thuộc loại hình:",
+    "options": {
+      "A": "Dân tộc tiền phong kiến",
+      "B": "Dân tộc tiền tư bản",
+      "C": "Dân tộc xã hội chủ nghĩa",
+      "D": "Dân tộc tư sản"
+    },
+    "answer": "D",
+    "explanation": "Vì ra đời cùng với sự hình thành phương thức sản xuất tư bản chủ nghĩa và giai cấp tư sản giữ vai trò lãnh đạo, các dân tộc phương Tây thuộc loại hình dân tộc tư sản."
+  },
+  {
+    "id": "c6_sv_05",
+    "chapter": 6,
+    "question": "Trong nghiên cứu lịch sử hình thành dân tộc, loại hình dân tộc tiền tư bản dùng để chỉ:",
+    "options": {
+      "A": "Dân tộc ra đời ở châu Á",
+      "B": "Dân tộc ra đời ở châu Âu",
+      "C": "Dân tộc ra đời ở tất cả các châu lục",
+      "D": "Dân tộc ra đời ở châu Mỹ"
+    },
+    "answer": "A",
+    "explanation": "Dân tộc tiền tư bản chỉ các dân tộc hình thành từ sớm trước khi chủ nghĩa tư bản xuất hiện, tiêu biểu là các dân tộc ở phương Đông (châu Á) như Việt Nam, Trung Quốc, Ấn Độ."
+  },
+  {
+    "id": "c6_sv_06",
+    "chapter": 6,
+    "question": "Khái niệm dùng để chỉ một cộng đồng người ổn định làm thành nhân dân một nước, có lãnh thổ riêng, nền kinh tế thống nhất, có ngôn ngữ chung và có ý thức về sự thống nhất của mình được hiểu là:",
+    "options": {
+      "A": "Dân tộc - tộc người",
+      "B": "Quốc gia - dân tộc",
+      "C": "Dân tộc đa số",
+      "D": "Dân tộc thiểu số"
+    },
+    "answer": "B",
+    "explanation": "Theo Bài giảng CNXHKH (mục 6.1.1), dân tộc hiểu theo nghĩa rộng (nation) là quốc gia - dân tộc, cộng đồng chính trị - xã hội ổn định hợp thành nhân dân một nước."
+  },
+  {
+    "id": "c6_sv_07",
+    "chapter": 6,
+    "question": "Khái niệm dùng để chỉ một cộng đồng người được hình thành lâu dài trong lịch sử, có mối liên hệ chặt chẽ và bền vững, có chung ý thức tự giác tộc người, ngôn ngữ và văn hóa được hiểu là:",
+    "options": {
+      "A": "Dân tộc thiểu số",
+      "B": "Dân tộc đa số",
+      "C": "Dân tộc - tộc người",
+      "D": "Dân tộc vùng cao"
+    },
+    "answer": "C",
+    "explanation": "Theo Giáo trình và Bài giảng CNXHKH, dân tộc hiểu theo nghĩa hẹp (ethnies) là dân tộc - tộc người, được xác định bởi ba đặc trưng cơ bản: ngôn ngữ, văn hóa và ý thức tự giác tộc người."
+  },
+  {
+    "id": "c6_sv_08",
+    "chapter": 6,
+    "question": "Không gian sinh tồn và vị trí địa lý mà mỗi dân tộc được quyền sở hữu là dấu hiệu xác định đặc trưng nào của dân tộc?",
+    "options": {
+      "A": "Ngôn ngữ",
+      "B": "Văn hóa",
+      "C": "Dân cư",
+      "D": "Lãnh thổ"
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.2), lãnh thổ chung ổn định không bị chia cắt là địa bàn sinh tồn và phát triển của cộng đồng quốc gia - dân tộc."
+  },
+  {
+    "id": "c6_sv_09",
+    "chapter": 6,
+    "question": "Tổ chức có vai trò quản lý dân tộc - quốc gia là:",
+    "options": {
+      "A": "Nhà nước",
+      "B": "Đảng chính trị",
+      "C": "Công đoàn",
+      "D": "Mặt trận Tổ quốc"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.2), một trong năm đặc trưng cơ bản của quốc gia - dân tộc là có sự quản lý của một nhà nước (nhà nước - dân tộc độc lập)."
+  },
+  {
+    "id": "c6_sv_10",
+    "chapter": 6,
+    "question": "Thiết chế chính trị đại diện cho dân tộc trong quan hệ giữa các dân tộc - quốc gia là:",
+    "options": {
+      "A": "Đảng chính trị",
+      "B": "Nhà nước",
+      "C": "Công đoàn",
+      "D": "Các hiệp hội"
+    },
+    "answer": "B",
+    "explanation": "Nhà nước là thiết chế chính trị có chủ quyền, thực hiện chức năng quản lý xã hội và đại diện chính thức cho quốc gia - dân tộc trong quan hệ quốc tế."
+  },
+  {
+    "id": "c6_sv_11",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của V.I. Lênin: \"Trong quá trình phát triển của (...) có hai xu hướng (...) trong vấn đề (...)\".",
+    "options": {
+      "A": "chủ nghĩa tư bản / lịch sử / dân tộc",
+      "B": "lịch sử / tất yếu / dân tộc",
+      "C": "chủ nghĩa tư bản / khách quan / dân tộc",
+      "D": "dân tộc / khách quan / phát triển"
+    },
+    "answer": "C",
+    "explanation": "Nghiên cứu vấn đề dân tộc trong thời đại tư bản chủ nghĩa, V.I. Lênin khái quát hai xu hướng khách quan: tách ra lập dân tộc độc lập và liên hiệp các dân tộc lại với nhau."
+  },
+  {
+    "id": "c6_sv_12",
+    "chapter": 6,
+    "question": "Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin được khái quát và xây dựng trực tiếp bởi:",
+    "options": {
+      "A": "J. Xtalin",
+      "B": "C. Mác",
+      "C": "Ph. Ăngghen",
+      "D": "V.I. Lênin"
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.1.3), V.I. Lênin đã khái quát Cương lĩnh dân tộc gồm ba nội dung: các dân tộc hoàn toàn bình đẳng, được quyền tự quyết và liên hiệp công nhân tất cả các dân tộc."
+  },
+  {
+    "id": "c6_sv_13",
+    "chapter": 6,
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, mối quan hệ về thời điểm xuất hiện giữa giai cấp và dân tộc là:",
+    "options": {
+      "A": "Giai cấp xuất hiện trước dân tộc",
+      "B": "Dân tộc xuất hiện trước giai cấp",
+      "C": "Dân tộc và giai cấp xuất hiện cùng nhau",
+      "D": "Không xác định được yếu tố nào xuất hiện trước"
+    },
+    "answer": "A",
+    "explanation": "Trong lịch sử, giai cấp ra đời khi chế độ công xã nguyên thủy tan rã (bước sang chiếm hữu nô lệ), còn dân tộc hình thành muộn hơn nhiều trong lịch sử phát triển cộng đồng người."
+  },
+  {
+    "id": "c6_sv_14",
+    "chapter": 6,
+    "question": "Câu nói của C. Mác: \"Một dân tộc mà đã nô dịch một dân tộc khác, thì đó chính là tai họa của dân tộc ấy\" phản ánh mối quan hệ nào?",
+    "options": {
+      "A": "Dân tộc với quốc tế",
+      "B": "Dân tộc với giai cấp",
+      "C": "Dân tộc với sắc tộc",
+      "D": "Dân tộc với chủng tộc"
+    },
+    "answer": "B",
+    "explanation": "Luận điểm của C. Mác phản ánh mối quan hệ giữa dân tộc với giai cấp: khi giai cấp thống trị đi nô dịch dân tộc khác, nó đồng thời củng cố ách áp bức đối với chính giai cấp công nhân và nhân dân lao động trong nước."
+  },
+  {
+    "id": "c6_sv_15",
+    "chapter": 6,
+    "question": "Xét theo lịch sử hình thành dân tộc, dân tộc Việt Nam thuộc loại hình:",
+    "options": {
+      "A": "Dân tộc tư bản",
+      "B": "Dân tộc chiếm hữu nô lệ",
+      "C": "Dân tộc tiền tư bản",
+      "D": "Dân tộc nguyên thủy"
+    },
+    "answer": "C",
+    "explanation": "Dân tộc Việt Nam hình thành từ rất sớm gắn với yêu cầu trị thủy và đấu tranh chống ngoại xâm trước khi có chủ nghĩa tư bản, do đó thuộc loại hình dân tộc tiền tư bản (phương Đông)."
+  },
+  {
+    "id": "c6_sv_16",
+    "chapter": 6,
+    "question": "Theo quan điểm của Hồ Chí Minh, con đường để giải phóng dân tộc Việt Nam khỏi tình trạng nước thuộc địa nửa phong kiến là:",
+    "options": {
+      "A": "Cách mạng văn hóa",
+      "B": "Cách mạng tư sản",
+      "C": "Cách mạng ruộng đất",
+      "D": "Cách mạng vô sản"
+    },
+    "answer": "D",
+    "explanation": "Từ thực tiễn lịch sử và tiếp thu chủ nghĩa Mác - Lênin, Hồ Chí Minh khẳng định muốn cứu nước và giải phóng dân tộc không có con đường nào khác ngoài con đường cách mạng vô sản."
+  },
+  {
+    "id": "c6_sv_17",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của Hồ Chí Minh: \"(...) cho đồng bào tôi, (...) cho Tổ quốc tôi, đấy là tất cả những điều tôi muốn, đấy là tất cả những điều tôi hiểu\".",
+    "options": {
+      "A": "Tự do / độc lập",
+      "B": "Sung sướng / hạnh phúc",
+      "C": "Giải phóng / giàu mạnh",
+      "D": "Hạnh phúc / độc lập"
+    },
+    "answer": "A",
+    "explanation": "Luận điểm nổi tiếng của Chủ tịch Hồ Chí Minh khẳng định khát vọng thiêng liêng: \"Tự do cho đồng bào tôi, độc lập cho Tổ quốc tôi, đấy là tất cả những điều tôi muốn, đấy là tất cả những điều tôi hiểu\"."
+  },
+  {
+    "id": "c6_sv_18",
+    "chapter": 6,
+    "question": "Theo quan điểm của Hồ Chí Minh, giữa độc lập dân tộc và chủ nghĩa xã hội thống nhất với nhau ở mục tiêu:",
+    "options": {
+      "A": "Phát triển nhanh nền kinh tế xã hội chủ nghĩa",
+      "B": "Giải phóng con người khỏi áp bức, bất công",
+      "C": "Mở rộng giao lưu kinh tế, văn hóa, xã hội quốc tế",
+      "D": "Nâng cao vị thế và trình độ dân trí của dân tộc"
+    },
+    "answer": "B",
+    "explanation": "Theo Hồ Chí Minh, độc lập dân tộc gắn liền với chủ nghĩa xã hội đều hướng tới mục tiêu cao nhất là giải phóng con người khỏi áp bức, bóc lột, bất công, đem lại ấm no, tự do, hạnh phúc cho nhân dân."
+  },
+  {
+    "id": "c6_sv_19",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm trong Văn kiện Đại hội đại biểu toàn quốc lần thứ XI của Đảng: \"Độc lập dân tộc là điều kiện (...) để thực hiện chủ nghĩa xã hội và chủ nghĩa xã hội là (...) bảo đảm vững chắc cho độc lập dân tộc\".",
+    "options": {
+      "A": "quyết định / cơ sở",
+      "B": "then chốt / điều kiện",
+      "C": "tiên quyết / cơ sở",
+      "D": "căn bản / nền tảng"
+    },
+    "answer": "C",
+    "explanation": "Văn kiện Đại hội XI khẳng định mối quan hệ biện chứng giữa độc lập dân tộc và CNXH: độc lập dân tộc là điều kiện tiên quyết để thực hiện CNXH và CNXH là cơ sở bảo đảm vững chắc cho độc lập dân tộc."
+  },
+  {
+    "id": "c6_sv_20",
+    "chapter": 6,
+    "question": "Tại Hội nghị lần thứ bảy (khóa IX) năm 2003, Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam đã ban hành Nghị quyết số 24-NQ/TW về:",
+    "options": {
+      "A": "Công tác tôn giáo",
+      "B": "Công tác dân vận",
+      "C": "Công tác tư tưởng, chính trị",
+      "D": "Công tác dân tộc"
+    },
+    "answer": "D",
+    "explanation": "Tại Hội nghị Trung ương 7 khóa IX (tháng 3/2003), Đảng ban hành Nghị quyết số 24-NQ/TW về công tác dân tộc (cùng đợt với Nghị quyết số 25-NQ/TW về công tác tôn giáo)."
+  },
+  {
+    "id": "c6_sv_21",
+    "chapter": 6,
+    "question": "Giữ gìn và phát huy giá trị văn hóa truyền thống của các tộc người, phát triển ngôn ngữ, xây dựng đời sống văn hóa ở cơ sở và nâng cao trình độ văn hóa cho nhân dân các dân tộc là nội dung nào trong chính sách dân tộc của Nhà nước Việt Nam?",
+    "options": {
+      "A": "Về văn hóa",
+      "B": "Về chính trị",
+      "C": "Về kinh tế",
+      "D": "Về an ninh - quốc phòng"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.3.2), các nhiệm vụ giữ gìn bản sắc truyền thống, phát triển ngôn ngữ và nâng cao đời sống văn hóa cơ sở thuộc nội dung về văn hóa trong chính sách dân tộc."
+  },
+  {
+    "id": "c6_sv_22",
+    "chapter": 6,
+    "question": "Tôn giáo với tư cách là một chỉnh thể hoàn chỉnh (gồm giáo lý, giáo luật, lễ nghi, bộ máy nhân sự, hệ thống tín đồ và cơ sở thờ tự) xuất hiện từ khi:",
+    "options": {
+      "A": "Xuất hiện loài người nguyên thủy",
+      "B": "Xuất hiện chế độ chiếm hữu nô lệ",
+      "C": "Xuất hiện chế độ phong kiến",
+      "D": "Xuất hiện chế độ tư bản chủ nghĩa"
+    },
+    "answer": "B",
+    "explanation": "Khi xã hội bước vào chế độ chiếm hữu nô lệ với sự phân chia giai cấp và chữ viết ra đời, tôn giáo mới định hình đầy đủ như một chỉnh thể có giáo lý, giáo luật, cơ sở thờ tự và bộ máy tổ chức."
+  },
+  {
+    "id": "c6_sv_23",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của C. Mác: \"Tôn giáo là (...) của con người chưa tìm được bản thân mình hoặc đã lại để mất bản thân mình một lần nữa\".",
+    "options": {
+      "A": "sự tư duy và sự tưởng tượng",
+      "B": "sự suy ngẫm và sự tin tưởng",
+      "C": "sự tự ý thức và sự tự cảm giác",
+      "D": "sự tự cảm nhận và sự kỳ vọng"
+    },
+    "answer": "C",
+    "explanation": "Trong tác phẩm Góp phần phê phán triết học pháp quyền của Hêghen (Lời nói đầu), C. Mác chỉ rõ: \"Tôn giáo là sự tự ý thức và sự tự cảm giác của con người chưa tìm được bản thân mình hoặc đã lại để mất bản thân mình một lần nữa\"."
+  },
+  {
+    "id": "c6_sv_24",
+    "chapter": 6,
+    "question": "So với khái niệm \"tín ngưỡng\", khái niệm \"tôn giáo\" có nội hàm:",
+    "options": {
+      "A": "Rộng hơn",
+      "B": "Trùng khít nhau",
+      "C": "Hoàn toàn khác nhau",
+      "D": "Hẹp hơn"
+    },
+    "answer": "D",
+    "explanation": "Tôn giáo và tín ngưỡng có giao thoa nhưng tôn giáo đòi hỏi đầy đủ các tiêu chí chặt chẽ (giáo thuyết, cơ sở thờ tự, tổ chức nhân sự, tín đồ...), nên xét về phạm vi bao quát, khái niệm tôn giáo hẹp hơn tín ngưỡng."
+  },
+  {
+    "id": "c6_sv_25",
+    "chapter": 6,
+    "question": "Việc người dân được tự do lựa chọn theo đạo, đổi đạo hay không theo đạo là biểu hiện của nguyên tắc nào khi giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": {
+      "A": "Tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của nhân dân",
+      "B": "Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo gắn với cải tạo xã hội cũ, xây dựng xã hội mới",
+      "C": "Phân biệt hai mặt chính trị và tư tưởng của tôn giáo trong quá trình giải quyết vấn đề tôn giáo",
+      "D": "Quán triệt quan điểm lịch sử cụ thể trong giải quyết các vấn đề tín ngưỡng và tôn giáo"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.1.2), nguyên tắc tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng khẳng định việc theo đạo, đổi đạo hay không theo đạo là quyền tự do lựa chọn của mỗi công dân."
+  },
+  {
+    "id": "c6_sv_26",
+    "chapter": 6,
+    "question": "Điền cụm từ vào dấu (...) để hoàn thiện luận điểm của V.I. Lênin: \"(...) trong cuộc đấu tranh của giai cấp bị bóc lột chống bọn bóc lột tất nhiên đẻ ra lòng tin vào cuộc đời đẹp hơn ở thế giới bên kia, cũng giống y như sự bất lực của con người dã man trong cuộc đấu tranh chống thiên nhiên đẻ ra lòng tin vào thần thánh, ma quỷ và những phép màu\".",
+    "options": {
+      "A": "Sự thất bại",
+      "B": "Sự bất lực",
+      "C": "Sự kiêu ngạo",
+      "D": "Sự thắng lợi"
+    },
+    "answer": "B",
+    "explanation": "Trong tác phẩm Chủ nghĩa xã hội và tôn giáo, V.I. Lênin chỉ rõ nguồn gốc xã hội của tôn giáo bắt nguồn từ sự bất lực của giai cấp bị bóc lột trước thế lực áp bức."
+  },
+  {
+    "id": "c6_sv_27",
+    "chapter": 6,
+    "question": "Khi còn những hiện tượng tự nhiên và xã hội mà khoa học chưa giải thích được thì con người thường lý giải chúng qua lăng kính duy tâm trong:",
+    "options": {
+      "A": "Văn học",
+      "B": "Triết học",
+      "C": "Tôn giáo",
+      "D": "Pháp luật"
+    },
+    "answer": "C",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.1.1 - Nguồn gốc nhận thức), khi khoảng cách giữa \"biết\" và \"chưa biết\" còn tồn tại, những điều khoa học chưa lý giải được thường được giải thích thông qua lăng kính các tôn giáo."
+  },
+  {
+    "id": "c6_sv_28",
+    "chapter": 6,
+    "question": "Nhận định \"Sự sợ hãi sinh ra thần linh\" đề cập trực tiếp đến nguồn gốc nào của tôn giáo?",
+    "options": {
+      "A": "Nhận thức",
+      "B": "Tự nhiên, kinh tế - xã hội",
+      "C": "Văn hóa",
+      "D": "Tâm lý"
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.1.1 - Nguồn gốc tâm lý), sự sợ hãi trước các hiện tượng tự nhiên, xã hội, ốm đau, may rủi là yếu tố tâm lý khiến con người tìm đến và sáng tạo ra thần linh, tôn giáo."
+  },
+  {
+    "id": "c6_sv_29",
+    "chapter": 6,
+    "question": "Tôn giáo ra đời, tồn tại, phát triển trong những giai đoạn lịch sử nhất định và biến đổi khi các điều kiện kinh tế - xã hội thay đổi phản ánh tính chất nào của tôn giáo?",
+    "options": {
+      "A": "Tính lịch sử của tôn giáo",
+      "B": "Tính quần chúng của tôn giáo",
+      "C": "Tính chính trị của tôn giáo",
+      "D": "Tính bảo thủ của tôn giáo"
+    },
+    "answer": "A",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.1.1), tính lịch sử của tôn giáo thể hiện ở việc tôn giáo có quá trình hình thành, tồn tại, phát triển và biến đổi theo sự thay đổi của điều kiện kinh tế - xã hội, lịch sử."
+  },
+  {
+    "id": "c6_sv_30",
+    "chapter": 6,
+    "question": "Câu nói \"Không được tuyên bố chiến tranh với tôn giáo\" là quan điểm của ai?",
+    "options": {
+      "A": "Ph. Ăngghen",
+      "B": "V.I. Lênin",
+      "C": "C. Mác",
+      "D": "J. Xtalin"
+    },
+    "answer": "B",
+    "explanation": "V.I. Lênin khẳng định không được tuyên bố chiến tranh hay dùng mệnh lệnh hành chính cấm đoán tôn giáo, mà phải giải quyết vấn đề tôn giáo một cách khoa học, thận trọng gắn với cải tạo xã hội."
+  },
+  {
+    "id": "c6_sv_31",
+    "chapter": 6,
+    "question": "Theo Chủ tịch Hồ Chí Minh, lý tưởng cộng sản và các học thuyết tôn giáo chân chính có điểm chung cơ bản nào?",
+    "options": {
+      "A": "Cùng xây dựng chế độ công hữu tư liệu sản xuất và kinh tế kế hoạch",
+      "B": "Cùng phát động cuộc đấu tranh giai cấp để giành chính quyền nhà nước",
+      "C": "Cùng hướng tới xóa bỏ áp bức, bất công, xây dựng cuộc sống hòa bình",
+      "D": "Cùng đặt mục tiêu tối thượng là phát triển sản xuất vật chất hiện đại"
+    },
+    "answer": "C",
+    "explanation": "Chủ tịch Hồ Chí Minh chỉ rõ lý tưởng cộng sản và giá trị nhân văn của các tôn giáo chân chính gặp nhau ở khát vọng xóa bỏ áp bức, bất công, xây dựng cuộc sống hòa bình, hữu nghị và hạnh phúc cho con người."
+  },
+  {
+    "id": "c6_sv_32",
+    "chapter": 6,
+    "question": "Xác định luận điểm đúng về đặc điểm tôn giáo ở Việt Nam:",
+    "options": {
+      "A": "Việt Nam là một quốc gia chỉ có một tôn giáo duy nhất",
+      "B": "Tôn giáo ở Việt Nam hoàn toàn là các tôn giáo nội sinh",
+      "C": "Tôn giáo ở Việt Nam hoàn toàn là các tôn giáo ngoại sinh",
+      "D": "Việt Nam là một quốc gia có nhiều tôn giáo cùng tồn tại"
+    },
+    "answer": "D",
+    "explanation": "Theo Giáo trình CNXHKH (mục 2.2.1), Việt Nam là một quốc gia có nhiều tôn giáo, bao gồm cả các tôn giáo du nhập từ bên ngoài (Phật giáo, Công giáo...) và các tôn giáo nội sinh (Cao Đài, Hòa Hảo...)."
+  },
+  {
+    "id": "c7_sv_01",
+    "chapter": 7,
+    "question": "Quan hệ hôn nhân còn được gọi là gì?",
+    "options": {
+      "A": "Quan hệ giữa nam và nữ chung sống với nhau",
+      "B": "Quan hệ giữa những người được pháp luật thừa nhận",
+      "C": "Quan hệ giữa các thành viên cùng chung huyết thống",
+      "D": "Quan hệ giữa vợ và chồng sau khi kết hôn"
+    },
+    "answer": "D",
+    "explanation": "Giáo trình CNXHKH (mục 1.1) xác định cơ sở hình thành gia đình gồm quan hệ hôn nhân (vợ và chồng) và quan hệ huyết thống; trong đó quan hệ hôn nhân là cơ sở pháp lý cho sự tồn tại của mỗi gia đình."
+  },
+  {
+    "id": "c7_sv_02",
+    "chapter": 7,
+    "question": "Quan hệ giữa những người cùng một dòng máu, nảy sinh từ quan hệ hôn nhân được gọi là gì?",
+    "options": {
+      "A": "Quan hệ huyết thống",
+      "B": "Quan hệ nội tộc trực hệ",
+      "C": "Quan hệ cận huyết thống",
+      "D": "Quan hệ họ hàng gần xa"
+    },
+    "answer": "A",
+    "explanation": "Giáo trình CNXHKH (mục 1.1) nêu rõ: quan hệ huyết thống là quan hệ giữa những người cùng một dòng máu, nảy sinh từ quan hệ hôn nhân, là mối quan hệ tự nhiên gắn kết mạnh mẽ nhất các thành viên gia đình."
+  },
+  {
+    "id": "c7_sv_03",
+    "chapter": 7,
+    "question": "Nghĩa vụ, quyền lợi và trách nhiệm của các thành viên trong gia đình được quy định bằng yếu tố nào?",
+    "options": {
+      "A": "Đạo đức và ý thức cá nhân",
+      "B": "Pháp lý hoặc đạo lý",
+      "C": "Phong tục, tập quán dân tộc",
+      "D": "Sự tự thỏa thuận giữa các thành viên"
+    },
+    "answer": "B",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.1), các mối quan hệ trong gia đình gắn bó, ràng buộc và phụ thuộc lẫn nhau bởi nghĩa vụ, quyền lợi và trách nhiệm của mỗi người, được quy định bằng pháp lý hoặc đạo lý."
+  },
+  {
+    "id": "c7_sv_04",
+    "chapter": 7,
+    "question": "Luận điểm của Ph.Ăngghen: \"... dựa trên quyền thống trị của người chồng, nhằm chủ đích làm cho con cái sinh ra phải có cha đẻ rõ ràng không ai tranh cãi được, và sự rõ ràng ấy là cần thiết, vì những người con đó sau này sẽ được hưởng tài sản của cha với tư cách là người thừa kế trực tiếp\", đề cập đến hình thức gia đình nào?",
+    "options": {
+      "A": "Gia đình tập thể nguyên thủy",
+      "B": "Gia đình hạt nhân hiện đại",
+      "C": "Gia đình một vợ một chồng",
+      "D": "Gia đình truyền thống đa thế hệ"
+    },
+    "answer": "C",
+    "explanation": "Trong tác phẩm \"Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước\", Ph.Ăngghen phân tích sự ra đời của gia đình một vợ một chồng gắn với chế độ tư hữu và nhu cầu xác định người thừa kế trực tiếp của người cha."
+  },
+  {
+    "id": "c7_sv_05",
+    "chapter": 7,
+    "question": "Luận điểm sau là của ai? \"Chế độ mẫu quyền bị lật đổ, đó là sự thất bại lịch sử có tính chất toàn thế giới của phụ nữ. Ngay cả trong nhà, người đàn ông cũng nắm quyền cai quản, còn người đàn bà thì bị hạ cấp, bị nô dịch, bị biến thành nô lệ để giải trí cho đàn ông, thành một công cụ sinh đẻ đơn thuần.\"",
+    "options": {
+      "A": "Ph.Ăngghen",
+      "B": "C.Mác",
+      "C": "V.I.Lênin",
+      "D": "Hồ Chí Minh"
+    },
+    "answer": "A",
+    "explanation": "Đây là luận điểm kinh điển của Ph.Ăngghen trong tác phẩm \"Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước\" (1884) khi phân tích bước chuyển từ chế độ mẫu quyền sang chế độ phụ quyền."
+  },
+  {
+    "id": "c7_sv_06",
+    "chapter": 7,
+    "question": "Điền cụm từ còn thiếu vào dấu (...) để hoàn thiện luận điểm của Ph.Ăngghen: \"Sự thống trị của ... trong hôn nhân chỉ đơn thuần là kết quả của sự thống trị của họ về mặt kinh tế và tiêu vong cùng với sự thống trị về kinh tế.\"",
+    "options": {
+      "A": "đàn bà",
+      "B": "đàn ông",
+      "C": "thanh niên",
+      "D": "người cao tuổi"
+    },
+    "answer": "B",
+    "explanation": "Giáo trình CNXHKH (mục 2.1) nhấn mạnh quan điểm của Ph.Ăngghen: sự thống trị của người đàn ông trong gia đình là kết quả sự thống trị về kinh tế của họ và sẽ tự tiêu tan khi chế độ tư hữu bị xóa bỏ."
+  },
+  {
+    "id": "c7_sv_07",
+    "chapter": 7,
+    "question": "Luận điểm sau là của ai? \"Chừng nào chế độ quần hôn còn tồn tại thì dòng dõi chỉ có thể xác định được về bên mẹ mà thôi và vì vậy, chỉ có nữ hệ mới được thừa nhận.\"",
+    "options": {
+      "A": "C.Mác",
+      "B": "V.I.Lênin",
+      "C": "Ph.Ăngghen",
+      "D": "Hồ Chí Minh"
+    },
+    "answer": "C",
+    "explanation": "Đây là luận điểm của Ph.Ăngghen trong tác phẩm \"Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước\", lý giải cơ sở sinh học - xã hội của chế độ mẫu hệ trong thời kỳ quần hôn."
+  },
+  {
+    "id": "c7_sv_08",
+    "chapter": 7,
+    "question": "Sự xuất hiện của chế độ tư hữu và sự đề cao vai trò lao động của nam giới trong xã hội là nguyên nhân trực tiếp dẫn tới sự ra đời của hình thức gia đình nào?",
+    "options": {
+      "A": "Gia đình truyền thống đa thế hệ",
+      "B": "Gia đình tập thể nguyên thủy",
+      "C": "Gia đình mẫu hệ thị tộc",
+      "D": "Gia đình cá thể"
+    },
+    "answer": "D",
+    "explanation": "Khi chế độ tư hữu xuất hiện cùng với sự phát triển của chăn nuôi, nông nghiệp dùng cày và vai trò lao động chủ đạo của nam giới, gia đình tập thể tan rã và gia đình cá thể (một vợ một chồng) ra đời."
+  },
+  {
+    "id": "c7_sv_09",
+    "chapter": 7,
+    "question": "Hình thức gia đình tập thể tồn tại phổ biến trong chế độ xã hội nào?",
+    "options": {
+      "A": "Cộng sản nguyên thủy",
+      "B": "Chiếm hữu nô lệ cổ đại",
+      "C": "Chế độ phong kiến phương Đông",
+      "D": "Chủ nghĩa tư bản hiện đại"
+    },
+    "answer": "A",
+    "explanation": "Trong xã hội cộng sản nguyên thủy gắn với chế độ công hữu nguyên thủy và hình thức quần hôn, gia đình tập thể là hình thức gia đình tồn tại phổ biến."
+  },
+  {
+    "id": "c7_sv_10",
+    "chapter": 7,
+    "question": "Hình thức gia đình cá thể (một vợ một chồng) bắt đầu xuất hiện từ chế độ xã hội nào?",
+    "options": {
+      "A": "Chế độ phong kiến trung đại",
+      "B": "Chiếm hữu nô lệ",
+      "C": "Chủ nghĩa tư bản hiện đại",
+      "D": "Chủ nghĩa xã hội khoa học"
+    },
+    "answer": "B",
+    "explanation": "Gia đình cá thể (một vợ một chồng) xuất hiện gắn liền với sự thắng lợi của chế độ tư hữu đối với chế độ công hữu nguyên thủy, đánh dấu bước chuyển sang xã hội chiếm hữu nô lệ."
+  },
+  {
+    "id": "c7_sv_11",
+    "chapter": 7,
+    "question": "Nhận định nào sau đây KHÔNG đúng về vị trí của gia đình trong xã hội?",
+    "options": {
+      "A": "Là tế bào tự nhiên, đơn vị cơ sở tạo nên cơ thể xã hội",
+      "B": "Là cầu nối quan trọng giữa mỗi cá nhân với xã hội",
+      "C": "Là tổ chức thành viên trực thuộc hệ thống chính trị",
+      "D": "Là tổ ấm, nơi lưu giữ truyền thống và đạo đức xã hội"
+    },
+    "answer": "C",
+    "explanation": "Theo Giáo trình CNXHKH (mục 1.2), gia đình là tế bào của xã hội, là tổ ấm của mỗi thành viên và là cầu nối giữa cá nhân với xã hội; gia đình không phải là tổ chức thành viên của hệ thống chính trị."
+  },
+  {
+    "id": "c7_sv_12",
+    "chapter": 7,
+    "question": "Chức năng nào tạo cơ sở cho gia đình tổ chức tốt đời sống vật chất, tinh thần và đóng góp trực tiếp vào sự giàu có của xã hội?",
+    "options": {
+      "A": "Tái sản xuất ra bản thân con người và duy trì nòi giống",
+      "B": "Nuôi dưỡng, giáo dục và hình thành nhân cách thế hệ trẻ",
+      "C": "Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình",
+      "D": "Kinh tế và tổ chức tiêu dùng"
+    },
+    "answer": "D",
+    "explanation": "Giáo trình CNXHKH (mục 1.3) chỉ rõ chức năng kinh tế và tổ chức tiêu dùng đảm bảo nguồn sinh sống, quyết định hiệu quả đời sống vật chất, tinh thần của các thành viên và đóng góp vào của cải, sự giàu có của xã hội."
+  },
+  {
+    "id": "c7_sv_13",
+    "chapter": 7,
+    "question": "Thông điệp mới trong công tác dân số và kế hoạch hóa gia đình ở Việt Nam hiện nay là gì?",
+    "options": {
+      "A": "Mỗi cặp vợ chồng nên sinh đủ hai con",
+      "B": "Mỗi cặp vợ chồng chỉ nên sinh từ một đến hai con",
+      "C": "Mỗi gia đình hoàn toàn tự do quyết định số con",
+      "D": "Mỗi gia đình chỉ nên sinh duy nhất một con"
+    },
+    "answer": "A",
+    "explanation": "Theo tinh thần Nghị quyết số 21-NQ/TW (2017) và Quyết định số 588/QĐ-TTg (2020), Việt Nam chuyển trọng tâm chính sách dân số sang duy trì mức sinh thay thế với thông điệp \"Mỗi cặp vợ chồng nên sinh đủ hai con\"."
+  },
+  {
+    "id": "c7_sv_14",
+    "chapter": 7,
+    "question": "Theo giáo trình CNXHKH, một trong những đặc điểm nổi bật của chức năng nuôi dưỡng, giáo dục trong gia đình là gì?",
+    "options": {
+      "A": "Chỉ mang tính giai đoạn trong thời thơ ấu",
+      "B": "Mang tính lâu dài và toàn diện",
+      "C": "Mang tính phiến diện và tự phát cá nhân",
+      "D": "Mang tính cưỡng chế bằng chế tài pháp lý"
+    },
+    "answer": "B",
+    "explanation": "Giáo trình CNXHKH (mục 1.3) khẳng định: \"Chức năng nuôi dưỡng, giáo dục có ảnh hưởng lâu dài và toàn diện đến cuộc đời của mỗi thành viên.\""
+  },
+  {
+    "id": "c7_sv_15",
+    "chapter": 7,
+    "question": "Luật Phòng, chống bạo lực gia đình năm 2007 của Việt Nam có hiệu lực thi hành từ năm nào?",
+    "options": {
+      "A": "Năm 2009",
+      "B": "Năm 2010",
+      "C": "Năm 2008",
+      "D": "Năm 2011"
+    },
+    "answer": "C",
+    "explanation": "Luật Phòng, chống bạo lực gia đình năm 2007 (Luật số 02/2007/QH12) có hiệu lực thi hành từ ngày 01/7/2008; đến nay đã được thay thế bởi Luật Phòng, chống bạo lực gia đình năm 2022 (có hiệu lực từ ngày 01/7/2023)."
+  },
+  {
+    "id": "c7_sv_16",
+    "chapter": 7,
+    "question": "Theo Nghị định số 86/2023/NĐ-CP của Chính phủ, nội dung nào sau đây KHÔNG thuộc khung tiêu chuẩn xét tặng danh hiệu \"Gia đình văn hóa\"?",
+    "options": {
+      "A": "Gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước",
+      "B": "Tích cực tham gia các phong trào thi đua lao động, sản xuất, học tập, bảo vệ an ninh, trật tự, an toàn xã hội của địa phương",
+      "C": "Gia đình no ấm, tiến bộ, hạnh phúc, văn minh; thường xuyên gắn bó, đoàn kết, tương trợ, giúp đỡ trong cộng đồng",
+      "D": "Thành viên trong gia đình bị xử phạt vi phạm hành chính về trật tự công cộng, đánh bạc trái phép hoặc bạo lực gia đình"
+    },
+    "answer": "D",
+    "explanation": "Theo Nghị định số 86/2023/NĐ-CP (Phụ lục I và Điều 6), A, B, C là 3 khung tiêu chuẩn của danh hiệu \"Gia đình văn hóa\", còn D thuộc các trường hợp không xét tặng danh hiệu này."
+  },
+  {
+    "id": "c7_sv_17",
+    "chapter": 7,
+    "question": "\"Ngày Gia đình Việt Nam\" hằng năm là ngày nào?",
+    "options": {
+      "A": "Ngày 28 tháng 6",
+      "B": "Ngày 8 tháng 3",
+      "C": "Ngày 1 tháng 6",
+      "D": "Ngày 20 tháng 10"
+    },
+    "answer": "A",
+    "explanation": "Theo Quyết định số 72/2001/QĐ-TTg ngày 04/5/2001 của Thủ tướng Chính phủ, ngày 28 tháng 6 hằng năm được chọn là Ngày Gia đình Việt Nam nhằm đề cao trách nhiệm xây dựng gia đình no ấm, bình đẳng, tiến bộ, hạnh phúc."
+  },
+  {
+    "id": "c7_sv_18",
+    "chapter": 7,
+    "question": "Luận điểm: \"Nếu không giải phóng phụ nữ là xây dựng chủ nghĩa xã hội chỉ một nửa\" là của ai?",
+    "options": {
+      "A": "C.Mác",
+      "B": "Ph.Ăngghen",
+      "C": "V.I.Lênin",
+      "D": "Hồ Chí Minh"
+    },
+    "answer": "D",
+    "explanation": "Đây là luận điểm nổi tiếng của Chủ tịch Hồ Chí Minh khẳng định vai trò to lớn của phụ nữ và mối quan hệ tất yếu giữa sự nghiệp giải phóng phụ nữ với công cuộc xây dựng chủ nghĩa xã hội."
   }
 ];

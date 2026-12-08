@@ -1,0 +1,80 @@
+[
+  {
+    "id": "c1_sv_01",
+    "chapter": 1,
+    "question": "Chủ nghĩa xã hội khoa học ra đời vào thời gian nào?",
+    "options": {
+      "A": "Những năm 40 của thế kỷ XVI.",
+      "B": "Những năm 40 của thế kỷ XVII.",
+      "C": "Những năm 40 của thế kỷ XVIII.",
+      "D": "Những năm 40 của thế kỷ XIX."
+    },
+    "answer": "D",
+    "explanation": "Giáo trình và Bài giảng (mục 1.1.1a) nêu rõ: Chủ nghĩa xã hội khoa học ra đời vào những năm 40 của thế kỷ XIX, gắn liền với sự phát triển mạnh mẽ của cách mạng công nghiệp và sự ra đời tác phẩm Tuyên ngôn của Đảng Cộng sản (2/1848)."
+  },
+  {
+    "id": "c1_sv_02",
+    "chapter": 1,
+    "question": "Điều kiện chủ quan (điều kiện đủ) quyết định trực tiếp sự ra đời của Chủ nghĩa xã hội khoa học là gì?",
+    "options": {
+      "A": "Vai trò sáng tạo và thiên tài cách mạng của C.Mác và Ph.Ăngghen.",
+      "B": "Sự phát triển kinh tế - xã hội của châu Âu những năm 40 của thế kỷ XIX.",
+      "C": "Tiền đề khoa học tự nhiên và tư tưởng lý luận cuối thế kỷ XVIII đầu thế kỷ XIX.",
+      "D": "Sự phát triển mạnh mẽ của phong trào công nhân châu Âu giữa thế kỷ XIX."
+    },
+    "answer": "A",
+    "explanation": "Bài giảng (mục 1.1.2) khẳng định: Điều kiện kinh tế - xã hội và các tiền đề khoa học tự nhiên, tư tưởng lý luận là điều kiện cần, còn điều kiện đủ (nhân tố chủ quan) để học thuyết khoa học, cách mạng ra đời chính là vai trò của C.Mác và Ph.Ăngghen."
+  },
+  {
+    "id": "c1_sv_03",
+    "chapter": 1,
+    "question": "Chỉ ra con đường để thực hiện bước chuyển biến từ hình thái kinh tế - xã hội tư bản chủ nghĩa lên hình thái kinh tế - xã hội cộng sản chủ nghĩa là phát hiện trực tiếp của môn khoa học nào?",
+    "options": {
+      "A": "Triết học Mác - Lênin về quy luật vận động chung nhất.",
+      "B": "Kinh tế chính trị Mác - Lênin về giá trị thặng dư.",
+      "C": "Chủ nghĩa xã hội khoa học.",
+      "D": "Chủ nghĩa xã hội không tưởng phê phán đầu thế kỷ XIX."
+    },
+    "answer": "C",
+    "explanation": "Bài giảng (mục 1.3.1) nêu rõ: Nếu Triết học và Kinh tế chính trị luận giải tính tất yếu về triết học và kinh tế học, thì chỉ có Chủ nghĩa xã hội khoa học trả lời câu hỏi 'bằng con đường nào' để thực hiện bước chuyển biến lên CNXH và CNCS."
+  },
+  {
+    "id": "c1_sv_04",
+    "chapter": 1,
+    "question": "Luận điểm của Ph.Ăngghen: 'là sự khái quát lý luận về những điều kiện giải phóng của giai cấp vô sản' đề cập đến nội dung cơ bản của môn khoa học nào?",
+    "options": {
+      "A": "Triết học Mác - Lênin về thế giới quan duy vật.",
+      "B": "Chủ nghĩa xã hội khoa học.",
+      "C": "Kinh tế chính trị Mác - Lênin về sản xuất tư bản.",
+      "D": "Tư tưởng Hồ Chí Minh về giải phóng dân tộc."
+    },
+    "answer": "B",
+    "explanation": "Trong tác phẩm Chống Đuyrinh và các luận giải về đối tượng nghiên cứu (Chương 1), Ph.Ăngghen khẳng định Chủ nghĩa xã hội khoa học là sự khái quát lý luận về những điều kiện giải phóng của giai cấp vô sản."
+  },
+  {
+    "id": "c1_sv_05",
+    "chapter": 1,
+    "question": "Đâu KHÔNG phải là điều kiện kinh tế - xã hội cho sự ra đời của Chủ nghĩa xã hội khoa học?",
+    "options": {
+      "A": "Chủ nghĩa xã hội không tưởng, đặc biệt là chủ nghĩa xã hội không tưởng phê phán Pháp.",
+      "B": "Cách mạng công nghiệp thúc đẩy sự phát triển mạnh mẽ của nền đại công nghiệp những năm 40 thế kỷ XIX.",
+      "C": "Mâu thuẫn giữa lực lượng sản xuất xã hội hóa với quan hệ sản xuất tư bản chủ nghĩa.",
+      "D": "Mâu thuẫn gay gắt về lợi ích kinh tế và chính trị giữa giai cấp công nhân với giai cấp tư sản."
+    },
+    "answer": "A",
+    "explanation": "Theo mục 1.1.1 của Giáo trình và Bài giảng, chủ nghĩa xã hội không tưởng phê phán thuộc 'tiền đề tư tưởng lý luận' chứ không phải 'điều kiện kinh tế - xã hội' cho sự ra đời của CNXHKH."
+  },
+  {
+    "id": "c1_sv_06",
+    "chapter": 1,
+    "question": "Phong trào đấu tranh nào sau đây KHÔNG thuộc hoàn cảnh lịch sử trực tiếp dẫn đến sự ra đời của Chủ nghĩa xã hội khoa học nửa đầu thế kỷ XIX?",
+    "options": {
+      "A": "Phong trào công nhân dệt thành phố Lyon (Pháp) năm 1831 và 1834.",
+      "B": "Phong trào công nhân dệt thành phố Xi-lê-di (Đức) năm 1844.",
+      "C": "Phong trào Hiến chương của người lao động nước Anh (1836 - 1848).",
+      "D": "Phong trào đấu tranh của công nhân thành phố Chicago (Mỹ)."
+    },
+    "answer": "D",
+    "explanation": "Giáo trình (mục 1.1.1) liệt kê 3 phong trào công nhân tiêu biểu nửa đầu thế kỷ XIX là phong trào công nhân dệt Lyon (Pháp, 1831 & 1834), phong trào Hiến chương (Anh, 1836–1848) và phong trào công nhân dệt Xi-lê-di (Đức, 1844); phong trào Chicago (Mỹ, 1886) diễn ra về sau."
+  }
+]
